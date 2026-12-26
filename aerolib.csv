@@ -160626,3 +160626,9 @@ XknY0IDcOwU sceVrTracker2GetRelocalizerDebugResult
 H2Mnx7gz4ac sceVrTracker2VrTraceGetStatus
 4+B+TcHEHks sceVrTracker2VrTraceSetData
 ZVZ++68nNI8 sceNpGetSandboxInfo
+sSqVfkgfjFs sceFsTransactionCommit
+UD35isX9168 sceFsTransactionResourceAttach
+rakMRjDRGS4 sceFsTransactionResourceCreate
+NrSqjlYMetU sceFsTransactionResourceDestroy
+LGPQXeAAFdc sceFsTransactionResourceDetach
+GNeCtmqY-58 sceFsTransactionSaveDataInitUmountOpt
