@@ -1633,7 +1633,7 @@
         <Entry id="0xB6D70A87"  name="cellHttp_B6D70A87" />
         <Entry id="0xBB2B5341"  name="cellHttp_BB2B5341" />
         <Entry id="0xC0C891E3"  name="cellHttp_C0C891E3" />
-        <Entry id="0xC2DD615C"  name="cellHttp_C2DD615C" />
+        <Entry id="0xC2DD615C"  name="cellHttpClientGetCacheStatus" />
         <Entry id="0xCCFB621A"  name="cellHttp_CCFB621A" />
         <Entry id="0xCF03B49F"  name="cellHttp_CF03B49F" />
         <Entry id="0xD5198360"  name="cellHttp_D5198360" />
@@ -5855,7 +5855,7 @@
         <Entry id="0xA833FCFC"  name="msmw2_A833FCFC" />
         <Entry id="0xA9AA185D"  name="msmw2_A9AA185D" />
         <Entry id="0xAB07D325"  name="msmw2_AB07D325" />
-        <Entry id="0xB0F1F01F"  name="msmw2_B0F1F01F" />
+        <Entry id="0xB0F1F01F"  name="nsnp_AllocString" />
         <Entry id="0xB29356BF"  name="msmw2_B29356BF" />
         <Entry id="0xB49CD56F"  name="msmw2_B49CD56F" />
         <Entry id="0xB70665CB"  name="msmw2_B70665CB" />
@@ -5946,7 +5946,7 @@
         <Entry id="0x6784C652"  name="npTrophyUtilInit" />
         <Entry id="0x361EDAEE"  name="npTrophyUtilTerm" />
         <Entry id="0x07903E40"  name="np_trophy_util_07903E40" />
-        <Entry id="0x0924B2EB"  name="np_trophy_util_0924B2EB" />
+        <Entry id="0x0924B2EB"  name="npTrophyUtilInitVsh" />
         <Entry id="0x112EB043"  name="np_trophy_util_112EB043" />
         <Entry id="0x1675F2CB"  name="np_trophy_util_1675F2CB" />
         <Entry id="0x1CE45735"  name="np_trophy_util_1CE45735" />
@@ -5957,8 +5957,8 @@
         <Entry id="0x282549B2"  name="np_trophy_util_282549B2" />
         <Entry id="0x2ECD652E"  name="np_trophy_util_2ECD652E" />
         <Entry id="0x37C9C1EE"  name="np_trophy_util_37C9C1EE" />
-        <Entry id="0x3D49F10C"  name="np_trophy_util_3D49F10C" />
-        <Entry id="0x3E728AE5"  name="np_trophy_util_3E728AE5" />
+        <Entry id="0x3D49F10C"  name="npTrophyUtilTermVsh" />
+        <Entry id="0x3E728AE5"  name="npTrophyUtilAbortCtx" />
         <Entry id="0x45E970CC"  name="np_trophy_util_45E970CC" />
         <Entry id="0x48CA3C94"  name="np_trophy_util_48CA3C94" />
         <Entry id="0x50AB20C9"  name="np_trophy_util_50AB20C9" />
@@ -7318,8 +7318,8 @@
         <Entry id="0xC91B9E46"  name="canonPrintSetPrinter" />
         <Entry id="0xFF128226"  name="canonPrintStartJob" />
         <Entry id="0x91C274F8"  name="canonPrintStartPage" />
-        <Entry id="0x03AD3213"  name="print_canon_library_03AD3213" />
-        <Entry id="0x3D9EACE4"  name="print_canon_library_3D9EACE4" />
+        <Entry id="0x03AD3213"  name="canonPrintSetPrintParam" />
+        <Entry id="0x3D9EACE4"  name="canonPrintSetPrinterInfo" />
         <Entry id="0x5BD386E8"  name="print_canon_library_5BD386E8" />
         <Entry id="0x7DA5A0F9"  name="print_canon_library_7DA5A0F9" />
         <Entry id="0x8A72766B"  name="print_canon_library_8A72766B" />
@@ -7346,12 +7346,12 @@
         <Entry id="0x4D1A1BC3"  name="dlnaPrintStartJob" />
         <Entry id="0x58FF49AC"  name="dlnaPrintStartPage" />
         <Entry id="0x2B8E1813"  name="print_dlna_library_2B8E1813" />
-        <Entry id="0x446C54E1"  name="print_dlna_library_446C54E1" />
+        <Entry id="0x446C54E1"  name="dlnaPrintSetPrinterInfo" />
         <Entry id="0x584FAAF7"  name="print_dlna_library_584FAAF7" />
         <Entry id="0xA57913ED"  name="print_dlna_library_A57913ED" />
         <Entry id="0xB1FCA1E9"  name="print_dlna_library_B1FCA1E9" />
         <Entry id="0xB9CA05EB"  name="print_dlna_library_B9CA05EB" />
-        <Entry id="0xBB69077E"  name="print_dlna_library_BB69077E" />
+        <Entry id="0xBB69077E"  name="dlnaPrintSetPrintParam" />
         <Entry id="0xEA199009"  name="print_dlna_library_EA199009" />
         <Entry id="0x9B1A2D56"  name="dlnaPrintNotifyIpChanged" />
     </Group>
@@ -7378,9 +7378,9 @@
         <Entry id="0x13B7B051"  name="print_epson_library_13B7B051" />
         <Entry id="0x168C3C4A"  name="print_epson_library_168C3C4A" />
         <Entry id="0x21F0D370"  name="print_epson_library_21F0D370" />
-        <Entry id="0x38F845A9"  name="print_epson_library_38F845A9" />
+        <Entry id="0x38F845A9"  name="epsonPrintSetPrintParam" />
         <Entry id="0x4194976B"  name="print_epson_library_4194976B" />
-        <Entry id="0xC1CE0DBF"  name="print_epson_library_C1CE0DBF" />
+        <Entry id="0xC1CE0DBF"  name="epsonPrintSetPrinterInfo" />
     </Group>
     <Group>
         <Name>qgl_base</Name>
@@ -9806,7 +9806,7 @@
         <Entry id="0x8E06D13B"  name="sys_config_unregister_io_error_handler" />
         <Entry id="0x5F81900C"  name="sys_config_unregister_service" />
         <Entry id="0x10DA8DCC"  name="sys_io_10DA8DCC" />
-        <Entry id="0x13ED2BA4"  name="sys_io_13ED2BA4" />
+        <Entry id="0x13ED2BA4"  name="cellPadGetDataInternal" />
         <Entry id="0x3733EA3C"  name="sys_io_3733EA3C" />
         <Entry id="0x5C016E79"  name="sys_io_5C016E79" />
         <Entry id="0x7009B738"  name="sys_io_7009B738" />
@@ -13351,7 +13351,7 @@
         <Entry id="0xAFE34072"  name="vshnet_AFE34072" />
         <Entry id="0xB07041BE"  name="vshnet_B07041BE" />
         <Entry id="0xB174486D"  name="vshnet_B174486D" />
-        <Entry id="0xB4F8BE6E"  name="vshnet_B4F8BE6E" />
+        <Entry id="0xB4F8BE6E"  name="sceNpMatching2GetSignalingOptParamLocalVsh" />
         <Entry id="0xB4FD3737"  name="vshnet_B4FD3737" />
         <Entry id="0xB5E257AF"  name="vshnet_B5E257AF" />
         <Entry id="0xB7F9023C"  name="vshnet_B7F9023C" />
@@ -13374,7 +13374,7 @@
         <Entry id="0xC5945CC2"  name="vshnet_C5945CC2" />
         <Entry id="0xC7741E07"  name="vshnet_C7741E07" />
         <Entry id="0xC84B6C8C"  name="vshnet_C84B6C8C" />
-        <Entry id="0xC8C1AF9C"  name="vshnet_C8C1AF9C" />
+        <Entry id="0xC8C1AF9C"  name="_sceNpMatching2Free" />
         <Entry id="0xC94EB065"  name="vshnet_C94EB065" />
         <Entry id="0xCA22FF06"  name="vshnet_CA22FF06" />
         <Entry id="0xCB90E87F"  name="vshnet_CB90E87F" />
@@ -13390,7 +13390,7 @@
         <Entry id="0xD4124A71"  name="vshnet_D4124A71" />
         <Entry id="0xD4D3F2AB"  name="vshnet_D4D3F2AB" />
         <Entry id="0xD4FEADB8"  name="vshnet_D4FEADB8" />
-        <Entry id="0xD61DF762"  name="vshnet_D61DF762" />
+        <Entry id="0xD61DF762"  name="_sceNpMatching2Malloc" />
         <Entry id="0xD8179B94"  name="vshnet_D8179B94" />
         <Entry id="0xD9CA7733"  name="vshnet_D9CA7733" />
         <Entry id="0xDADFAF66"  name="vshnet_DADFAF66" />
@@ -13427,7 +13427,7 @@
         <Entry id="0xF66088D8"  name="vshnet_F66088D8" />
         <Entry id="0xF87F7C01"  name="vshnet_F87F7C01" />
         <Entry id="0xF8DDFB99"  name="vshnet_F8DDFB99" />
-        <Entry id="0xFA1A13F3"  name="vshnet_FA1A13F3" />
+        <Entry id="0xFA1A13F3"  name="sceUpdateDownloadConnectServer2" />
         <Entry id="0xFA46B96A"  name="vshnet_FA46B96A" />
         <Entry id="0xFA6354BF"  name="vshnet_FA6354BF" />
         <Entry id="0xFD6C8563"  name="vshnet_FD6C8563" />
