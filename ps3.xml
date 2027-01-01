@@ -339,6 +339,10 @@
         <Entry id="0xF960FCA7"  name="cellApostSrcTruncate" />
         <Entry id="0xB3226E6A"  name="cellApostSrcTruncateHandle" />
         <Entry id="0xCAA48B00"  name="cellApostSrc_CAA48B00" />
+        <Entry id="0x736513CA"  name="cellApostSrcAdjustFirst" />
+        <Entry id="0xC4248C51"  name="cellApostSrcAdjustLast" />
+        <Entry id="0x7156446D"  name="cellApostSrcInitialize3" />
+        <Entry id="0x35506005"  name="cellApostSrcProcessAsync" />
     </Group>
     <Group>
         <Name>cellApostSrcEQAlc</Name>
@@ -503,6 +507,7 @@
         <Entry id="0x81B22CA8"  name="cellAtracMultiSetDataAndGetMemSize" />
         <Entry id="0xDA43F526"  name="cellAtracMultiSetLoopNum" />
         <Entry id="0x659775FB"  name="cellAtracMultiSetSecondBuffer" />
+        <Entry id="0xF197CCAA"  name="cellAtracMultiGetSamplingRate" />
     </Group>
     <Group>
         <Name>cellAtracXdec</Name>
@@ -629,6 +634,8 @@
         <Entry id="0xC70852E1"  name="cellAvcEnc_C70852E1" />
         <Entry id="0xEC6AE3E8"  name="cellAvcEnc_EC6AE3E8" />
         <Entry id="0xF2C54F19"  name="cellAvcEnc_F2C54F19" />
+        <Entry id="0xEAD8FDBD"  name="cellAvcEncCancelFrame" />
+        <Entry id="0x42D04FC8"  name="cellAvcEncReopen" />
     </Group>
     <Group>
         <Name>cellAvcEncSmall</Name>
@@ -664,6 +671,8 @@
         <Entry id="0x86B90F60"  name="cellAvcEncSmall_86B90F60" />
         <Entry id="0x9B749202"  name="cellAvcEncSmall_9B749202" />
         <Entry id="0xA5E2B77D"  name="cellAvcEncSmall_A5E2B77D" />
+        <Entry id="0xE21F35DE"  name="cellAvcEncSmallCancelFrame" />
+        <Entry id="0x74FCED35"  name="cellAvcEncSmallReopen" />
     </Group>
     <Group>
         <Name>cellAvchatJpgDec</Name>
@@ -674,12 +683,14 @@
         <Entry id="0x943A6675"  name="cellAvchatJpgDecOpenExt" />
         <Entry id="0x0E520B15"  name="cellAvchatJpgDecQueryAttr" />
         <Entry id="0x4D99E6DF"  name="cellAvchatJpgDecSetEventInfo" />
+        <Entry id="0xEF9E83D2"  name="cellAvchatJpgDecDecodeData2" />
     </Group>
     <Group>
         <Name>cellBGDLUtility</Name>
         <Entry id="0x4E9BB95B"  name="cellBGDLGetInfo" />
         <Entry id="0x74E57BDF"  name="cellBGDLGetMode" />
         <Entry id="0x7E134A90"  name="cellBGDLSetMode" />
+        <Entry id="0x2AB0D183"  name="cellBGDLGetInfo2" />
     </Group>
     <Group>
         <Name>cellCamera</Name>
@@ -1226,6 +1237,7 @@
         <Entry id="0x5A067101"  name="cellGame_5A067101" />
         <Entry id="0x78C7CBB5"  name="cellGame_78C7CBB5" />
         <Entry id="0x9C79F4F1"  name="cellGame_9C79F4F1" />
+        <Entry id="0xAF09DAE3"  name="cellGameSetParamInt" />
     </Group>
     <Group>
         <Name>cellGameExec</Name>
@@ -1346,7 +1358,7 @@
         <Entry id="0xB9AEE07B"  name="_cellGcmSetVout" />
         <Entry id="0xC75E6A6C"  name="cellGcmOsd_C75E6A6C" />
         <Entry id="0xDEC33B37"  name="_cellGcmFunc16" />
-        <Entry id="0xDFABCE03"  name="cellGcmOsd_DFABCE03" />
+        <Entry id="0xDFABCE03"  name="cellGcmResetFlipVFrequency" />
         <Entry id="0xE9C338A7"  name="cellGcmGetChannelId" />
         <Entry id="0xEC94D8A4"  name="cellGcmSetWriteGlobalLabel" />
         <Entry id="0xF06FA40D"  name="cellGcmGetLastFlipField" />
@@ -1454,6 +1466,15 @@
         <Entry id="0xCE4CFF67"  name="cellGcmSys_CE4CFF67" />
         <Entry id="0xD4F50FB4"  name="cellGcmSys_D4F50FB4" />
         <Entry id="0xF8ED7BE5"  name="cellGcmSys_F8ED7BE5" />
+        <Entry id="0x32D3AA9F"  name="_cellGcmSetFlipCommand2" />
+        <Entry id="0x05A1377A"  name="cellGcmGetFlipStatus2" />
+        <Entry id="0x5868A9F7"  name="cellGcmGetLastFlipTime2" />
+        <Entry id="0xBCFECDAE"  name="cellGcmGetVBlankCount2" />
+        <Entry id="0x1A65F1CF"  name="cellGcmResetFlipStatus2" />
+        <Entry id="0x0E5FE585"  name="cellGcmSetFlipHandler2" />
+        <Entry id="0x7A077DCC"  name="cellGcmSetFlipImmediate2" />
+        <Entry id="0x55B4350B"  name="cellGcmSetFlipMode2" />
+        <Entry id="0xA5151B13"  name="cellGcmSetFlipStatus2" />
     </Group>
     <Group>
         <Name>cellGifDec</Name>
@@ -1719,6 +1740,7 @@
         <Entry id="0x24E9D8FC"  name="cellImeJpSetKanaInputMode" />
         <Entry id="0xAA2A3287"  name="cellImeJpShortenConvertArea" />
         <Entry id="0xBD679CC1"  name="cellImeJpTemporalConfirm" />
+        <Entry id="0xCEB2EB36"  name="cellImeJpOpenExt" />
     </Group>
     <Group>
         <Name>cellJpgDec</Name>
@@ -1762,6 +1784,14 @@
         <Entry id="0x2AE79BE8"  name="cellJpgEncWaitForInput" />
         <Entry id="0x9B4E3A74"  name="cellJpgEncWaitForOutput" />
         <Entry id="0xC606034C"  name="cellJpgEnc_C606034C" />
+        <Entry id="0x0DB3FD1D"  name="cellJpgEncCoreEncodeData3" />
+        <Entry id="0xE3A0827E"  name="cellJpgEncCoreWriteHeader2" />
+        <Entry id="0x9898E09A"  name="cellJpgEncCreate" />
+        <Entry id="0xDDFC61F5"  name="cellJpgEncDestroy" />
+        <Entry id="0x0C4520A0"  name="cellJpgEncEncodeData" />
+        <Entry id="0x6883590E"  name="cellJpgEncExtCreate" />
+        <Entry id="0xED2F59EB"  name="cellJpgEncWriteHeader" />
+        <Entry id="0x807DC6F2"  name="cellJpgEncWriteMarkerSegment" />
     </Group>
     <Group>
         <Name>cellKey2char</Name>
@@ -1992,7 +2022,7 @@
         <Entry id="0xB51A9CCB"  name="naacEncReleaseInstance" />
         <Entry id="0x3DCC2354"  name="naacEncSetPCE" />
         <Entry id="0x10A0D883"  name="cellM2AACenc_spurs_10A0D883" />
-        <Entry id="0x22A568AF"  name="cellM2AACenc_spurs_22A568AF" />
+        <Entry id="0x22A568AF"  name="naacEncEncodeBegin" />
         <Entry id="0x23E72363"  name="cellM2AACenc_spurs_23E72363" />
         <Entry id="0x29E9B27B"  name="cellM2AACenc_spurs_29E9B27B" />
         <Entry id="0x3FA9D239"  name="cellM2AACenc_spurs_3FA9D239" />
@@ -2005,7 +2035,7 @@
         <Entry id="0x94026354"  name="cellM2AACenc_spurs_94026354" />
         <Entry id="0x9FA1B428"  name="cellM2AACenc_spurs_9FA1B428" />
         <Entry id="0xA6AF1A6C"  name="cellM2AACenc_spurs_A6AF1A6C" />
-        <Entry id="0xA8E09240"  name="cellM2AACenc_spurs_A8E09240" />
+        <Entry id="0xA8E09240"  name="naacEncFlushBegin" />
         <Entry id="0xC487F796"  name="cellM2AACenc_spurs_C487F796" />
         <Entry id="0xE6654A42"  name="cellM2AACenc_spurs_E6654A42" />
     </Group>
@@ -2068,6 +2098,8 @@
         <Entry id="0xAB3B08B2"  name="cellM4vEnc_AB3B08B2" />
         <Entry id="0xCCFEC845"  name="cellM4vEnc_CCFEC845" />
         <Entry id="0xEEE3E3FF"  name="cellM4vEnc_EEE3E3FF" />
+        <Entry id="0x3BE4620C"  name="cellM4vEncCancelFrame" />
+        <Entry id="0x3124A0E0"  name="cellM4vEncReopen" />
     </Group>
     <Group>
         <Name>cellMcadpt</Name>
@@ -2462,6 +2494,14 @@
         <Entry id="0xC271CD74"  name="cellPngEncSetPLTE" />
         <Entry id="0xF047B9AC"  name="cellPngEncSetoFFs" />
         <Entry id="0xF94504B8"  name="cellPngEncSetsBIT" />
+        <Entry id="0x44616414"  name="cellPngEncCoreClose" />
+        <Entry id="0x3C413AC6"  name="cellPngEncCoreCreate" />
+        <Entry id="0xF8418255"  name="cellPngEncCoreDestroy" />
+        <Entry id="0x99A14141"  name="cellPngEncCoreEncodeData" />
+        <Entry id="0x0695A4B8"  name="cellPngEncCoreExtCreate" />
+        <Entry id="0x8A96E574"  name="cellPngEncCoreOpen" />
+        <Entry id="0xE806D0F2"  name="cellPngEncCoreOpen2" />
+        <Entry id="0x27E7BD51"  name="cellPngEncCoreWriteHeader" />
     </Group>
     <Group>
         <Name>cellPrintUtility</Name>
@@ -2608,6 +2648,8 @@
         <Entry id="0x384BA777"  name="cellRudpSetOption" />
         <Entry id="0x48D3EEAC"  name="cellRudpTerminate" />
         <Entry id="0x48C001B0"  name="cellRudpWrite" />
+        <Entry id="0x9AA6A321"  name="cellRudpAccept" />
+        <Entry id="0xB988502C"  name="cellRudpListen" />
     </Group>
     <Group>
         <Name>cellSail</Name>
@@ -3073,6 +3115,7 @@
         <Entry id="0x0EB4BC38"  name="cellSpursWorkloadAttributeSetShutdownCompletionEventHook" />
         <Entry id="0x5C3A614C"  name="cellSpurs_5C3A614C" />
         <Entry id="0x31F5196B"  name="cellSpursRemoveSystemWorkloadForUtility" />
+        <Entry id="0xD9A9C592"  name="cellSpursAddSystemWorkloadForUtility" />
     </Group>
     <Group>
         <Name>cellSpursJq</Name>
@@ -3265,6 +3308,70 @@
         <Entry id="0x597BE64A"  name="cellSsl_597BE64A" />
         <Entry id="0x86C38810"  name="cellSsl_86C38810" />
         <Entry id="0xE95B6A4C"  name="cellSsl_E95B6A4C" />
+        <Entry id="0x97926A8F"  name="BIO_copy_next_retry" />
+        <Entry id="0xCCDD8C1E"  name="BIO_dup_chain" />
+        <Entry id="0xCDCFF28D"  name="BIO_f_buffer" />
+        <Entry id="0x793621F0"  name="BIO_free_all" />
+        <Entry id="0xA1107B82"  name="BIO_gets" />
+        <Entry id="0xECD34D16"  name="BIO_new" />
+        <Entry id="0xF19E8394"  name="BIO_pop" />
+        <Entry id="0xB8691B76"  name="BIO_push" />
+        <Entry id="0x313D0FBD"  name="BIO_read" />
+        <Entry id="0x641DB1EE"  name="BIO_s_mem" />
+        <Entry id="0xA5600B90"  name="BIO_s_socket" />
+        <Entry id="0x10EC16F7"  name="BIO_set_flags" />
+        <Entry id="0x2E7CA0B0"  name="BIO_write" />
+        <Entry id="0x7F360C71"  name="ERR_free_strings" />
+        <Entry id="0xDA91CBE9"  name="ERR_lib_error_string" />
+        <Entry id="0xB7DD4A3B"  name="ERR_print_errors" />
+        <Entry id="0x112AB395"  name="ERR_put_error" />
+        <Entry id="0xE9272C08"  name="ERR_reason_error_string" />
+        <Entry id="0x3B04BEA0"  name="ERR_remove_state" />
+        <Entry id="0x357EEB91"  name="EVP_PKEY_new" />
+        <Entry id="0x54D9176E"  name="PEM_ASN1_read_bio" />
+        <Entry id="0xB005B340"  name="PEM_do_header" />
+        <Entry id="0xD328FAE3"  name="PEM_get_EVP_CIPHER_CTX" />
+        <Entry id="0xA27F3944"  name="RSA_dup" />
+        <Entry id="0xC8BC07C3"  name="RSA_free" />
+        <Entry id="0x1D56E3DA"  name="RSA_new" />
+        <Entry id="0xDB4B8E41"  name="RSA_size" />
+        <Entry id="0xAB5B0860"  name="SSLCERT_PKEY_get_info" />
+        <Entry id="0x3D00D9C2"  name="SSLCERT_PKEY_set_info" />
+        <Entry id="0x2C358A3A"  name="SSLCERT_get_key_usage_int" />
+        <Entry id="0x0FB0A31F"  name="SSLCERT_get_version" />
+        <Entry id="0xDBAFE5EF"  name="SSL_CTX_add_client_CA" />
+        <Entry id="0x0C6B2507"  name="SSL_CTX_add_session" />
+        <Entry id="0x3EE272B2"  name="SSL_CTX_check_private_key" />
+        <Entry id="0xE5995675"  name="SSL_CTX_flush_sessions" />
+        <Entry id="0xA4928CEB"  name="SSL_CTX_remove_session" />
+        <Entry id="0xC6FF78C9"  name="SSL_CTX_set_cipher_list" />
+        <Entry id="0xFCFD455A"  name="SSL_CTX_set_client_cert_cb" />
+        <Entry id="0xBA4F76AD"  name="SSL_CTX_set_timeout" />
+        <Entry id="0x7D2B7A2D"  name="SSL_SESSION_hash" />
+        <Entry id="0x211325E6"  name="SSL_alert_desc_string" />
+        <Entry id="0xA81E2FA8"  name="SSL_alert_type_string" />
+        <Entry id="0x12E00FE5"  name="SSL_connect" />
+        <Entry id="0xCBAC5333"  name="SSL_get_SSL_CTX" />
+        <Entry id="0x0A14129F"  name="SSL_get_client_CA_list" />
+        <Entry id="0x32A25AA5"  name="SSL_get_default_timeout" />
+        <Entry id="0xEA594971"  name="SSL_get_session" />
+        <Entry id="0x8F7DE667"  name="SSL_get_shutdown" />
+        <Entry id="0xA4B5F369"  name="SSL_get_verify_depth" />
+        <Entry id="0x0ECBE63D"  name="SSL_get_verify_result" />
+        <Entry id="0x4DADD7AD"  name="SSL_get_wbio" />
+        <Entry id="0xACA4A2E8"  name="SSL_load_error_strings" />
+        <Entry id="0x25816289"  name="SSL_rstate_string" />
+        <Entry id="0x73B5A95E"  name="SSL_rstate_string_long" />
+        <Entry id="0xACA857DE"  name="SSL_set_accept_state" />
+        <Entry id="0x32F3FC22"  name="SSL_set_shutdown" />
+        <Entry id="0xC2A5E3DB"  name="SSL_set_verify_result" />
+        <Entry id="0xC8563E5C"  name="SSL_state_string" />
+        <Entry id="0x19273856"  name="SSL_use_PrivateKey" />
+        <Entry id="0xF6EE6EE7"  name="SSL_use_certificate" />
+        <Entry id="0xEFE188A4"  name="SSLv3_server_method" />
+        <Entry id="0x688B1C0D"  name="TLSv1_server_method" />
+        <Entry id="0x45EB32A1"  name="X509_verify_cert_error_string" />
+        <Entry id="0xCCD98BC1"  name="d2i_PrivateKey" />
     </Group>
     <Group>
         <Name>cellSubDisplay</Name>
@@ -3613,6 +3720,7 @@
         <Entry id="0x1D58430F"  name="cellSysutil_1D58430F" />
         <Entry id="0x44F288A7"  name="cellSysutil_44F288A7" />
         <Entry id="0x987D910E"  name="cellSysutil_987D910E" />
+        <Entry id="0xE64582B3"  name="cellOskDialogLoadAsyncExt" />
     </Group>
     <Group>
         <Name>cellSysutilAp</Name>
@@ -3731,6 +3839,8 @@
         <Entry id="0xC7020F62"  name="cellVideoOutSetGamma" />
         <Entry id="0x1CFA1A11"  name="cellVideoOutSetXVColor" />
         <Entry id="0x269FFEDD"  name="cellVideoOutSetupDisplay" />
+        <Entry id="0xFA611DF4"  name="cellAudioOutConfigure2" />
+        <Entry id="0x44D2BA34"  name="cellAudioOutGetConfiguration2" />
     </Group>
     <Group>
         <Name>cellSysutilMisc</Name>
@@ -3789,6 +3899,8 @@
         <Entry id="0x90460081"  name="cellUsbdUnregisterExtraLdd" />
         <Entry id="0x64951AC7"  name="cellUsbdUnregisterLdd" />
         <Entry id="0x252CE24F"  name="cellUsbd_252CE24F" />
+        <Entry id="0x7D220599"  name="cellUsbdAllocateSharedMemory" />
+        <Entry id="0xA0ED322E"  name="cellUsbdGetFrameNumber" />
     </Group>
     <Group>
         <Name>cellUsbPspcm</Name>
@@ -3901,7 +4013,7 @@
     </Group>
     <Group>
         <Name>DebugAgentPrxLib</Name>
-        <Entry id="0x6C7E2302"  name="DebugAgentPrxLib_6C7E2302" />
+        <Entry id="0x6C7E2302"  name="DebugAgentPrxMain" />
     </Group>
     <Group>
         <Name>esecron</Name>
@@ -4255,6 +4367,7 @@
         <Entry id="0x6B49A7C7"  name="smvd2ReleasePicture" />
         <Entry id="0x96C2A2D9"  name="smvd2SetAuxData" />
         <Entry id="0x5A0355CF"  name="smvd2SetDecodeMode" />
+        <Entry id="0x1A5B72DD"  name="smvd2DecodePicture2" />
     </Group>
     <Group>
         <Name>libsmvd4</Name>
@@ -4363,6 +4476,7 @@
         <Entry id="0x383CBE2F"  name="svc1dSetAuxData" />
         <Entry id="0xFE0E34B8"  name="svc1dSetDecodeMode" />
         <Entry id="0xA8E94A19"  name="svc1dSetPictureSize" />
+        <Entry id="0x4F4EEE83"  name="svc1dDecodePicture2" />
     </Group>
     <Group>
         <Name>libvdec</Name>
@@ -4385,6 +4499,8 @@
         <Entry id="0xC757C2AA"  name="cellVdecStartSeq" />
         <Entry id="0xEBB8E70A"  name="cellVdecStartSeqExt" />
         <Entry id="0x085A7ECB"  name="_cell_vdec_prx_ver" />
+        <Entry id="0x1533C6A9"  name="cellVdecDecodeAuEx2" />
+        <Entry id="0x8F6E2CA0"  name="cellVdecGetPicItemEx" />
     </Group>
     <Group>
         <Name>mintx_client</Name>
@@ -5733,7 +5849,7 @@
         <Entry id="0xACD17DD8"  name="msmw1_ACD17DD8" />
         <Entry id="0xAE24C113"  name="msmw1_AE24C113" />
         <Entry id="0xAE3D68FF"  name="msmw1_AE3D68FF" />
-        <Entry id="0xB01651E0"  name="msmw1_B01651E0" />
+        <Entry id="0xB01651E0"  name="smf_ApPs_GetMetaDataNum" />
         <Entry id="0xB2F3E74F"  name="msmw1_B2F3E74F" />
         <Entry id="0xB3A1A518"  name="msmw1_B3A1A518" />
         <Entry id="0xB3EDEAE8"  name="msmw1_B3EDEAE8" />
@@ -5783,6 +5899,8 @@
         <Entry id="0xFA248D0B"  name="msmw1_FA248D0B" />
         <Entry id="0xFDB9705D"  name="msmw1_FDB9705D" />
         <Entry id="0x5004DF1E"  name="msmw_ReplaceFileIo" />
+        <Entry id="0x701F6FC6"  name="smf_ApPs_GetAVCDecoderConfigInfoExt" />
+        <Entry id="0xB874CADD"  name="smf_ApPs_GetAVCSeqParamSetExt" />
     </Group>
     <Group>
         <Name>msmw2</Name>
@@ -5889,6 +6007,7 @@
         <Entry id="0xF9FEF1F1"  name="msmw2_F9FEF1F1" />
         <Entry id="0xFBCD196F"  name="msmw2_FBCD196F" />
         <Entry id="0xFEFAED55"  name="msmw2_FEFAED55" />
+        <Entry id="0x0B6CCC14"  name="cellMgVideoEncryptSample" />
     </Group>
     <Group>
         <Name>netctl_main</Name>
@@ -5932,6 +6051,8 @@
         <Entry id="0x9180E77C"  name="sceNpFbUtilInit" />
         <Entry id="0xFB07BD72"  name="sceNpFbUtilStreamPublishExt" />
         <Entry id="0x5E499A12"  name="sceNpFbUtilTerm" />
+        <Entry id="0xDE4BE899"  name="sceNpFbUtilGetSignature" />
+        <Entry id="0xF12CE769"  name="sceNpFbUtilStreamPublish" />
     </Group>
     <Group>
         <Name>np_trophy_util</Name>
@@ -8182,6 +8303,7 @@
         <Entry id="0x2FE0DA7D"  name="sceNpMatching2Term" />
         <Entry id="0x23009D07"  name="sceNpMatching2Term2" />
         <Entry id="0x8E930999"  name="sceNpUtilBuildCdnUrl" />
+        <Entry id="0x3D6ABE37"  name="sceNpAuthGetAuthorizationCode2" />
     </Group>
     <Group>
         <Name>sceNpBasicLimited</Name>
@@ -8985,7 +9107,7 @@
         <Entry id="0x832304BC"  name="sdk_832304BC"  ctype="int sdk_832304BC(int portNo, uint16_t * status_level)" />
         <Entry id="0x8EFAF138"  name="sdk_8EFAF138" />
         <Entry id="0x96FE7939"  name="sdk_96FE7939" />
-        <Entry id="0xA2BF1C3A"  name="sdk_A2BF1C3A" />
+        <Entry id="0xA2BF1C3A"  name="cellUsbbtaudioGetInfo" />
         <Entry id="0xA3ED6917"  name="sdk_A3ED6917" />
         <Entry id="0xA9009E9F"  name="sdk_A9009E9F" />
         <Entry id="0xB5BB1EF4"  name="sdk_B5BB1EF4" />
@@ -8995,7 +9117,7 @@
         <Entry id="0xCAE48D42"  name="cellFontFTGetStubRevisionFlags" />
         <Entry id="0xD7A665F4"  name="sdk_D7A665F4" />
         <Entry id="0xDF2DCF22"  name="sdk_DF2DCF22" />
-        <Entry id="0xDFABCE03"  name="sdk_DFABCE03" />
+        <Entry id="0xDFABCE03"  name="cellGcmResetFlipVFrequency" />
         <Entry id="0xE0B77114"  name="sdk_E0B77114" />
         <Entry id="0xE5A389E4"  name="sdk_E5A389E4" />
         <Entry id="0xFF17D731"  name="sdk_FF17D731" />
@@ -9368,6 +9490,7 @@
         <Entry id="0x4FC39E50"  name="silk_npflashplayer9_4FC39E50" />
         <Entry id="0xDD9F59EB"  name="silk_npflashplayer9_DD9F59EB" />
         <Entry id="0xDFC8577A"  name="silk_npflashplayer9_DFC8577A" />
+        <Entry id="0x0B712E67"  name="set_npflashplayer9_dllentry" />
     </Group>
     <Group>
         <Name>stdc</Name>
@@ -13155,7 +13278,7 @@
         <Entry id="0x1A131AD0"  name="vshnet_1A131AD0" />
         <Entry id="0x1AAA7568"  name="vshnet_1AAA7568" />
         <Entry id="0x1B0A2B4D"  name="vshnet_1B0A2B4D" />
-        <Entry id="0x1B9A3AAE"  name="vshnet_1B9A3AAE" />
+        <Entry id="0x1B9A3AAE"  name="sceNp2StepLoginStart" />
         <Entry id="0x1CE4ABD3"  name="vshnet_1CE4ABD3" />
         <Entry id="0x1D071824"  name="vshnet_1D071824" />
         <Entry id="0x1FA25660"  name="vshnet_1FA25660" />
@@ -13172,7 +13295,7 @@
         <Entry id="0x2AEE464C"  name="vshnet_2AEE464C" />
         <Entry id="0x2E7F4301"  name="vshnet_2E7F4301" />
         <Entry id="0x2F9E691F"  name="vshnet_2F9E691F" />
-        <Entry id="0x3052182A"  name="vshnet_3052182A" />
+        <Entry id="0x3052182A"  name="sceNpManagerCacheSaveVsh" />
         <Entry id="0x30671614"  name="vshnet_30671614" />
         <Entry id="0x30F07C05"  name="vshnet_30F07C05" />
         <Entry id="0x318DE631"  name="vshnet_318DE631" />
@@ -13312,12 +13435,12 @@
         <Entry id="0x91FC9948"  name="vshnet_91FC9948" />
         <Entry id="0x924CA6E2"  name="vshnet_924CA6E2" />
         <Entry id="0x93DB2FC3"  name="vshnet_93DB2FC3" />
-        <Entry id="0x965A7E9D"  name="vshnet_965A7E9D" />
+        <Entry id="0x965A7E9D"  name="sceNetHttpXmlNotifyPluginEnd" />
         <Entry id="0x973340C6"  name="vshnet_973340C6" />
         <Entry id="0x97425FF4"  name="vshnet_97425FF4" />
         <Entry id="0x977FE1DA"  name="vshnet_977FE1DA" />
         <Entry id="0x97FAA480"  name="vshnet_97FAA480" />
-        <Entry id="0x98EBFC9D"  name="vshnet_98EBFC9D" />
+        <Entry id="0x98EBFC9D"  name="sceNpUtilChar2AccountId" />
         <Entry id="0x9905F8F2"  name="vshnet_9905F8F2" />
         <Entry id="0x993581CD"  name="vshnet_993581CD" />
         <Entry id="0x99536505"  name="vshnet_99536505" />
@@ -13386,12 +13509,12 @@
         <Entry id="0xD311E037"  name="vshnet_D311E037" />
         <Entry id="0xD311F021"  name="vshnet_D311F021" />
         <Entry id="0xD34416D9"  name="vshnet_D34416D9" />
-        <Entry id="0xD3838A86"  name="vshnet_D3838A86" />
+        <Entry id="0xD3838A86"  name="sceNetHttpXmlGetAvatarCategories" />
         <Entry id="0xD4124A71"  name="vshnet_D4124A71" />
         <Entry id="0xD4D3F2AB"  name="vshnet_D4D3F2AB" />
         <Entry id="0xD4FEADB8"  name="vshnet_D4FEADB8" />
         <Entry id="0xD61DF762"  name="_sceNpMatching2Malloc" />
-        <Entry id="0xD8179B94"  name="vshnet_D8179B94" />
+        <Entry id="0xD8179B94"  name="sceNp2StepLoginStop" />
         <Entry id="0xD9CA7733"  name="vshnet_D9CA7733" />
         <Entry id="0xDADFAF66"  name="vshnet_DADFAF66" />
         <Entry id="0xDB49A61D"  name="vshnet_DB49A61D" />
@@ -13432,6 +13555,10 @@
         <Entry id="0xFA6354BF"  name="vshnet_FA6354BF" />
         <Entry id="0xFD6C8563"  name="vshnet_FD6C8563" />
         <Entry id="0xFF4CD1FC"  name="vshnet_FF4CD1FC" />
+        <Entry id="0x55BCC2B2"  name="sceNetHttpXmlUbsRecvSaveData" />
+        <Entry id="0x992CA5F0"  name="sceNetHttpXmlUbsSendIconData" />
+        <Entry id="0x8698EA91"  name="sceNetHttpXmlUbsSendSaveData" />
+        <Entry id="0xC3C44417"  name="sceNpUtilGetAccountIdHash" />
     </Group>
     <Group>
         <Name>vshtask</Name>
@@ -13575,6 +13702,7 @@
         <Entry id="0xB5648880"  name="x3_B5648880" />
         <Entry id="0xE74BD9CC"  name="x3_E74BD9CC" />
         <Entry id="0xE7EF97ED"  name="x3_E7EF97ED" />
+        <Entry id="0x5C65B0A0"  name="xErrorLookUp" />
     </Group>
     <Group>
         <Name>x3_amgsdk</Name>
@@ -14882,6 +15010,21 @@
         <Entry id="0x3F1FEAFB"  name="_cellAudioPathThruSpdifGetByteOffset" />
         <Entry id="0x7F6BE69F"  name="_cellAudioSetAppDuckingLevel" />
         <Entry id="0x1170A5EA"  name="_cellAudioSetAudioEventCallback_pathThrough" />
+        <Entry id="0x2679B676"  name="_cellAudioAudioPathThroughLRCK_idle" />
+        <Entry id="0xD7078B21"  name="_cellAudioControlChatPlayback" />
+        <Entry id="0xF0E7FF3B"  name="_cellAudioDDE_close" />
+        <Entry id="0x7ABA6C84"  name="_cellAudioDDE_open" />
+        <Entry id="0x7927A55F"  name="_cellAudioDDE_start" />
+        <Entry id="0xC776C092"  name="_cellAudioDDE_stop" />
+        <Entry id="0xFA34CD53"  name="_cellAudioGetRsxDmaInfo" />
+        <Entry id="0xC6C8C4D0"  name="_cellAudioOpenChatPlayback" />
+        <Entry id="0x4EA723F1"  name="_cellAudioOutputBufferGetInfo" />
+        <Entry id="0x96541926"  name="_cellAudioPathThroughHDMI_samplingFrequency" />
+        <Entry id="0xE2AB9781"  name="_cellAudioPathThroughSpdifSetDataFormat" />
+        <Entry id="0xE1D93ED9"  name="_cellAudioPutChatPlaybackNoBlocking4" />
+        <Entry id="0xD82B5FA4"  name="_cellAudioStopRSX" />
+        <Entry id="0x28740582"  name="_cellAudioSysSpuChainRemoveId" />
+        <Entry id="0x98C9D162"  name="_cellAudioSysSpuChainSetId" />
     </Group>
     <Group>
         <Name>sceAtrac3plus</Name>
@@ -14962,6 +15105,9 @@
         <Entry id="0xB89105CA"  name="cellDtcpIpSeek" />
         <Entry id="0xCB1E777F"  name="cellDtcpIpStartSequence" />
         <Entry id="0xB2176B06"  name="cellDtcpIpStopSequence" />
+        <Entry id="0x9ADE62E5"  name="cellDtcpIpInitialize" />
+        <Entry id="0xE0ACE309"  name="cellDtcpIpSetEncryptedData" />
+        <Entry id="0xFB12B7FC"  name="cellDtcpIpSuspendActivationForDebug" />
     </Group>
     <Group>
         <Name>cellDtcpIpUtilityClearTextByte</Name>
@@ -14973,6 +15119,7 @@
         <Entry id="0x2070C99E"  name="cellDtcpIpSetByteSeekRange" />
         <Entry id="0x0AA9D63F"  name="cellDtcpIpStartAuthentication" />
         <Entry id="0x550D3527"  name="cellDtcpIpStopAuthentication" />
+        <Entry id="0x545E08CB"  name="cellDtcpIpInitializeEx" />
     </Group>
     <Group>
         <Name>cellDtcpIpUtilityMove</Name>
@@ -15002,6 +15149,9 @@
         <Entry id="0xF6AC8593"  name="isoIoPollAsync" />
         <Entry id="0x102ACE9C"  name="isoIoWaitAsync" />
         <Entry id="0x8F5FA1EE"  name="isoIoWaitAsyncCB" />
+        <Entry id="0x699EDE86"  name="isoIoAssign" />
+        <Entry id="0x929B15D9"  name="isoIoReopen" />
+        <Entry id="0xE551E18C"  name="isoIoSetAsyncCallback" />
     </Group>
     <Group>
         <Name>libmvcdec</Name>
@@ -15017,6 +15167,260 @@
     <Group>
         <Name>sceEmulatorApi</Name>
         <Entry id="0xD56CF141"  name="pemuSetAlarm" />
+        <Entry id="0xD4726397"  name="pemuAdhocInit" />
+        <Entry id="0xBED9BA60"  name="pemuAdhocRxCallback" />
+        <Entry id="0xB7BDFC9B"  name="pemuAdhocTerm" />
+        <Entry id="0xCB10B0D3"  name="pemuAdhocTxData" />
+        <Entry id="0x2E259E7A"  name="pemuAdhocWlanReset" />
+        <Entry id="0xE36CDCB6"  name="pemuAllocateFpl" />
+        <Entry id="0xF9C1F2B5"  name="pemuAllocateVpl" />
+        <Entry id="0x47E2315B"  name="pemuCancelAlarm" />
+        <Entry id="0xEE7EE423"  name="pemuCancelEventFlag" />
+        <Entry id="0x492F2550"  name="pemuChangeThreadPriority" />
+        <Entry id="0x91370096"  name="pemuChangeThreadPriority_psp" />
+        <Entry id="0xA6F65354"  name="pemuClearEventFlag" />
+        <Entry id="0x368F863B"  name="pemuCreateEventFlag" />
+        <Entry id="0x88079540"  name="pemuCreateFpl" />
+        <Entry id="0xA69628A1"  name="pemuCreateMbx" />
+        <Entry id="0xB5386C8C"  name="pemuCreateMutex" />
+        <Entry id="0xA6A12B1F"  name="pemuCreateSema" />
+        <Entry id="0x691F5066"  name="pemuCreateThread" />
+        <Entry id="0xE456049D"  name="pemuCreateThread_io" />
+        <Entry id="0x0C5E0460"  name="pemuCreateUmdCache" />
+        <Entry id="0xFA87437B"  name="pemuCreateVpl" />
+        <Entry id="0x7BDE1C3A"  name="pemuCtrlTimerAdjust" />
+        <Entry id="0xEC5E1DDE"  name="pemuCtrlTimerThreadStart" />
+        <Entry id="0xA3BEA3E7"  name="pemuCtrlTimerThreadStop" />
+        <Entry id="0x08B487DD"  name="pemuDeleteEventFlag" />
+        <Entry id="0x48037CB5"  name="pemuDeleteEventFlag_io" />
+        <Entry id="0xE8074E9E"  name="pemuDeleteFpl" />
+        <Entry id="0x3798BB15"  name="pemuDeleteMbx" />
+        <Entry id="0x58690D2C"  name="pemuDeleteMutex" />
+        <Entry id="0x6FB9007E"  name="pemuDeleteSema" />
+        <Entry id="0x038A66CF"  name="pemuDeleteThread" />
+        <Entry id="0x978B475E"  name="pemuDeleteThread_io" />
+        <Entry id="0xE632FDCB"  name="pemuDeleteUmdCache" />
+        <Entry id="0x1C99F1EE"  name="pemuDeleteVpl" />
+        <Entry id="0xECC80C0B"  name="pemuDialogAutoClose" />
+        <Entry id="0xA4C09791"  name="pemuDialogBlocking" />
+        <Entry id="0x91292D55"  name="pemuEmupaFromScreen" />
+        <Entry id="0xB9105D0F"  name="pemuEmupaJumpToAdopa" />
+        <Entry id="0x6B351173"  name="pemuExitDeleteThread" />
+        <Entry id="0x290AAA90"  name="pemuExitThread" />
+        <Entry id="0x3FF5BC91"  name="pemuExitThread_plt" />
+        <Entry id="0xDA3DECE8"  name="pemuFreeFpl" />
+        <Entry id="0xD8E12D93"  name="pemuFreeUmdCache" />
+        <Entry id="0xD07015C0"  name="pemuFreeVpl" />
+        <Entry id="0x9B570D9F"  name="pemuFsFstat_plt" />
+        <Entry id="0x63F1AB86"  name="pemuGetLastLBA" />
+        <Entry id="0x86FC8194"  name="pemuGetThreadCurrentPriority" />
+        <Entry id="0x0DB21703"  name="pemuGetThreadId" />
+        <Entry id="0x7932A22F"  name="pemuHttpAbortRequest" />
+        <Entry id="0x5F768915"  name="pemuHttpAddCookie" />
+        <Entry id="0x0AF270B5"  name="pemuHttpAddExtraHeader" />
+        <Entry id="0x354AA4CD"  name="pemuHttpCreateConnection" />
+        <Entry id="0xEA330FCE"  name="pemuHttpCreateConnectionWithURL" />
+        <Entry id="0x003C21B7"  name="pemuHttpCreateRequest" />
+        <Entry id="0x07E1481F"  name="pemuHttpCreateRequestWithURL" />
+        <Entry id="0xDF48AD78"  name="pemuHttpDeleteConnection" />
+        <Entry id="0x32929E05"  name="pemuHttpDeleteHeader" />
+        <Entry id="0xB37082B0"  name="pemuHttpDeleteRequest" />
+        <Entry id="0xF6FCD9DC"  name="pemuHttpEnd" />
+        <Entry id="0xDE50D08D"  name="pemuHttpGetAllHeader" />
+        <Entry id="0x22674A59"  name="pemuHttpGetContentLength" />
+        <Entry id="0xDA3EC6CB"  name="pemuHttpGetNetworkErrno" />
+        <Entry id="0xAD6B83EA"  name="pemuHttpGetNetworkPspError" />
+        <Entry id="0xF2143ED9"  name="pemuHttpGetProxy" />
+        <Entry id="0x33D5AC5B"  name="pemuHttpGetStatusCode" />
+        <Entry id="0xC4F7BC7E"  name="pemuHttpInit" />
+        <Entry id="0x03A9A243"  name="pemuHttpIsRequestInCache" />
+        <Entry id="0x240F74D0"  name="pemuHttpLoadSystemCookie" />
+        <Entry id="0xA7583944"  name="pemuHttpReadData" />
+        <Entry id="0xD4A00990"  name="pemuHttpSendRequest" />
+        <Entry id="0xEDECE4A5"  name="pemuHttpSendRequestInCacheFirstMode" />
+        <Entry id="0xFAF64D80"  name="pemuHttpSetAuthInfoCallback" />
+        <Entry id="0xCB1E6211"  name="pemuHttpSetConnectTimeOut" />
+        <Entry id="0x02065075"  name="pemuHttpSetCookieRecvCallback" />
+        <Entry id="0x5B276DC0"  name="pemuHttpSetCookieSendCallback" />
+        <Entry id="0x10417153"  name="pemuHttpSetProxy" />
+        <Entry id="0x8E746597"  name="pemuHttpSetRecvBlockSize" />
+        <Entry id="0xC79CE0C7"  name="pemuHttpSetRecvTimeOut" />
+        <Entry id="0xAB754709"  name="pemuHttpSetRedirectCallback" />
+        <Entry id="0x8BAA9B9F"  name="pemuHttpSetResolveRetry" />
+        <Entry id="0x6984C809"  name="pemuHttpSetResolveTimeOut" />
+        <Entry id="0xA2F6E513"  name="pemuHttpSetSendTimeOut" />
+        <Entry id="0x1EA1A15C"  name="pemuHttpsDisableOption" />
+        <Entry id="0x5BBDB314"  name="pemuHttpsEnableOption" />
+        <Entry id="0x6F25ED1A"  name="pemuHttpsEnd" />
+        <Entry id="0x17BDFCE5"  name="pemuHttpsGetCaList" />
+        <Entry id="0x9177F7D3"  name="pemuHttpsGetSslError" />
+        <Entry id="0xA32E97FB"  name="pemuHttpsInit" />
+        <Entry id="0x7DC95CBE"  name="pemuHttpsLoadDefaultCert" />
+        <Entry id="0x5C4E773E"  name="pemuHttpsSetSslCallback" />
+        <Entry id="0xA135577B"  name="pemuIoBlockRead" />
+        <Entry id="0xB125802F"  name="pemuIoClose" />
+        <Entry id="0x0DD431BC"  name="pemuIoDclose" />
+        <Entry id="0xA7101F93"  name="pemuIoDopen" />
+        <Entry id="0x275C2AAC"  name="pemuIoDread" />
+        <Entry id="0x7CFF1427"  name="pemuIoOpen" />
+        <Entry id="0x86F56422"  name="pemuLockMutex" />
+        <Entry id="0x255FD3B7"  name="pemuLookUpPemuFd_pemu" />
+        <Entry id="0xE2B41E8A"  name="pemuLzrcDecode" />
+        <Entry id="0xDA6E7246"  name="pemuLzrcEncode" />
+        <Entry id="0x1AD6DAA5"  name="pemuMsgDialog_plt" />
+        <Entry id="0x4C0ECBB6"  name="pemuNetAdhocInit" />
+        <Entry id="0x35D22BD5"  name="pemuNetAdhocTerm" />
+        <Entry id="0x34EF744A"  name="pemuNetAdhocctlGetScanInfo" />
+        <Entry id="0xA6139569"  name="pemuNetApctlAddHandler" />
+        <Entry id="0xB0BFE599"  name="pemuNetApctlConnect" />
+        <Entry id="0xB9DCFF21"  name="pemuNetApctlDelHandler" />
+        <Entry id="0xCE64918C"  name="pemuNetApctlDisconnect" />
+        <Entry id="0x605390D9"  name="pemuNetApctlGetBSSDescEntry2" />
+        <Entry id="0x7F54A5A7"  name="pemuNetApctlGetInfo" />
+        <Entry id="0xB06736C6"  name="pemuNetApctlInit" />
+        <Entry id="0x5FB63D7E"  name="pemuNetApctlTerm" />
+        <Entry id="0x2BE7D998"  name="pemuNetInetForBlockingEnd_plt" />
+        <Entry id="0x089E0C4C"  name="pemuNetInetForBlocking_plt" />
+        <Entry id="0xFDB85224"  name="pemuNetInetSaveError_plt" />
+        <Entry id="0x7357737B"  name="pemuNetResolverCreate" />
+        <Entry id="0x6A1C7D15"  name="pemuNetResolverDelete" />
+        <Entry id="0x30593C08"  name="pemuNetResolverInit" />
+        <Entry id="0x706753E6"  name="pemuNetResolverStartNtoA" />
+        <Entry id="0x36E0F616"  name="pemuNetResolverStartNtoAAsync" />
+        <Entry id="0x23F8C997"  name="pemuNetResolverTerm" />
+        <Entry id="0xD12138D6"  name="pemuNpAuthCreateStartRequest" />
+        <Entry id="0xF0F4B2EA"  name="pemuNpAuthGetTicket" />
+        <Entry id="0xA6747821"  name="pemuNpAuthInit" />
+        <Entry id="0x86D5C5C4"  name="pemuNpAuthTerm" />
+        <Entry id="0xF48ED400"  name="pemuNpDrmExecuteGamePurchase_plt" />
+        <Entry id="0xE119E5BF"  name="pemuNpDrmGetTimelimit_plt" />
+        <Entry id="0x9AC63FCC"  name="pemuNpDrmIsAvailable2_plt" />
+        <Entry id="0x67B3E89C"  name="pemuNpDrmIsAvailable_plt" />
+        <Entry id="0x370C8F56"  name="pemuNpDrmOpen_plt" />
+        <Entry id="0x8C35A360"  name="pemuNpDrmProcessExitSpawn2_plt" />
+        <Entry id="0x12089C67"  name="pemuNpDrmProcessExitSpawn_plt" />
+        <Entry id="0xA1FE29BD"  name="pemuNpDrmVerifyUpgradeLicense2_plt" />
+        <Entry id="0xF14A7E43"  name="pemuNpDrmVerifyUpgradeLicense_plt" />
+        <Entry id="0xE5EC62BC"  name="pemuNpGetAccountRegion" />
+        <Entry id="0xE6E521AF"  name="pemuNpGetChatRestrictionFlag" />
+        <Entry id="0x87CEEC6E"  name="pemuNpGetContentRatingFlag" />
+        <Entry id="0x03EAA0F9"  name="pemuNpGetMyLanguages" />
+        <Entry id="0x10C7CE77"  name="pemuNpGetNpId" />
+        <Entry id="0x531AEB8C"  name="pemuNpGetOnlineId" />
+        <Entry id="0xD88086EA"  name="pemuNpGetUserProfile" />
+        <Entry id="0xFD0F3A58"  name="pemuNpInit" />
+        <Entry id="0xA197F1C4"  name="pemuNpManagerSigninUpdateInitStart" />
+        <Entry id="0xCC56C2AC"  name="pemuNpRosterAddBlockListEntry" />
+        <Entry id="0x3EB4B5A4"  name="pemuNpRosterAddFriendListEntry" />
+        <Entry id="0x9519D821"  name="pemuNpRosterCreateRequest" />
+        <Entry id="0x8D0CC7D8"  name="pemuNpRosterDeleteBlockListEntry" />
+        <Entry id="0x95C44AD7"  name="pemuNpRosterDeleteFriendListEntry" />
+        <Entry id="0xD835285E"  name="pemuNpRosterGetBlockListEntry" />
+        <Entry id="0xCB23156D"  name="pemuNpRosterGetBlockListEntryCount" />
+        <Entry id="0xC7DA4835"  name="pemuNpRosterGetFriendListEntry" />
+        <Entry id="0x59AEA5A6"  name="pemuNpRosterGetFriendListEntryCount" />
+        <Entry id="0x2FBCDCF3"  name="pemuNpTerm" />
+        <Entry id="0x29ECF29F"  name="pemuOpenPSIDGetOpenPSID" />
+        <Entry id="0x42B9F0D4"  name="pemuPadGetData" />
+        <Entry id="0xD104085A"  name="pemuPadGetInfo2" />
+        <Entry id="0x418497D4"  name="pemuPollEventFlag" />
+        <Entry id="0x2B58BA2C"  name="pemuPollSema" />
+        <Entry id="0xFE715B53"  name="pemuReferFplStatus" />
+        <Entry id="0x5FC7EEF2"  name="pemuReferVplStatus" />
+        <Entry id="0xBCC3D9D1"  name="pemuRegisterFd_pemu" />
+        <Entry id="0xC03A180C"  name="pemuRtcConvertLocalTimeToUtc" />
+        <Entry id="0x6D3B5EAA"  name="pemuRtcConvertUtcToLocalTime" />
+        <Entry id="0x5F36EF41"  name="pemuRtcFormatRFC2822" />
+        <Entry id="0x7A727856"  name="pemuRtcFormatRFC2822LocalTime" />
+        <Entry id="0x2036E5D9"  name="pemuRtcFormatRFC3339" />
+        <Entry id="0xA234A148"  name="pemuRtcFormatRFC3339LocalTime" />
+        <Entry id="0xAC718E19"  name="pemuRtcGetCurrentClock" />
+        <Entry id="0xA4CDF633"  name="pemuRtcGetCurrentClockLocalTime" />
+        <Entry id="0x0649DD0E"  name="pemuRtcGetCurrentTick" />
+        <Entry id="0x85CB5DA6"  name="pemuRtcGetDosTime" />
+        <Entry id="0xBAF8399B"  name="pemuRtcGetTick" />
+        <Entry id="0xB9CF87F5"  name="pemuRtcGetTime64_t" />
+        <Entry id="0xE76CEA1C"  name="pemuRtcGetTime_t" />
+        <Entry id="0x852F9BE1"  name="pemuRtcGetWin32FileTime" />
+        <Entry id="0xCC506C14"  name="pemuRtcParseDateTime" />
+        <Entry id="0xC87BA98E"  name="pemuRtcSetDosTime" />
+        <Entry id="0x58445E81"  name="pemuRtcSetTick" />
+        <Entry id="0xE63DC1EA"  name="pemuRtcSetTime64_t" />
+        <Entry id="0x7AEE8234"  name="pemuRtcSetTime_t" />
+        <Entry id="0x50BA1BFC"  name="pemuRtcSetWin32FileTime" />
+        <Entry id="0xBADF5952"  name="pemuRtcTickAddDays" />
+        <Entry id="0xAD059385"  name="pemuRtcTickAddHours" />
+        <Entry id="0x10A997D5"  name="pemuRtcTickAddMicroseconds" />
+        <Entry id="0xE7E6C103"  name="pemuRtcTickAddMinutes" />
+        <Entry id="0x3487354F"  name="pemuRtcTickAddMonths" />
+        <Entry id="0xE0CE4379"  name="pemuRtcTickAddSeconds" />
+        <Entry id="0x50FE4A19"  name="pemuRtcTickAddTicks" />
+        <Entry id="0x9FD14C4F"  name="pemuRtcTickAddWeeks" />
+        <Entry id="0x741EA95B"  name="pemuRtcTickAddYears" />
+        <Entry id="0x8F64156A"  name="pemuSendMbx" />
+        <Entry id="0x1062B20C"  name="pemuSetEventFlag" />
+        <Entry id="0x26EE934E"  name="pemuSetEventFlag_io" />
+        <Entry id="0xFAFE6746"  name="pemuSetTitleIdForParameter_plt" />
+        <Entry id="0xD71F327A"  name="pemuSignalSema" />
+        <Entry id="0x51A19A9B"  name="pemuSslEnd" />
+        <Entry id="0x73C1B255"  name="pemuSslGetIssuerName" />
+        <Entry id="0xA0B53D5B"  name="pemuSslGetNameEntryCount" />
+        <Entry id="0x2F446E35"  name="pemuSslGetNameEntryInfo" />
+        <Entry id="0x7FCC696C"  name="pemuSslGetNotAfter" />
+        <Entry id="0x027BF963"  name="pemuSslGetNotBefore" />
+        <Entry id="0xD3307FDC"  name="pemuSslGetSerialNumber" />
+        <Entry id="0x7765DFF4"  name="pemuSslGetSubjectName" />
+        <Entry id="0x2FE024DF"  name="pemuSslInit" />
+        <Entry id="0x75A40688"  name="pemuStartThread" />
+        <Entry id="0x5BAEDFB0"  name="pemuStartThread_io" />
+        <Entry id="0x24868AF9"  name="pemuTerminateDeleteThread" />
+        <Entry id="0x213BE986"  name="pemuTerminateThread" />
+        <Entry id="0x26AFF71C"  name="pemuTestMsgDialog_plt" />
+        <Entry id="0x0AB5F6B8"  name="pemuThreadJoin_plt" />
+        <Entry id="0x09931B84"  name="pemuTryAllocateFpl" />
+        <Entry id="0x12E12935"  name="pemuTryAllocateVpl" />
+        <Entry id="0xA6FF7D93"  name="pemuUnlockMutex" />
+        <Entry id="0x1B7FA4E9"  name="pemuUriBuild" />
+        <Entry id="0xE338B882"  name="pemuUriMerge" />
+        <Entry id="0xD7E7B0BC"  name="pemuUriParse" />
+        <Entry id="0x7A305125"  name="pemuUriSweepPath" />
+        <Entry id="0x2F2E4794"  name="pemuUriUnescape" />
+        <Entry id="0xC8907531"  name="pemuUserInfoGetStat" />
+        <Entry id="0x6925D322"  name="pemuUtilityCheckNetParam" />
+        <Entry id="0xDC611946"  name="pemuUtilityCheckRunning_plt" />
+        <Entry id="0xA19614B5"  name="pemuUtilityGetNetParam" />
+        <Entry id="0xB2AFCAD7"  name="pemuUtilityGetSystemParamInt" />
+        <Entry id="0xE7375E33"  name="pemuUtilityGetSystemParamString" />
+        <Entry id="0x9FCE9DD8"  name="pemuUtilityNetconfInitStart" />
+        <Entry id="0xB7546274"  name="pemuUtilityNpSigninInitStart" />
+        <Entry id="0x1FDF0195"  name="pemuWaitEventFlag" />
+        <Entry id="0x8C26D893"  name="pemuWaitEventFlagCB" />
+        <Entry id="0xA45A877B"  name="pemuWaitSema" />
+        <Entry id="0x3680575D"  name="pemu_abort" />
+        <Entry id="0x95BBBE9E"  name="pemu_accept" />
+        <Entry id="0xE7E8A312"  name="pemu_bind" />
+        <Entry id="0x2A2987E9"  name="pemu_close" />
+        <Entry id="0x2F140400"  name="pemu_connect" />
+        <Entry id="0xF99BD45A"  name="pemu_getpeername" />
+        <Entry id="0x4A209AAD"  name="pemu_getsockname" />
+        <Entry id="0x28188E4C"  name="pemu_getsockopt" />
+        <Entry id="0x8F1073E2"  name="pemu_inet_addr" />
+        <Entry id="0xBB041DC2"  name="pemu_inet_aton" />
+        <Entry id="0x298FC45A"  name="pemu_inet_ntoa" />
+        <Entry id="0x459555E6"  name="pemu_inet_ntop" />
+        <Entry id="0xE13C3213"  name="pemu_inet_pton" />
+        <Entry id="0x4BB955EF"  name="pemu_listen" />
+        <Entry id="0x55D805DF"  name="pemu_poll" />
+        <Entry id="0x2A3DDD04"  name="pemu_recv" />
+        <Entry id="0x281DCF04"  name="pemu_recvfrom" />
+        <Entry id="0xF3D50914"  name="pemu_recvmsg" />
+        <Entry id="0xD4D9BDC3"  name="pemu_select" />
+        <Entry id="0x8A751CEF"  name="pemu_send" />
+        <Entry id="0xD2B8D15C"  name="pemu_sendmsg" />
+        <Entry id="0x137AE123"  name="pemu_sendto" />
+        <Entry id="0x17CAA895"  name="pemu_setsockopt" />
+        <Entry id="0xD51F8754"  name="pemu_shutdown" />
+        <Entry id="0x2549760D"  name="pemu_socket" />
     </Group>
     <Group>
         <Name>sceAac</Name>
@@ -15066,6 +15470,7 @@
         <Entry id="0x20D1549F"  name="sceAudioSetFrequency" />
         <Entry id="0x83505786"  name="sceAudioSetVolumeOffset" />
         <Entry id="0xE56D9EEE"  name="sceAudioWaitInputEnd" />
+        <Entry id="0x71290CE5"  name="PEmuAudioInit" />
     </Group>
     <Group>
         <Name>sceAudiocodec</Name>
@@ -15075,6 +15480,7 @@
         <Entry id="0xF75E669D"  name="sceAudiocodecGetInfo" />
         <Entry id="0xBC072ECE"  name="sceAudiocodecInit" />
         <Entry id="0x3AC0D5B3"  name="sceAudiocodecReleaseEDRAM" />
+        <Entry id="0xACF0386D"  name="PEmuAudioCodecInit" />
     </Group>
     <Group>
         <Name>sceAudioRouting</Name>
@@ -15204,6 +15610,7 @@
         <Entry id="0xB534534A"  name="sceImposeSetBacklightOffTime" />
         <Entry id="0x2D84FCF6"  name="sceImposeSetLanguageMode" />
         <Entry id="0xA2D78211"  name="sceImposeSetUMDPopup" />
+        <Entry id="0x25BD23AF"  name="PEmuImposeInit" />
     </Group>
     <Group>
         <Name>IoFileMgrForUser</Name>
@@ -15241,6 +15648,7 @@
         <Entry id="0xA0DBCFE5"  name="sceIoWaitAsyncCB" />
         <Entry id="0x74518BA8"  name="sceIoWrite" />
         <Entry id="0x05D0AF13"  name="sceIoWriteAsync" />
+        <Entry id="0xA01B528F"  name="PEmuIsoInit" />
     </Group>
     <Group>
         <Name>sceJpeg</Name>
@@ -15275,6 +15683,12 @@
         <Entry id="0xDE5AF37C"  name="sceKernelSetCompiledSdkVersion630" />
         <Entry id="0x86CA1D74"  name="sceKernelSetCompiledSdkVersion660" />
         <Entry id="0xC573D267"  name="sceKernelSetCompilerVersion" />
+        <Entry id="0xEAA03708"  name="sceKernelAllocPartitionMemory" />
+        <Entry id="0xCFA906A0"  name="sceKernelAllocPartitionMemoryForUser" />
+        <Entry id="0xFECC8B2A"  name="sceKernelFreePartitionMemoryForUser" />
+        <Entry id="0x03C4619C"  name="sceKernelPartitionMaxFreeMemSizeForUser" />
+        <Entry id="0xC6105F2A"  name="sceKernelPartitionTotalFreeMemSizeForUser" />
+        <Entry id="0x3DE16ADE"  name="sceKernelTotalFreeMemSize" />
     </Group>
     <Group>
         <Name>Kernel_Library</Name>
@@ -15289,6 +15703,8 @@
     <Group>
         <Name>PEmuCoreLib</Name>
         <Entry id="0xEF53134A"  name="sceKernelGetModuleGPByAddress" />
+        <Entry id="0xDA1ED122"  name="PEmuFileInfraAllocateInfo" />
+        <Entry id="0x3F001146"  name="PEmuSALMalloc" />
     </Group>
     <Group>
         <Name>sceMp3</Name>
@@ -15368,6 +15784,8 @@
         <Entry id="0x56CD4BFB"  name="sceMpegRingbufferQueryMemSize" />
         <Entry id="0xFCB7D5ED"  name="sceMpegRingbufferQueryPackNum" />
         <Entry id="0xCB69DD57"  name="sceMpegUnRegistStream" />
+        <Entry id="0x9691CADD"  name="sceMpegCreateEx" />
+        <Entry id="0x26F099D3"  name="sceMpegQueryMemSizeEx" />
     </Group>
     <Group>
         <Name>sceMpegbase</Name>
@@ -15464,6 +15882,7 @@
         <Entry id="0xC95E3D04"  name="sceNetAdhocMatchingStart" />
         <Entry id="0x95FF3C5E"  name="sceNetAdhocMatchingStop" />
         <Entry id="0xD3D4F0F8"  name="sceNetAdhocMatchingTerm" />
+        <Entry id="0xE0631CE6"  name="sceNetAdhocMatchingStartInternal" />
     </Group>
     <Group>
         <Name>sceNetApctl</Name>
@@ -15530,6 +15949,18 @@
         <Entry id="0xF9601182"  name="sceNetConfig80211GetBssDesc" />
         <Entry id="0xA5E1648F"  name="sceNetConfigDownInterface" />
         <Entry id="0xE7AB2800"  name="sceNetConfigUpInterface" />
+        <Entry id="0x550A0387"  name="sceNetAoiAddGameRemoteAddrList" />
+        <Entry id="0x488B0CB1"  name="sceNetAoiAddPeer" />
+        <Entry id="0x97E67F67"  name="sceNetAoiDeletePeer" />
+        <Entry id="0xA3690192"  name="sceNetAoiInit" />
+        <Entry id="0x01618190"  name="sceNetAoiRecvAdhocPacket" />
+        <Entry id="0x413316F4"  name="sceNetAoiRegistRecvCallBack" />
+        <Entry id="0x4F2F83F2"  name="sceNetAoiSendAdhocPacket" />
+        <Entry id="0x221F3E93"  name="sceNetAoiStart" />
+        <Entry id="0x66FB36DC"  name="sceNetAoiStop" />
+        <Entry id="0x8BED1000"  name="sceNetAoiTerm" />
+        <Entry id="0xDBC85DDD"  name="sceNetConfigInit" />
+        <Entry id="0xCC46310C"  name="sceNetConfigTerm" />
     </Group>
     <Group>
         <Name>sceNet_driver</Name>
@@ -15622,6 +16053,27 @@
         <Entry id="0x3A09992F"  name="sceNpServiceGetMemoryStat" />
         <Entry id="0x27109B02"  name="sceNpServiceInit" />
         <Entry id="0xBD1A910E"  name="sceNpServiceTerm" />
+        <Entry id="0x7C6DA9D4"  name="sceNpManagerSigninUpdateAbort" />
+        <Entry id="0xD8B421ED"  name="sceNpManagerSigninUpdateGetStatus" />
+        <Entry id="0x4FEEEAD1"  name="sceNpManagerSigninUpdateInitStart" />
+        <Entry id="0xE8E0A5A7"  name="sceNpManagerSigninUpdateShutdownStart" />
+        <Entry id="0x3CE1BD1D"  name="sceNpRosterAbort" />
+        <Entry id="0x677A64F9"  name="sceNpRosterAcceptFriendListEntry" />
+        <Entry id="0x66622074"  name="sceNpRosterAddBlockListEntry" />
+        <Entry id="0xEBCF017E"  name="sceNpRosterAddFriendListEntry" />
+        <Entry id="0x9FB1C7C9"  name="sceNpRosterCreateRequest" />
+        <Entry id="0x1C2459D3"  name="sceNpRosterDeleteBlockListEntry" />
+        <Entry id="0x1AFE6836"  name="sceNpRosterDeleteFriendListEntry" />
+        <Entry id="0x840B4AAD"  name="sceNpRosterDeleteRequest" />
+        <Entry id="0x53834AC3"  name="sceNpRosterGetBlockListEntry" />
+        <Entry id="0x58CDE8F8"  name="sceNpRosterGetBlockListEntryCount" />
+        <Entry id="0xFC7E5D3B"  name="sceNpRosterGetFriendListEntry" />
+        <Entry id="0xB38C2808"  name="sceNpRosterGetFriendListEntryCount" />
+        <Entry id="0x371C9D5C"  name="sceNpRosterGetFriendListMessage" />
+        <Entry id="0x04B7072C"  name="sceUtilityNpSigninGetStatus" />
+        <Entry id="0x954AB786"  name="sceUtilityNpSigninInitStart" />
+        <Entry id="0x88820B7B"  name="sceUtilityNpSigninShutdownStart" />
+        <Entry id="0x5C7D32CF"  name="sceUtilityNpSigninUpdate" />
     </Group>
     <Group>
         <Name>sceP3da</Name>
@@ -15685,6 +16137,7 @@
         <Entry id="0xCF80B1A3"  name="sceUmd9660ReadPathTable" />
         <Entry id="0x9398EFBE"  name="sceUmd9660ReadPvd" />
         <Entry id="0x63189C77"  name="sceUmd9660Term" />
+        <Entry id="0x24A01A40"  name="PEmuUmd9660Init" />
     </Group>
     <Group>
         <Name>sceUmd</Name>
@@ -15720,6 +16173,7 @@
         <Entry id="0x958FB45A"  name="sceUmdWaitDriveStat" />
         <Entry id="0x41462034"  name="sceUmdWaitDriveStatCB" />
         <Entry id="0x2B46331B"  name="sceUmdWaitDriveStatWithTimer" />
+        <Entry id="0x26DF4623"  name="sceUmdSTOP" />
     </Group>
     <Group>
         <Name>sceUmdCacheUser</Name>
@@ -15739,6 +16193,8 @@
         <Entry id="0xEE3A7222"  name="sceUmdManRegisterInsertEjectUMDCallBack" />
         <Entry id="0xF33E69D3"  name="sceUmdManTerm" />
         <Entry id="0xB229DCBC"  name="sceUmdManUnRegisterInsertEjectUMDCallBack" />
+        <Entry id="0xEFD4B1DD"  name="PEmuUmdManInit" />
+        <Entry id="0xEE9F69A6"  name="sceUmdManEntry" />
     </Group>
     <Group>
         <Name>sceParseUri</Name>
@@ -15790,5 +16246,248 @@
         <Entry id="0xF9167DD5"  name="sceWlanDevIsPowerOn" />
         <Entry id="0x0333257F"  name="sceWlanGetEtherAddr" />
         <Entry id="0xC9C015E1"  name="sceWlanGetSwitchState" />
+    </Group>
+    <Group>
+        <Name>sdk_full</Name>
+        <Entry id="0x362074F9"  name="_cellVdecUtilSpuClose" />
+        <Entry id="0x1F1995F1"  name="_cellVdecUtilSpuConnect" />
+        <Entry id="0xED88A5ED"  name="_cellVdecUtilSpuGetSize" />
+        <Entry id="0xC0A79BAF"  name="_cellVdecUtilSpuOpen" />
+        <Entry id="0x03CD0512"  name="fs_util_newfs" />
+    </Group>
+    <Group>
+        <Name>cellGameStorage</Name>
+        <Entry id="0x4240CF21"  name="cellGameStorageWritePerfExt" />
+    </Group>
+    <Group>
+        <Name>libgem</Name>
+        <Entry id="0xE2E65CFC"  name="cellGemEnableMagnetometer2" />
+        <Entry id="0x633C3196"  name="cellGemGetMagData" />
+    </Group>
+    <Group>
+        <Name>cellM4hdEnc</Name>
+        <Entry id="0x91A0D079"  name="cellM4hdEncClose" />
+        <Entry id="0x2A6F33B5"  name="cellM4hdEncEncodeFrame" />
+        <Entry id="0xE394A3BD"  name="cellM4hdEncGetAuInfo" />
+        <Entry id="0x9CA05AEC"  name="cellM4hdEncGetResult" />
+        <Entry id="0xC1566DAE"  name="cellM4hdEncGetStream2" />
+        <Entry id="0x7555DAFB"  name="cellM4hdEncOpenEx" />
+        <Entry id="0xB7F4D418"  name="cellM4hdEncOpenEx2" />
+        <Entry id="0x3D32ADD6"  name="cellM4hdEncQueryResource" />
+    </Group>
+    <Group>
+        <Name>cellMinisSaveData</Name>
+        <Entry id="0xE0AFD1E6"  name="cellMinisSaveDataAutoDelete" />
+        <Entry id="0xFC3045D9"  name="cellMinisSaveDataAutoLoad" />
+        <Entry id="0x0A516FFD"  name="cellMinisSaveDataAutoSave" />
+        <Entry id="0x6EB168B3"  name="cellMinisSaveDataDelete" />
+        <Entry id="0x66515C18"  name="cellMinisSaveDataFixedLoad" />
+        <Entry id="0xF3F974B8"  name="cellMinisSaveDataFixedSave" />
+        <Entry id="0x22F2A553"  name="cellMinisSaveDataListAutoLoad" />
+        <Entry id="0xA931356E"  name="cellMinisSaveDataListAutoSave" />
+        <Entry id="0xE63EB964"  name="cellMinisSaveDataListDelete" />
+        <Entry id="0xBA161D45"  name="cellMinisSaveDataListLoad" />
+        <Entry id="0xA342A73F"  name="cellMinisSaveDataListSave" />
+        <Entry id="0x47BB3BC0"  name="cellMinisSaveDataSingleDelete" />
+    </Group>
+    <Group>
+        <Name>cellMtp</Name>
+        <Entry id="0xC2F85C09"  name="cellMtpCancelRequest" />
+        <Entry id="0x29C846C4"  name="cellMtpEnd" />
+        <Entry id="0x42778D66"  name="cellMtpGetDeviceStatus" />
+        <Entry id="0xF4A52EC2"  name="cellMtpInit" />
+        <Entry id="0x9A013AB4"  name="cellMtpRecvData" />
+        <Entry id="0xB4C43B98"  name="cellMtpRecvEvent" />
+        <Entry id="0xA0174014"  name="cellMtpRecvResponse" />
+        <Entry id="0xF77967F6"  name="cellMtpResetDevice" />
+        <Entry id="0x673D7B35"  name="cellMtpSendCommand" />
+        <Entry id="0xC7B20E2A"  name="cellMtpSendData" />
+        <Entry id="0x6FFAE9BA"  name="cellMtpStart" />
+        <Entry id="0x607F56F9"  name="cellMtpStop" />
+    </Group>
+    <Group>
+        <Name>cellNetCtlMintX</Name>
+        <Entry id="0xA48E0236"  name="cellNetCtlMintXAddHandler" />
+        <Entry id="0x58F795C4"  name="cellNetCtlMintXDelHandler" />
+        <Entry id="0x5C95DF57"  name="cellNetCtlMintXGetInfo" />
+        <Entry id="0x1466611F"  name="cellNetCtlMintXGetState" />
+    </Group>
+    <Group>
+        <Name>cellPesmUtility</Name>
+        <Entry id="0xD425AC7D"  name="cellPesmCloseDevice" />
+        <Entry id="0x65F7338B"  name="cellPesmEncryptSample" />
+        <Entry id="0xC54AAD2A"  name="cellPesmEncryptSample2" />
+        <Entry id="0xBA39AB02"  name="cellPesmEndMovieRec" />
+        <Entry id="0x195716DB"  name="cellPesmFinalize" />
+        <Entry id="0xCBC06973"  name="cellPesmFinalize2" />
+        <Entry id="0xA84FBC36"  name="cellPesmGetSinf" />
+        <Entry id="0x6312A6CC"  name="cellPesmGetVersion" />
+        <Entry id="0xAF41D6C8"  name="cellPesmInitEntry" />
+        <Entry id="0xD45C3481"  name="cellPesmInitEntry2" />
+        <Entry id="0x05C4EE8D"  name="cellPesmInitialize" />
+        <Entry id="0x2821CBAA"  name="cellPesmLoadAsync" />
+        <Entry id="0x2C43AB76"  name="cellPesmOpenDevice" />
+        <Entry id="0xEC2E26B6"  name="cellPesmPrepareRec" />
+        <Entry id="0xA985A03B"  name="cellPesmStartMovieRec" />
+        <Entry id="0x941F9C4E"  name="cellPesmUnloadAsync" />
+    </Group>
+    <Group>
+        <Name>cellStorageData</Name>
+        <Entry id="0xFA87FA54"  name="cellStorageDataExportDirectory" />
+    </Group>
+    <Group>
+        <Name>cellVideoPlayerUtility</Name>
+        <Entry id="0x801DB596"  name="cellVideoPlayerClose" />
+        <Entry id="0xAFAFEDB1"  name="cellVideoPlayerEndThumbnail" />
+        <Entry id="0x72440039"  name="cellVideoPlayerFinalize" />
+        <Entry id="0x14358CCC"  name="cellVideoPlayerGetAudioTrackInfo" />
+        <Entry id="0x5D02B091"  name="cellVideoPlayerGetAudioTrackNumber" />
+        <Entry id="0xDF07BE79"  name="cellVideoPlayerGetOutputPicture" />
+        <Entry id="0xD9C63AFB"  name="cellVideoPlayerGetOutputStereoPicture" />
+        <Entry id="0xDC9462C5"  name="cellVideoPlayerGetPlaybackStatus" />
+        <Entry id="0xBF1DC25B"  name="cellVideoPlayerGetSubtitleTrackInfo" />
+        <Entry id="0xD763903D"  name="cellVideoPlayerGetSubtitleTrackNumber" />
+        <Entry id="0x8528C19A"  name="cellVideoPlayerGetTransferPictureInfo" />
+        <Entry id="0x69452CBA"  name="cellVideoPlayerGetVolume" />
+        <Entry id="0x4B77752F"  name="cellVideoPlayerInitialize" />
+        <Entry id="0xF0C7C488"  name="cellVideoPlayerInitializeStereoVideo" />
+        <Entry id="0xB5542E5A"  name="cellVideoPlayerOpen" />
+        <Entry id="0x507363CB"  name="cellVideoPlayerOpenContentId" />
+        <Entry id="0x07EE139A"  name="cellVideoPlayerOpenFileId" />
+        <Entry id="0xF16D10CB"  name="cellVideoPlayerPlaybackControl" />
+        <Entry id="0xD2E0318E"  name="cellVideoPlayerSetAudioTrack" />
+        <Entry id="0x8CBDCBAC"  name="cellVideoPlayerSetDownloadPosition" />
+        <Entry id="0xB312E53F"  name="cellVideoPlayerSetFileIoCallback" />
+        <Entry id="0x5C1872F1"  name="cellVideoPlayerSetStartPosition" />
+        <Entry id="0x7C4BA244"  name="cellVideoPlayerSetStopPosition" />
+        <Entry id="0x6BBD3AC3"  name="cellVideoPlayerSetSubtitleTrack" />
+        <Entry id="0xDD3D7EC0"  name="cellVideoPlayerSetTransferComplete" />
+        <Entry id="0xC50303B2"  name="cellVideoPlayerSetVolume" />
+        <Entry id="0xA2B8AF7C"  name="cellVideoPlayerStartThumbnail" />
+        <Entry id="0xA85AED2E"  name="cellVideoPlayerTransferPicture" />
+    </Group>
+    <Group>
+        <Name>cellVoiceInternal</Name>
+        <Entry id="0xAC0EF565"  name="cellVoiceAdjustThreadPriority" />
+        <Entry id="0x02466FE1"  name="cellVoiceReduceSystemOverhead" />
+    </Group>
+    <Group>
+        <Name>cellVpost2</Name>
+        <Entry id="0x7BC6E690"  name="cellVpost2Close" />
+        <Entry id="0x4EF16A92"  name="cellVpost2Exec" />
+        <Entry id="0xAB609749"  name="cellVpost2GetResult" />
+        <Entry id="0xCA3CB5B5"  name="cellVpost2Open" />
+        <Entry id="0x78FD9E05"  name="cellVpost2QueryAttr" />
+    </Group>
+    <Group>
+        <Name>mios2_Client</Name>
+        <Entry id="0x276E33DC"  name="mios2_Client_Finalize" />
+        <Entry id="0x1F1778A0"  name="mios2_Client_Initialize" />
+        <Entry id="0x3DC6D270"  name="mios2_Client_Send" />
+        <Entry id="0x0ED9FAD9"  name="mios2_Client_SendAsync" />
+        <Entry id="0x97BF0029"  name="mios2_Client_SendAsyncWait" />
+        <Entry id="0x7B9DDCBC"  name="mios2_Client_SendBlocking" />
+        <Entry id="0x83490423"  name="mios2_Client_SharedMemoryAllocate" />
+        <Entry id="0x4C019248"  name="mios2_Client_SharedMemoryFree" />
+        <Entry id="0x9E9005D5"  name="mios2_Client_SharedMemoryMap" />
+        <Entry id="0x1E100B60"  name="mios2_Client_SharedMemoryUnmap" />
+        <Entry id="0x520FF627"  name="mios2_Client_VirtualCreate" />
+        <Entry id="0x1851073A"  name="mios2_Client_VirtualDestroy" />
+    </Group>
+    <Group>
+        <Name>CELLAPOSTSRC_Library</Name>
+        <Entry id="0x6D0F6CAE"  name="module_stop_level" />
+    </Group>
+    <Group>
+        <Name>sceIsofs_driver</Name>
+        <Entry id="0x29CAD2B4"  name="PEmuIsofsInit" />
+    </Group>
+    <Group>
+        <Name>PEmuThreadImpl</Name>
+        <Entry id="0x4AF3C9D9"  name="PEmuThreadImplInit" />
+        <Entry id="0x53178A74"  name="PEmuThreadImplInitWaitQueue" />
+        <Entry id="0x06AB685C"  name="PEmuThreadImplLock" />
+        <Entry id="0x95019945"  name="PEmuThreadImplUninitWaitQueue" />
+        <Entry id="0xFFD985D0"  name="PEmuThreadImplUnlock" />
+    </Group>
+    <Group>
+        <Name>sceUmdCache_driver</Name>
+        <Entry id="0x4F4005F4"  name="PEmuUmdCacheInit" />
+        <Entry id="0xA835CAE4"  name="sceUmdCacheActivate" />
+        <Entry id="0x33E852A7"  name="sceUmdCacheEntry" />
+    </Group>
+    <Group>
+        <Name>sceEmulatorDrm</Name>
+        <Entry id="0x892439AA"  name="sceAdhocBBAuth1" />
+        <Entry id="0x01DC5EE4"  name="sceAdhocBBAuth2" />
+        <Entry id="0xE52C8DB1"  name="sceAdhocBBAuth3" />
+        <Entry id="0xBF265F9D"  name="sceAdhocBBAuth4" />
+        <Entry id="0xB315DCBE"  name="sceAdhocBBAuth5" />
+        <Entry id="0x60E9E7AD"  name="sceAdhocBBGMDecrypt" />
+        <Entry id="0x4E66E01D"  name="sceAdhocBBGMEncrypt" />
+        <Entry id="0x75972449"  name="sceAdhocBBInit" />
+        <Entry id="0xE8981C82"  name="sceAdhocBBShutdown" />
+        <Entry id="0xC158FA33"  name="sceDrmBBCipherFinal" />
+        <Entry id="0xAF4B428D"  name="sceDrmBBCipherInit" />
+        <Entry id="0x1BEFE215"  name="sceDrmBBCipherUpdate" />
+        <Entry id="0x76FC3DCF"  name="sceDrmBBMacFinal" />
+        <Entry id="0xAAB982EA"  name="sceDrmBBMacFinal2" />
+        <Entry id="0xA06F0C04"  name="sceDrmBBMacInit" />
+        <Entry id="0x54A50034"  name="sceDrmBBMacUpdate" />
+    </Group>
+    <Group>
+        <Name>sceHash</Name>
+        <Entry id="0x76C38EF8"  name="sceMd5BlockInit" />
+        <Entry id="0xD2838FE7"  name="sceMd5BlockResult" />
+        <Entry id="0xA323CE06"  name="sceMd5BlockUpdate" />
+        <Entry id="0xB28BA097"  name="sceMd5Digest" />
+        <Entry id="0xEEB0898A"  name="sceSha0BlockInit" />
+        <Entry id="0x98404627"  name="sceSha0BlockResult" />
+        <Entry id="0xADFEBE45"  name="sceSha0BlockUpdate" />
+        <Entry id="0x1DEE07D0"  name="sceSha0Digest" />
+        <Entry id="0x2858F73A"  name="sceSha1BlockInit" />
+        <Entry id="0xBC1133EF"  name="sceSha1BlockResult" />
+        <Entry id="0x2F94D77C"  name="sceSha1BlockUpdate" />
+        <Entry id="0xE7750AF2"  name="sceSha1Digest" />
+        <Entry id="0x54335A4B"  name="sceSha224BlockInit" />
+        <Entry id="0x31B45609"  name="sceSha224BlockResult" />
+        <Entry id="0xCC67AB29"  name="sceSha224BlockUpdate" />
+        <Entry id="0xFC160741"  name="sceSha224Digest" />
+        <Entry id="0xF7CCCB2C"  name="sceSha256BlockInit" />
+        <Entry id="0x0E9B6ADC"  name="sceSha256BlockResult" />
+        <Entry id="0x22B0942B"  name="sceSha256BlockUpdate" />
+        <Entry id="0x3BED4A3C"  name="sceSha256Digest" />
+        <Entry id="0x9804B9D3"  name="sceSha384BlockInit" />
+        <Entry id="0x4782DA06"  name="sceSha384BlockResult" />
+        <Entry id="0x25B9EF78"  name="sceSha384BlockUpdate" />
+        <Entry id="0x0878F79D"  name="sceSha384Digest" />
+        <Entry id="0x0242EBE6"  name="sceSha512BlockInit" />
+        <Entry id="0x940F6B2E"  name="sceSha512BlockResult" />
+        <Entry id="0x8F193CA7"  name="sceSha512BlockUpdate" />
+        <Entry id="0xA73ED979"  name="sceSha512Digest" />
+    </Group>
+    <Group>
+        <Name>cellSysutilNpEula</Name>
+        <Entry id="0x5EC05AD8"  name="sceNpEulaAbort" />
+        <Entry id="0x59D1629A"  name="sceNpEulaCheckEulaStatus" />
+        <Entry id="0x6599500D"  name="sceNpEulaShowCurrentEula" />
+    </Group>
+    <Group>
+        <Name>sceNpManagerInt</Name>
+        <Entry id="0x3436C901"  name="sceNpManagerGetPassword" />
+        <Entry id="0x6ACAC985"  name="sceNpManagerSignout" />
+    </Group>
+    <Group>
+        <Name>cellChnnlsv</Name>
+        <Entry id="0xEF7A58EA"  name="sceSdCleanList" />
+        <Entry id="0x548048F6"  name="sceSdCreateList" />
+        <Entry id="0x142F63AA"  name="sceSdGetLastIndex" />
+        <Entry id="0xFD86FFC1"  name="sceSdRemoveValue" />
+        <Entry id="0xA7F04A24"  name="sceSdSetIndex" />
+        <Entry id="0x93678562"  name="sceSdSetMember" />
+    </Group>
+    <Group>
+        <Name>sceVaudio_driver</Name>
+        <Entry id="0x2A7CD766"  name="sceVaudioSetEffectTypeInternal" />
     </Group>
 </GroupCollection>
