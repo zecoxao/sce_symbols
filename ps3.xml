@@ -2843,7 +2843,7 @@
         <Entry id="0xAD09A416"  name="cellSailRec_AD09A416" />
         <Entry id="0xB3B5B491"  name="cellSailRec_B3B5B491" />
         <Entry id="0xD409FAA8"  name="cellSailRec_D409FAA8" />
-        <Entry id="0xD49BAADD"  name="cellSailRec_D49BAADD" />
+        <Entry id="0xD49BAADD"  name="cellSailProfileSetEsAudio" />
         <Entry id="0xD7013ED0"  name="cellSailRec_D7013ED0" />
         <Entry id="0xDD22613F"  name="cellSailRec_DD22613F" />
         <Entry id="0xE43F843E"  name="cellSailRec_E43F843E" />
@@ -2855,7 +2855,7 @@
         <Entry id="0xEB584C8D"  name="cellSailRec_EB584C8D" />
         <Entry id="0xF1FC22C7"  name="cellSailRec_F1FC22C7" />
         <Entry id="0xF1FDBD68"  name="cellSailRec_F1FDBD68" />
-        <Entry id="0xF68CB74E"  name="cellSailRec_F68CB74E" />
+        <Entry id="0xF68CB74E"  name="cellSailVideoFeedInitialize" />
     </Group>
     <Group>
         <Name>cellSaveData</Name>
@@ -3072,6 +3072,7 @@
         <Entry id="0x4A5EAB63"  name="cellSpursWorkloadAttributeSetName" />
         <Entry id="0x0EB4BC38"  name="cellSpursWorkloadAttributeSetShutdownCompletionEventHook" />
         <Entry id="0x5C3A614C"  name="cellSpurs_5C3A614C" />
+        <Entry id="0x31F5196B"  name="cellSpursRemoveSystemWorkloadForUtility" />
     </Group>
     <Group>
         <Name>cellSpursJq</Name>
@@ -4117,6 +4118,7 @@
         <Entry id="0xDF6F03FC"  name="avcDecQueryMemory" />
         <Entry id="0xE1134B5D"  name="avcDecRlsFrame" />
         <Entry id="0xAF6B0E55"  name="avcDecNewSequence" />
+        <Entry id="0x3A92F3DF"  name="avcDecReset" />
     </Group>
     <Group>
         <Name>libdivx311dec</Name>
@@ -5780,6 +5782,7 @@
         <Entry id="0xF9EF7587"  name="msmw1_F9EF7587" />
         <Entry id="0xFA248D0B"  name="msmw1_FA248D0B" />
         <Entry id="0xFDB9705D"  name="msmw1_FDB9705D" />
+        <Entry id="0x5004DF1E"  name="msmw_ReplaceFileIo" />
     </Group>
     <Group>
         <Name>msmw2</Name>
@@ -7350,6 +7353,7 @@
         <Entry id="0xB9CA05EB"  name="print_dlna_library_B9CA05EB" />
         <Entry id="0xBB69077E"  name="print_dlna_library_BB69077E" />
         <Entry id="0xEA199009"  name="print_dlna_library_EA199009" />
+        <Entry id="0x9B1A2D56"  name="dlnaPrintNotifyIpChanged" />
     </Group>
     <Group>
         <Name>print_epson_library</Name>
@@ -8092,6 +8096,10 @@
         <Entry id="0xAFC62605"  name="sceNpUtilSetPlatformType" />
         <Entry id="0x417A40E5"  name="sceNp_417A40E5" />
         <Entry id="0xA41DDED6"  name="sceNp_A41DDED6" />
+        <Entry id="0x652DDE99"  name="sceNpGetAccountRegion" />
+        <Entry id="0x140E53D4"  name="sceNpGetContentRatingFlag" />
+        <Entry id="0x33F1F978"  name="sceNpGetOnlineId" />
+        <Entry id="0xE381C457"  name="sceNpGetUserProfile" />
     </Group>
     <Group>
         <Name>sceNp2</Name>
@@ -14856,5 +14864,931 @@
         <Entry id=       "896"  name="sys_deci3_dump_cp_register" />
         <Entry id=       "897"  name="sys_deci3_dump_cp_buffer" />
         <Entry id=       "899"  name="sys_deci3_test" />
+    </Group>
+    <Group>
+        <Name>sceSasCore</Name>
+        <Entry id="0x52874DDD"  name="__sceSasConcatenateATRAC3" />
+        <Entry id="0x0C32E3CA"  name="__sceSasCore" />
+        <Entry id="0xBDC5AAB7"  name="__sceSasCoreWithMix" />
+    </Group>
+    <Group>
+        <Name>_cellAudio</Name>
+        <Entry id="0x2B9AA0F5"  name="_cellAudioCloseAdmin" />
+        <Entry id="0x0ADF8089"  name="_cellAudioOutputBufferGetAddr" />
+        <Entry id="0xA82399B6"  name="_cellAudioOutputBufferGetCommonInfo" />
+        <Entry id="0x12DF5AF5"  name="_cellAudioPathThroughLRCK_getIndexAddr" />
+        <Entry id="0x3DBCA1EB"  name="_cellAudioPathThroughLRCK_open" />
+        <Entry id="0x38B28212"  name="_cellAudioPathThroughSpdifSetEventCallback" />
+        <Entry id="0x3F1FEAFB"  name="_cellAudioPathThruSpdifGetByteOffset" />
+        <Entry id="0x7F6BE69F"  name="_cellAudioSetAppDuckingLevel" />
+        <Entry id="0x1170A5EA"  name="_cellAudioSetAudioEventCallback_pathThrough" />
+    </Group>
+    <Group>
+        <Name>sceAtrac3plus</Name>
+        <Entry id="0xA471C396"  name="_sceAtracGetContextAddress" />
+        <Entry id="0x80AC502D"  name="sceAtracAddStreamData" />
+        <Entry id="0xC62EFDBB"  name="sceAtracDecodeData" />
+        <Entry id="0x46B6710C"  name="sceAtracEndEntry" />
+        <Entry id="0xE0984B29"  name="sceAtracGetAtracID" />
+        <Entry id="0x1A87CC00"  name="sceAtracGetBitrate" />
+        <Entry id="0xF4F53147"  name="sceAtracGetBufferInfoForReseting" />
+        <Entry id="0xAE43B936"  name="sceAtracGetBufferInfoForResetting" />
+        <Entry id="0x55C9C71F"  name="sceAtracGetChannel" />
+        <Entry id="0x6A5EEF1C"  name="sceAtracGetInternalErrorInfo" />
+        <Entry id="0x437FE7C7"  name="sceAtracGetLoopStatus" />
+        <Entry id="0x9885BE85"  name="sceAtracGetMaxSample" />
+        <Entry id="0x6A64C200"  name="sceAtracGetNextDecodePosition" />
+        <Entry id="0xECC8CE58"  name="sceAtracGetNextSample" />
+        <Entry id="0x09438D19"  name="sceAtracGetOutputChannel" />
+        <Entry id="0x934EE504"  name="sceAtracGetRemainFrame" />
+        <Entry id="0x15971F2D"  name="sceAtracGetSecondBufferInfo" />
+        <Entry id="0x402F0FBD"  name="sceAtracGetSoundSample" />
+        <Entry id="0x1747A5FC"  name="sceAtracGetStreamDataInfo" />
+        <Entry id="0x8947B81D"  name="sceAtracIsSecondBufferNeeded" />
+        <Entry id="0xB35851AF"  name="sceAtracLowLevelDecode" />
+        <Entry id="0xB99419A6"  name="sceAtracLowLevelInitDecoder" />
+        <Entry id="0xB3D2A66D"  name="sceAtracReinit" />
+        <Entry id="0xC954E625"  name="sceAtracReleaseAtracID" />
+        <Entry id="0xB86D0CB4"  name="sceAtracResetPlayPosition" />
+        <Entry id="0x980B06D6"  name="sceAtracSetAA3DataAndGetID" />
+        <Entry id="0x1CA9943B"  name="sceAtracSetAA3HalfwayBufferAndGetID" />
+        <Entry id="0xB70E2879"  name="sceAtracSetData" />
+        <Entry id="0x70CC38FB"  name="sceAtracSetDataAndGetID" />
+        <Entry id="0x310FD3D4"  name="sceAtracSetHalfwayBuffer" />
+        <Entry id="0x10417003"  name="sceAtracSetHalfwayBufferAndGetID" />
+        <Entry id="0x4F524B24"  name="sceAtracSetLoopNum" />
+        <Entry id="0x1EBE2AF9"  name="sceAtracSetMOutHalfwayBuffer" />
+        <Entry id="0xA5FF16BB"  name="sceAtracSetMOutHalfwayBufferAndGetID" />
+        <Entry id="0xC35F2801"  name="sceAtracSetSecondBuffer" />
+        <Entry id="0xE07264EB"  name="sceAtracStartEntry" />
+    </Group>
+    <Group>
+        <Name>BEMP2SYSExportForUser</Name>
+        <Entry id="0x93A52981"  name="bemp2sys_logprintf_getlevel" />
+        <Entry id="0xCD07A14B"  name="bemp2sys_logprintf_setfunc" />
+        <Entry id="0x1B704907"  name="bemp2sys_logprintf_setlevel" />
+        <Entry id="0x11B57EAD"  name="bemp2sys_memmanager_set" />
+        <Entry id="0x5431B011"  name="bemp2sys_packetizer_create" />
+        <Entry id="0x83EA66EF"  name="bemp2sys_packetizer_destroy" />
+        <Entry id="0x3CBBB54A"  name="bemp2sys_packetizer_init" />
+        <Entry id="0x24650DF1"  name="bemp2sys_packetizer_release" />
+        <Entry id="0xDE7F3C31"  name="bemp2sys_pesparser_create" />
+        <Entry id="0xEC59163A"  name="bemp2sys_pesparser_destroy" />
+        <Entry id="0x2062933E"  name="bemp2sys_pesparser_init" />
+        <Entry id="0xAFFFB134"  name="bemp2sys_pesparser_parse" />
+        <Entry id="0x4B2E0D5E"  name="bemp2sys_pesparser_release" />
+        <Entry id="0x5B89829C"  name="bemp2sys_pesparser_sendmessage" />
+        <Entry id="0x8C74422A"  name="bemp2sys_tsdecoder_create" />
+        <Entry id="0x0ADF650D"  name="bemp2sys_tsdecoder_destroy" />
+        <Entry id="0x3F276144"  name="bemp2sys_tsdecoder_init" />
+        <Entry id="0xE2FCE5F2"  name="bemp2sys_tsdecoder_readpacket" />
+        <Entry id="0xE7EF0B4B"  name="bemp2sys_tsdecoder_release" />
+        <Entry id="0x0967B86F"  name="bemp2sys_tsdecoder_sendmessage" />
+        <Entry id="0x2BBA80F8"  name="bemp2sys_tsfilter_create" />
+        <Entry id="0x5F9A8A8C"  name="bemp2sys_tsfilter_destroy" />
+        <Entry id="0x465578A2"  name="bemp2sys_tsfilter_init" />
+        <Entry id="0xA022B6B9"  name="bemp2sys_tsfilter_release" />
+        <Entry id="0x4EC155C2"  name="bemp2sys_tsfilter_sendmessage" />
+    </Group>
+    <Group>
+        <Name>cellDtcpIpUtility</Name>
+        <Entry id="0x48FF0164"  name="cellDtcpIpActivate" />
+        <Entry id="0x9413678F"  name="cellDtcpIpCheckActivation" />
+        <Entry id="0xE31BD1CA"  name="cellDtcpIpClose" />
+        <Entry id="0x4659CA92"  name="cellDtcpIpFinalize" />
+        <Entry id="0xAC14B8E3"  name="cellDtcpIpGetDecryptedData" />
+        <Entry id="0x8BD01379"  name="cellDtcpIpOpen" />
+        <Entry id="0x0836F1F7"  name="cellDtcpIpRead" />
+        <Entry id="0xB89105CA"  name="cellDtcpIpSeek" />
+        <Entry id="0xCB1E777F"  name="cellDtcpIpStartSequence" />
+        <Entry id="0xB2176B06"  name="cellDtcpIpStopSequence" />
+    </Group>
+    <Group>
+        <Name>cellDtcpIpUtilityClearTextByte</Name>
+        <Entry id="0x97619DB5"  name="cellDtcpIpCloseContent" />
+        <Entry id="0x1EC068FB"  name="cellDtcpIpFinalizeAuthentication" />
+        <Entry id="0x65A86A64"  name="cellDtcpIpGetHttpStatusCode" />
+        <Entry id="0x7F4A8B0E"  name="cellDtcpIpInitializeAuthentication" />
+        <Entry id="0x2F87926F"  name="cellDtcpIpOpenContentEx" />
+        <Entry id="0x2070C99E"  name="cellDtcpIpSetByteSeekRange" />
+        <Entry id="0x0AA9D63F"  name="cellDtcpIpStartAuthentication" />
+        <Entry id="0x550D3527"  name="cellDtcpIpStopAuthentication" />
+    </Group>
+    <Group>
+        <Name>cellDtcpIpUtilityMove</Name>
+        <Entry id="0xA98DEADE"  name="cellDtcpIpMoveClose" />
+        <Entry id="0x9A219C98"  name="cellDtcpIpMoveCommitment" />
+        <Entry id="0xF4EF1B28"  name="cellDtcpIpMoveOpen" />
+        <Entry id="0x269A634B"  name="cellDtcpIpMoveOpenEx" />
+        <Entry id="0xCA87F652"  name="cellDtcpIpMoveRead" />
+    </Group>
+    <Group>
+        <Name>cellDtcpIpUtilityEx</Name>
+        <Entry id="0x4654188A"  name="cellDtcpIpOpenEx" />
+        <Entry id="0xB17436B5"  name="cellDtcpIpSetEncryptedDataEx" />
+    </Group>
+    <Group>
+        <Name>x3_gntoc</Name>
+        <Entry id="0xC79F8B0D"  name="gnpc_get_req_buffer_size" />
+        <Entry id="0x4AE8AEF5"  name="gnpc_req_init" />
+        <Entry id="0xB12F5364"  name="gnpc_resp_get_bytes" />
+        <Entry id="0xA4133486"  name="gnpc_resp_get_child" />
+        <Entry id="0x1E969735"  name="gnpc_resp_get_count" />
+        <Entry id="0x97CC91B8"  name="gnpc_resp_get_integer" />
+        <Entry id="0x3EB7807B"  name="gnpc_resp_get_integers" />
+    </Group>
+    <Group>
+        <Name>IoFileMgrForUser_iso</Name>
+        <Entry id="0xF6AC8593"  name="isoIoPollAsync" />
+        <Entry id="0x102ACE9C"  name="isoIoWaitAsync" />
+        <Entry id="0x8F5FA1EE"  name="isoIoWaitAsyncCB" />
+    </Group>
+    <Group>
+        <Name>libmvcdec</Name>
+        <Entry id="0xAC46F509"  name="mvcDecAccessUnit" />
+        <Entry id="0x739B99DF"  name="mvcDecClose" />
+        <Entry id="0xCB6494D5"  name="mvcDecFlush" />
+        <Entry id="0xC5C3B70A"  name="mvcDecOpen" />
+        <Entry id="0xEC29CAB1"  name="mvcDecQueryCharacteristics" />
+        <Entry id="0x6BE252E1"  name="mvcDecQueryMemory" />
+        <Entry id="0x53F2DED8"  name="mvcDecReset" />
+        <Entry id="0xEAB40886"  name="mvcDecRlsFrame" />
+    </Group>
+    <Group>
+        <Name>sceEmulatorApi</Name>
+        <Entry id="0xD56CF141"  name="pemuSetAlarm" />
+    </Group>
+    <Group>
+        <Name>sceAac</Name>
+        <Entry id="0x0311D4D8"  name="sceAacCheckStreamDataNeeded" />
+        <Entry id="0x44A0B78C"  name="sceAacDecode" />
+        <Entry id="0x69BEF27B"  name="sceAacEndEntry" />
+        <Entry id="0x8A4B71C8"  name="sceAacExit" />
+        <Entry id="0x45D2DDDF"  name="sceAacGetInfoToAddStreamData" />
+        <Entry id="0xBAF3C5A1"  name="sceAacGetLoopNum" />
+        <Entry id="0x48A3DF78"  name="sceAacGetMaxOutputSample" />
+        <Entry id="0x639DA4D3"  name="sceAacGetSumDecodedSample" />
+        <Entry id="0x283CB4EE"  name="sceAacInit" />
+        <Entry id="0x99752676"  name="sceAacInitResource" />
+        <Entry id="0x986F0E6F"  name="sceAacNotifyAddStreamData" />
+        <Entry id="0x2C58F2C9"  name="sceAacResetPlayPosition" />
+        <Entry id="0x49E27B31"  name="sceAacSetLoopNum" />
+        <Entry id="0x745C4C24"  name="sceAacStartEntry" />
+        <Entry id="0xD344DB9B"  name="sceAacTermResource" />
+    </Group>
+    <Group>
+        <Name>sceAudio</Name>
+        <Entry id="0xFE42D413"  name="sceAudioChRelease" />
+        <Entry id="0xD28100A3"  name="sceAudioChReserve" />
+        <Entry id="0xFD0DFF40"  name="sceAudioChangeChannelConfig" />
+        <Entry id="0x67DC275F"  name="sceAudioChangeChannelVolume" />
+        <Entry id="0x83CD0263"  name="sceAudioGetChannelRestLen" />
+        <Entry id="0x7915B323"  name="sceAudioGetChannelRestLength" />
+        <Entry id="0xEC300920"  name="sceAudioGetInputLength" />
+        <Entry id="0x85BFA07D"  name="sceAudioInput" />
+        <Entry id="0x6BA75ADC"  name="sceAudioInputBlocking" />
+        <Entry id="0x3186E89E"  name="sceAudioInputInit" />
+        <Entry id="0xA6C4ECA8"  name="sceAudioInputInitEx" />
+        <Entry id="0x69FF3AAA"  name="sceAudioOutput" />
+        <Entry id="0xF5F0A5CD"  name="sceAudioOutput2ChangeLength" />
+        <Entry id="0xAFFFFE27"  name="sceAudioOutput2GetRestSample" />
+        <Entry id="0x0C47C5CB"  name="sceAudioOutput2OutputBlocking" />
+        <Entry id="0x4087F2A4"  name="sceAudioOutput2Release" />
+        <Entry id="0xF558F1F2"  name="sceAudioOutput2Reserve" />
+        <Entry id="0xED56E4F2"  name="sceAudioOutputBlocking" />
+        <Entry id="0x1D83F181"  name="sceAudioOutputPanned" />
+        <Entry id="0x0B4886E6"  name="sceAudioOutputPannedBlocking" />
+        <Entry id="0x89E9CF25"  name="sceAudioPollInputEnd" />
+        <Entry id="0xED03FFEC"  name="sceAudioSRCChRelease" />
+        <Entry id="0x805DAC3B"  name="sceAudioSRCChReserve" />
+        <Entry id="0x5B89CEC5"  name="sceAudioSRCOutputBlocking" />
+        <Entry id="0xE7916551"  name="sceAudioSetChannelDataLen" />
+        <Entry id="0x20D1549F"  name="sceAudioSetFrequency" />
+        <Entry id="0x83505786"  name="sceAudioSetVolumeOffset" />
+        <Entry id="0xE56D9EEE"  name="sceAudioWaitInputEnd" />
+    </Group>
+    <Group>
+        <Name>sceAudiocodec</Name>
+        <Entry id="0xDD3616DD"  name="sceAudiocodecCheckNeedMem" />
+        <Entry id="0xD48C4A33"  name="sceAudiocodecDecode" />
+        <Entry id="0xADC7D44F"  name="sceAudiocodecGetEDRAM" />
+        <Entry id="0xF75E669D"  name="sceAudiocodecGetInfo" />
+        <Entry id="0xBC072ECE"  name="sceAudiocodecInit" />
+        <Entry id="0x3AC0D5B3"  name="sceAudiocodecReleaseEDRAM" />
+    </Group>
+    <Group>
+        <Name>sceAudioRouting</Name>
+        <Entry id="0x24EAA31B"  name="sceAudioRoutingGetMode" />
+        <Entry id="0xBADCEC70"  name="sceAudioRoutingGetVolumeMode" />
+        <Entry id="0x1DF39226"  name="sceAudioRoutingSetMode" />
+        <Entry id="0xC3185D5B"  name="sceAudioRoutingSetVolumeMode" />
+    </Group>
+    <Group>
+        <Name>sceAvcodec_driver</Name>
+        <Entry id="0xF5B5DA3B"  name="sceAvcodecEndEntry" />
+        <Entry id="0x9AA169A1"  name="sceAvcodecStartEntry" />
+    </Group>
+    <Group>
+        <Name>sceCtrl</Name>
+        <Entry id="0x49683DE8"  name="sceCtrlClearRapidFire" />
+        <Entry id="0x6ECC335F"  name="sceCtrlGetIdleCancelThreshold" />
+        <Entry id="0x455D577E"  name="sceCtrlGetSamplingCycle" />
+        <Entry id="0x6D165B1B"  name="sceCtrlGetSamplingMode" />
+        <Entry id="0x367018E4"  name="sceCtrlGetSuspendingExtraSamples" />
+        <Entry id="0xC91629EF"  name="sceCtrlPeekBufferNegative" />
+        <Entry id="0x23355178"  name="sceCtrlPeekBufferPositive" />
+        <Entry id="0x6429F2B6"  name="sceCtrlPeekLatch" />
+        <Entry id="0x15CCE4C3"  name="sceCtrlReadBufferNegative" />
+        <Entry id="0xE1FA68D9"  name="sceCtrlReadBufferPositive" />
+        <Entry id="0xC0453095"  name="sceCtrlReadLatch" />
+        <Entry id="0x9AD2DBED"  name="sceCtrlSetIdleCancelThreshold" />
+        <Entry id="0xAA99AECE"  name="sceCtrlSetRapidFire" />
+        <Entry id="0xA59744A4"  name="sceCtrlSetSamplingCycle" />
+        <Entry id="0x7222CF86"  name="sceCtrlSetSamplingMode" />
+        <Entry id="0x2C6F6714"  name="sceCtrlSetSuspendingExtraSamples" />
+    </Group>
+    <Group>
+        <Name>sceCtrl_driver</Name>
+        <Entry id="0x7BFC63E8"  name="sceCtrlEnd" />
+        <Entry id="0x51064E29"  name="sceCtrlGetButtonIntercept" />
+        <Entry id="0xB2081592"  name="sceCtrlInit" />
+        <Entry id="0x7B07B350"  name="sceCtrlSetButtonIntercept" />
+    </Group>
+    <Group>
+        <Name>sceG729</Name>
+        <Entry id="0x80D1A436"  name="sceG729DecodeCore" />
+        <Entry id="0x7620E67B"  name="sceG729DecodeExit" />
+        <Entry id="0xB7B0BFFF"  name="sceG729DecodeInit" />
+        <Entry id="0xE2500A6D"  name="sceG729DecodeInitResource" />
+        <Entry id="0x79F23C84"  name="sceG729DecodeReset" />
+        <Entry id="0xF3886824"  name="sceG729DecodeTermResource" />
+        <Entry id="0x348B1A96"  name="sceG729EncodeCore" />
+        <Entry id="0xBD59AA73"  name="sceG729EncodeExit" />
+        <Entry id="0xEC5E60B5"  name="sceG729EncodeInit" />
+        <Entry id="0x4F0AE5D9"  name="sceG729EncodeInitResource" />
+        <Entry id="0x2171B4CA"  name="sceG729EncodeReset" />
+        <Entry id="0x208FB71D"  name="sceG729EncodeTermResource" />
+    </Group>
+    <Group>
+        <Name>sceHttp</Name>
+        <Entry id="0xDBBD37A5"  name="sceHttpAbortRequest" />
+        <Entry id="0x39B8C71C"  name="sceHttpAddCookie" />
+        <Entry id="0xE1894690"  name="sceHttpAddExtraHeader" />
+        <Entry id="0x17FCE114"  name="sceHttpCreateConnection" />
+        <Entry id="0x7F3DCE39"  name="sceHttpCreateConnectionWithURL" />
+        <Entry id="0xF1A96D8F"  name="sceHttpCreateRequest" />
+        <Entry id="0x956C81A8"  name="sceHttpCreateRequestWithURL" />
+        <Entry id="0x444E4C10"  name="sceHttpCreateTemplate" />
+        <Entry id="0x556AE753"  name="sceHttpDeleteConnection" />
+        <Entry id="0xF6C7D080"  name="sceHttpDeleteHeader" />
+        <Entry id="0x3DF751D0"  name="sceHttpDeleteRequest" />
+        <Entry id="0xD819C18C"  name="sceHttpDeleteTemplate" />
+        <Entry id="0x8FE8EB05"  name="sceHttpDisableAuth" />
+        <Entry id="0xAC131882"  name="sceHttpDisableCache" />
+        <Entry id="0xAE212023"  name="sceHttpDisableCookie" />
+        <Entry id="0x33615195"  name="sceHttpDisableKeepAlive" />
+        <Entry id="0x607D9A9B"  name="sceHttpDisableRedirect" />
+        <Entry id="0xDE364FBC"  name="sceHttpEnableAuth" />
+        <Entry id="0x66F2C5C3"  name="sceHttpEnableCache" />
+        <Entry id="0x1FC74365"  name="sceHttpEnableCookie" />
+        <Entry id="0x77A8F6DA"  name="sceHttpEnableKeepAlive" />
+        <Entry id="0xD42189C9"  name="sceHttpEnableRedirect" />
+        <Entry id="0x6326DA81"  name="sceHttpEnd" />
+        <Entry id="0x60DBCE42"  name="sceHttpEndCache" />
+        <Entry id="0xAB01F944"  name="sceHttpFlushAuthList" />
+        <Entry id="0xE51C9A4B"  name="sceHttpFlushCache" />
+        <Entry id="0xCA0B6F89"  name="sceHttpGetAllHeader" />
+        <Entry id="0x682C797D"  name="sceHttpGetContentLength" />
+        <Entry id="0xE17B459F"  name="sceHttpGetCookie" />
+        <Entry id="0x25AA7BE1"  name="sceHttpGetNetworkErrno" />
+        <Entry id="0x0011E147"  name="sceHttpGetNetworkPspError" />
+        <Entry id="0x8C0535FC"  name="sceHttpGetProxy" />
+        <Entry id="0x72D5B185"  name="sceHttpGetStatusCode" />
+        <Entry id="0x76578F82"  name="sceHttpInit" />
+        <Entry id="0xC3DDE9FE"  name="sceHttpInitCache" />
+        <Entry id="0x37BF0720"  name="sceHttpIsRequestInCache" />
+        <Entry id="0xD5D482E5"  name="sceHttpLoadSystemCookie" />
+        <Entry id="0x4584BA41"  name="sceHttpReadData" />
+        <Entry id="0x15D63053"  name="sceHttpSaveSystemCookie" />
+        <Entry id="0x7F583D37"  name="sceHttpSendRequest" />
+        <Entry id="0xEBC3F6F7"  name="sceHttpSendRequestInCacheFirstMode" />
+        <Entry id="0x45B9DF61"  name="sceHttpSetAuthInfoCallback" />
+        <Entry id="0xD57E48E4"  name="sceHttpSetCacheContentLengthMaxSize" />
+        <Entry id="0xAF98A63A"  name="sceHttpSetConnectTimeOut" />
+        <Entry id="0xF27B631F"  name="sceHttpSetCookieRecvCallback" />
+        <Entry id="0xF9F89E17"  name="sceHttpSetCookieSendCallback" />
+        <Entry id="0xAD223DC4"  name="sceHttpSetMallocFunction" />
+        <Entry id="0x2C5151D3"  name="sceHttpSetProxy" />
+        <Entry id="0xAA176E0D"  name="sceHttpSetRecvBlockSize" />
+        <Entry id="0xCBDBE68B"  name="sceHttpSetRecvTimeOut" />
+        <Entry id="0x3C2B1966"  name="sceHttpSetRedirectCallback" />
+        <Entry id="0x824B52EA"  name="sceHttpSetResHeaderMaxSize" />
+        <Entry id="0xEA6FC08C"  name="sceHttpSetResolveRetry" />
+        <Entry id="0xBD9F86AC"  name="sceHttpSetResolveTimeOut" />
+        <Entry id="0x05EA39C7"  name="sceHttpSetSendTimeOut" />
+        <Entry id="0xA4DC7518"  name="sceHttpsDisableOption" />
+        <Entry id="0x29ABED46"  name="sceHttpsEnableOption" />
+        <Entry id="0xCDCBB7F1"  name="sceHttpsEnd" />
+        <Entry id="0x6F3177E9"  name="sceHttpsGetCaList" />
+        <Entry id="0xB9249CD0"  name="sceHttpsGetSslError" />
+        <Entry id="0x04222320"  name="sceHttpsInit" />
+        <Entry id="0xA76C7479"  name="sceHttpsLoadDefaultCert" />
+        <Entry id="0x1219A028"  name="sceHttpsSetSslCallback" />
+    </Group>
+    <Group>
+        <Name>sceImpose</Name>
+        <Entry id="0x9D55E350"  name="sceImposeGetBacklightOffTime" />
+        <Entry id="0x44B143A4"  name="sceImposeGetBatteryIconStatus" />
+        <Entry id="0x1D59A024"  name="sceImposeGetLanguageMode" />
+        <Entry id="0xB7326925"  name="sceImposeGetUMDPopup" />
+        <Entry id="0xB534534A"  name="sceImposeSetBacklightOffTime" />
+        <Entry id="0x2D84FCF6"  name="sceImposeSetLanguageMode" />
+        <Entry id="0xA2D78211"  name="sceImposeSetUMDPopup" />
+    </Group>
+    <Group>
+        <Name>IoFileMgrForUser</Name>
+        <Entry id="0xB3934EF1"  name="sceIoCancel" />
+        <Entry id="0xBBBF74B0"  name="sceIoChangeAsyncPriority" />
+        <Entry id="0x397258A1"  name="sceIoChdir" />
+        <Entry id="0xAFA1EA07"  name="sceIoChstat" />
+        <Entry id="0xF5FD1E3C"  name="sceIoClose" />
+        <Entry id="0xE88A9F67"  name="sceIoCloseAsync" />
+        <Entry id="0xC9F84FAE"  name="sceIoDclose" />
+        <Entry id="0x10D2246F"  name="sceIoDevctl" />
+        <Entry id="0x9B00F30F"  name="sceIoDopen" />
+        <Entry id="0xECEF20C2"  name="sceIoDread" />
+        <Entry id="0xC0AB1B37"  name="sceIoGetDevType" />
+        <Entry id="0x152CAC0F"  name="sceIoGetFdList" />
+        <Entry id="0xEAC02291"  name="sceIoGetstat" />
+        <Entry id="0x49971DF6"  name="sceIoIoctl" />
+        <Entry id="0x822ADD32"  name="sceIoIoctlAsync" />
+        <Entry id="0x4AF513A8"  name="sceIoLseek" />
+        <Entry id="0x0AACB55D"  name="sceIoLseek32" />
+        <Entry id="0x48DB6B84"  name="sceIoLseek32Async" />
+        <Entry id="0x4E663B31"  name="sceIoLseekAsync" />
+        <Entry id="0x5B43ECBC"  name="sceIoMkdir" />
+        <Entry id="0xED827C64"  name="sceIoOpen" />
+        <Entry id="0xF650D5C6"  name="sceIoOpenAsync" />
+        <Entry id="0xA7888994"  name="sceIoPollAsync" />
+        <Entry id="0x49F9133C"  name="sceIoRead" />
+        <Entry id="0xB26FABF3"  name="sceIoReadAsync" />
+        <Entry id="0x0296515A"  name="sceIoRemove" />
+        <Entry id="0xF222FBB8"  name="sceIoRename" />
+        <Entry id="0x3EB60374"  name="sceIoRmdir" />
+        <Entry id="0xD97B2DB5"  name="sceIoSetAsyncCallback" />
+        <Entry id="0x36F4B89E"  name="sceIoSync" />
+        <Entry id="0x6DB8AE52"  name="sceIoWaitAsync" />
+        <Entry id="0xA0DBCFE5"  name="sceIoWaitAsyncCB" />
+        <Entry id="0x74518BA8"  name="sceIoWrite" />
+        <Entry id="0x05D0AF13"  name="sceIoWriteAsync" />
+    </Group>
+    <Group>
+        <Name>sceJpeg</Name>
+        <Entry id="0xE3402B9B"  name="sceJpegCreateMJpeg" />
+        <Entry id="0xFDA3B861"  name="sceJpegCsc" />
+        <Entry id="0xC792F1AC"  name="sceJpegDecodeMJpeg" />
+        <Entry id="0xA6F032AC"  name="sceJpegDecodeMJpegSuccessively" />
+        <Entry id="0x940966CF"  name="sceJpegDecodeMJpegYCbCr" />
+        <Entry id="0x4AB1BA7B"  name="sceJpegDecodeMJpegYCbCrSuccessively" />
+        <Entry id="0xF79F18AD"  name="sceJpegDecompressAllImage" />
+        <Entry id="0x7D2F38C6"  name="sceJpegDeleteMJpeg" />
+        <Entry id="0xB7309295"  name="sceJpegFinishMJpeg" />
+        <Entry id="0x4DDCBA01"  name="sceJpegGetOutputInfo" />
+        <Entry id="0x9510A833"  name="sceJpegInitMJpeg" />
+        <Entry id="0x2C7D75D6"  name="sceJpegMJpegCsc" />
+    </Group>
+    <Group>
+        <Name>SysMemUserForUser</Name>
+        <Entry id="0x5BB8FA78"  name="sceKernelAllocMemoryBlock" />
+        <Entry id="0x2E4AA596"  name="sceKernelFreeMemoryBlock" />
+        <Entry id="0x74F3A23D"  name="sceKernelFreePartitionMemory" />
+        <Entry id="0x4DC7E307"  name="sceKernelGetCompiledSdkVersion" />
+        <Entry id="0x9A224A55"  name="sceKernelGetMemoryBlockAddr" />
+        <Entry id="0x6C1C97E4"  name="sceKernelSafetyCheck0" />
+        <Entry id="0x67956F05"  name="sceKernelSetCompiledSdkVersion100" />
+        <Entry id="0xEADD1BA7"  name="sceKernelSetCompiledSdkVersion370" />
+        <Entry id="0x6B1ADFE8"  name="sceKernelSetCompiledSdkVersion380_390" />
+        <Entry id="0xC7AB72D1"  name="sceKernelSetCompiledSdkVersion395_405" />
+        <Entry id="0x84974E15"  name="sceKernelSetCompiledSdkVersion500_550" />
+        <Entry id="0x67BF4335"  name="sceKernelSetCompiledSdkVersion570_570" />
+        <Entry id="0xCA407025"  name="sceKernelSetCompiledSdkVersion600_620" />
+        <Entry id="0xDE5AF37C"  name="sceKernelSetCompiledSdkVersion630" />
+        <Entry id="0x86CA1D74"  name="sceKernelSetCompiledSdkVersion660" />
+        <Entry id="0xC573D267"  name="sceKernelSetCompilerVersion" />
+    </Group>
+    <Group>
+        <Name>Kernel_Library</Name>
+        <Entry id="0xC7515EE1"  name="sceKernelCpuResumeIntr" />
+        <Entry id="0x4C7AE360"  name="sceKernelCpuResumeIntrWithSync" />
+        <Entry id="0xEFBAC20C"  name="sceKernelCpuSuspendIntr" />
+        <Entry id="0xA7F7E5F9"  name="sceKernelIsCpuIntrEnable" />
+        <Entry id="0xCEA16CBD"  name="sceKernelIsCpuIntrSuspended" />
+        <Entry id="0x8863CB76"  name="sceKernelMemcpy" />
+        <Entry id="0x16B6F885"  name="sceKernelMemset" />
+    </Group>
+    <Group>
+        <Name>PEmuCoreLib</Name>
+        <Entry id="0xEF53134A"  name="sceKernelGetModuleGPByAddress" />
+    </Group>
+    <Group>
+        <Name>sceMp3</Name>
+        <Entry id="0xE5263688"  name="sceMp3CheckStreamDataNeeded" />
+        <Entry id="0x838FA3D6"  name="sceMp3Decode" />
+        <Entry id="0x638F6CC0"  name="sceMp3EndEntry" />
+        <Entry id="0x2868EDD5"  name="sceMp3GetBitRate" />
+        <Entry id="0xFA7B2388"  name="sceMp3GetFrameNum" />
+        <Entry id="0x6885138E"  name="sceMp3GetInfoToAddStreamData" />
+        <Entry id="0x8497B701"  name="sceMp3GetLoopNum" />
+        <Entry id="0xBB3DC88A"  name="sceMp3GetMPEGVersion" />
+        <Entry id="0x8DEAFBF6"  name="sceMp3GetMaxOutputSample" />
+        <Entry id="0x0F049F15"  name="sceMp3GetMp3ChannelNum" />
+        <Entry id="0x36EB20BE"  name="sceMp3GetSamplingRate" />
+        <Entry id="0x311F1F3B"  name="sceMp3GetSumDecodedSample" />
+        <Entry id="0xC9C69739"  name="sceMp3Init" />
+        <Entry id="0xE2C7DC09"  name="sceMp3InitResource" />
+        <Entry id="0xDA5F6120"  name="sceMp3LowLevelDecode" />
+        <Entry id="0xB252277C"  name="sceMp3LowLevelInit" />
+        <Entry id="0xACCBFEF8"  name="sceMp3NotifyAddStreamData" />
+        <Entry id="0xC11F291E"  name="sceMp3ReleaseMp3Handle" />
+        <Entry id="0x9FDFAADD"  name="sceMp3ReserveMp3Handle" />
+        <Entry id="0xE73FEFFB"  name="sceMp3ResetPlayPosition" />
+        <Entry id="0x7BD4F2FD"  name="sceMp3ResetPlayPositionByFrame" />
+        <Entry id="0x28A0101B"  name="sceMp3SetLoopNum" />
+        <Entry id="0x5FF11EDC"  name="sceMp3StartEntry" />
+        <Entry id="0xEFED685C"  name="sceMp3TermResource" />
+    </Group>
+    <Group>
+        <Name>sceMpeg</Name>
+        <Entry id="0x05D1EE05"  name="sceMpegAtracDecode" />
+        <Entry id="0x7BCB3B35"  name="sceMpegAvcConvertToYuv420" />
+        <Entry id="0x0D9C349A"  name="sceMpegAvcCopyYCbCr" />
+        <Entry id="0x96E27EDA"  name="sceMpegAvcCsc" />
+        <Entry id="0x553EC869"  name="sceMpegAvcDecode" />
+        <Entry id="0xE5B781BF"  name="sceMpegAvcDecodeDetail" />
+        <Entry id="0x6BBC93E2"  name="sceMpegAvcDecodeDetailIndex" />
+        <Entry id="0x0EE00BCB"  name="sceMpegAvcDecodeFlush" />
+        <Entry id="0x5BD073BF"  name="sceMpegAvcDecodeMode" />
+        <Entry id="0xDCC4EA83"  name="sceMpegAvcDecodeStop" />
+        <Entry id="0xD921E4CF"  name="sceMpegAvcDecodeStopYCbCr" />
+        <Entry id="0xB1042327"  name="sceMpegAvcDecodeYCbCr" />
+        <Entry id="0x85C3A15B"  name="sceMpegAvcInitYCbCr" />
+        <Entry id="0x7CCC28AF"  name="sceMpegAvcQueryYCbCrSize" />
+        <Entry id="0x5ADCC68C"  name="sceMpegAvcResourceFinish" />
+        <Entry id="0x5351717F"  name="sceMpegAvcResourceGetAvcDecTopAddr" />
+        <Entry id="0x193101AB"  name="sceMpegAvcResourceGetAvcEsBuf" />
+        <Entry id="0x23E9529E"  name="sceMpegAvcResourceInit" />
+        <Entry id="0x4B178119"  name="sceMpegChangeGetAuMode" />
+        <Entry id="0x3EEAF999"  name="sceMpegChangeGetAvcAuMode" />
+        <Entry id="0x84F8CAF3"  name="sceMpegCreate" />
+        <Entry id="0xEC42B4FC"  name="sceMpegDelete" />
+        <Entry id="0xE3FFBB7B"  name="sceMpegFinish" />
+        <Entry id="0x310AEC13"  name="sceMpegFlushAllStream" />
+        <Entry id="0xE411E095"  name="sceMpegFlushStream" />
+        <Entry id="0xF6577521"  name="sceMpegFreeAvcEsBuf" />
+        <Entry id="0x57A9211A"  name="sceMpegGetAtracAu" />
+        <Entry id="0x486C5A57"  name="sceMpegGetAvcAu" />
+        <Entry id="0xFB1C8DF3"  name="sceMpegGetAvcEsAu" />
+        <Entry id="0xE9D20CD3"  name="sceMpegGetAvcNalAu" />
+        <Entry id="0x83B31063"  name="sceMpegGetPcmAu" />
+        <Entry id="0x65F7825D"  name="sceMpegGetUserdataAu" />
+        <Entry id="0xAFB313E3"  name="sceMpegInit" />
+        <Entry id="0x3552B04D"  name="sceMpegInitAu" />
+        <Entry id="0xC26F62CF"  name="sceMpegMallocAvcEsBuf" />
+        <Entry id="0x8442E758"  name="sceMpegNextAvcRpAu" />
+        <Entry id="0xD5E80715"  name="sceMpegQueryAtracEsSize" />
+        <Entry id="0x5DE4B14E"  name="sceMpegQueryMemSize" />
+        <Entry id="0x3586E832"  name="sceMpegQueryPcmEsSize" />
+        <Entry id="0x9EF3953B"  name="sceMpegQueryStreamOffset" />
+        <Entry id="0x3FA59090"  name="sceMpegQueryStreamSize" />
+        <Entry id="0x8E6381B0"  name="sceMpegQueryUserdataEsSize" />
+        <Entry id="0x969C53BE"  name="sceMpegRegistStream" />
+        <Entry id="0x93D85BDD"  name="sceMpegRingbufferAvailableSize" />
+        <Entry id="0x930417E9"  name="sceMpegRingbufferDestruct" />
+        <Entry id="0xD6FFC388"  name="sceMpegRingbufferPut" />
+        <Entry id="0x56CD4BFB"  name="sceMpegRingbufferQueryMemSize" />
+        <Entry id="0xFCB7D5ED"  name="sceMpegRingbufferQueryPackNum" />
+        <Entry id="0xCB69DD57"  name="sceMpegUnRegistStream" />
+    </Group>
+    <Group>
+        <Name>sceMpegbase</Name>
+        <Entry id="0xA64C8B1F"  name="sceMpegBaseCscAvc" />
+        <Entry id="0xD879BD0B"  name="sceMpegBaseCscAvcRange" />
+        <Entry id="0x8BF91FC5"  name="sceMpegBaseCscInit" />
+        <Entry id="0xFBBC07A5"  name="sceMpegBaseCscVme" />
+        <Entry id="0xBD9263BF"  name="sceMpegBasePESpacketCopy" />
+        <Entry id="0x3263D793"  name="sceMpegBaseYCrCbCopy" />
+        <Entry id="0xF83A3DF8"  name="sceMpegBaseYCrCbCopyVme" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhocAuth_driver</Name>
+        <Entry id="0xE2BFAB8A"  name="sceNetAdhocAuthInit" />
+        <Entry id="0x3F2CD2D8"  name="sceNetAdhocAuthTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhocctl</Name>
+        <Entry id="0xDFE5DB8C"  name="sceNetAdhocctlAddHandler" />
+        <Entry id="0x2BE3FAF7"  name="sceNetAdhocctlConnect" />
+        <Entry id="0xC97A02A4"  name="sceNetAdhocctlCreate" />
+        <Entry id="0x83CEA261"  name="sceNetAdhocctlCreateEnterGameMode" />
+        <Entry id="0x65C85AAB"  name="sceNetAdhocctlCreateEnterGameModeMin" />
+        <Entry id="0x8C97D0BB"  name="sceNetAdhocctlDelHandler" />
+        <Entry id="0x885EFBFF"  name="sceNetAdhocctlDisconnect" />
+        <Entry id="0x3D3210E5"  name="sceNetAdhocctlExitGameMode" />
+        <Entry id="0x583BC768"  name="sceNetAdhocctlGetAddrByName" />
+        <Entry id="0x4BE11364"  name="sceNetAdhocctlGetAdhocId" />
+        <Entry id="0x3AEEECDD"  name="sceNetAdhocctlGetGameModeInfo" />
+        <Entry id="0xA81C6BE1"  name="sceNetAdhocctlGetNameByAddr" />
+        <Entry id="0x62DD4B7A"  name="sceNetAdhocctlGetParameter" />
+        <Entry id="0xD6E76261"  name="sceNetAdhocctlGetPeerInfo" />
+        <Entry id="0x0315D13D"  name="sceNetAdhocctlGetPeerList" />
+        <Entry id="0xC999058A"  name="sceNetAdhocctlGetScanInfo" />
+        <Entry id="0xDF561F8D"  name="sceNetAdhocctlGetState" />
+        <Entry id="0x1B14E54A"  name="sceNetAdhocctlInit" />
+        <Entry id="0xC200B22B"  name="sceNetAdhocctlJoin" />
+        <Entry id="0x583E2492"  name="sceNetAdhocctlJoinEnterGameMode" />
+        <Entry id="0xA1341489"  name="sceNetAdhocctlScan" />
+        <Entry id="0xD91757E5"  name="sceNetAdhocctlTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhocDiscover</Name>
+        <Entry id="0xD04473AC"  name="sceNetAdhocDiscoverGetStatus" />
+        <Entry id="0xAA15D0FC"  name="sceNetAdhocDiscoverInitStart" />
+        <Entry id="0x44E90667"  name="sceNetAdhocDiscoverRequestSuspend" />
+        <Entry id="0x29D122C3"  name="sceNetAdhocDiscoverStop" />
+        <Entry id="0x995C1464"  name="sceNetAdhocDiscoverTerm" />
+        <Entry id="0x052B6200"  name="sceNetAdhocDiscoverUpdate" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhoc</Name>
+        <Entry id="0xDE445B68"  name="sceNetAdhocGameModeCreateMaster" />
+        <Entry id="0x62727D4F"  name="sceNetAdhocGameModeCreateReplica" />
+        <Entry id="0x883C9A0C"  name="sceNetAdhocGameModeDeleteMaster" />
+        <Entry id="0xCC6A57D1"  name="sceNetAdhocGameModeDeleteReplica" />
+        <Entry id="0x928A7CA3"  name="sceNetAdhocGameModeUpdateMaster" />
+        <Entry id="0xC817482F"  name="sceNetAdhocGameModeUpdateReplica" />
+        <Entry id="0xBA0BCBD0"  name="sceNetAdhocGetPdpStat" />
+        <Entry id="0x9AD2BDD0"  name="sceNetAdhocGetPtpStat" />
+        <Entry id="0xD4F19E8F"  name="sceNetAdhocGetSocketAlert" />
+        <Entry id="0x7198DFF5"  name="sceNetAdhocInit" />
+        <Entry id="0x8AF24DFF"  name="sceNetAdhocPdpCreate" />
+        <Entry id="0x840F27D0"  name="sceNetAdhocPdpDelete" />
+        <Entry id="0x91FC65A0"  name="sceNetAdhocPdpRecv" />
+        <Entry id="0x1DF3E557"  name="sceNetAdhocPdpSend" />
+        <Entry id="0xB842ED5B"  name="sceNetAdhocPollSocket" />
+        <Entry id="0x353AC70E"  name="sceNetAdhocPtpAccept" />
+        <Entry id="0x7DA90FB6"  name="sceNetAdhocPtpClose" />
+        <Entry id="0x064AC0B0"  name="sceNetAdhocPtpConnect" />
+        <Entry id="0xCEDA8A7E"  name="sceNetAdhocPtpFlush" />
+        <Entry id="0xED1F908C"  name="sceNetAdhocPtpListen" />
+        <Entry id="0x97E7191C"  name="sceNetAdhocPtpOpen" />
+        <Entry id="0x75734592"  name="sceNetAdhocPtpRecv" />
+        <Entry id="0x8F4D0CB7"  name="sceNetAdhocPtpSend" />
+        <Entry id="0x6262342F"  name="sceNetAdhocSetSocketAlert" />
+        <Entry id="0x32EF0D31"  name="sceNetAdhocTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhocMatching</Name>
+        <Entry id="0x6235DEB8"  name="sceNetAdhocMatchingAbortSendData" />
+        <Entry id="0x491A537A"  name="sceNetAdhocMatchingCancelTarget" />
+        <Entry id="0x7105EFC7"  name="sceNetAdhocMatchingCancelTargetWithOpt" />
+        <Entry id="0x7F51474A"  name="sceNetAdhocMatchingCreate" />
+        <Entry id="0x1407B2CC"  name="sceNetAdhocMatchingDelete" />
+        <Entry id="0xD7F475D1"  name="sceNetAdhocMatchingGetHelloOpt" />
+        <Entry id="0x94A133D0"  name="sceNetAdhocMatchingGetMembers" />
+        <Entry id="0xB051E684"  name="sceNetAdhocMatchingGetPoolMaxAlloc" />
+        <Entry id="0xECA5F365"  name="sceNetAdhocMatchingGetPoolStat" />
+        <Entry id="0x71E4D18C"  name="sceNetAdhocMatchingInit" />
+        <Entry id="0xC9847522"  name="sceNetAdhocMatchingSelectTarget" />
+        <Entry id="0x1A1EB3A7"  name="sceNetAdhocMatchingSendData" />
+        <Entry id="0xAEE9979E"  name="sceNetAdhocMatchingSetHelloOpt" />
+        <Entry id="0xC95E3D04"  name="sceNetAdhocMatchingStart" />
+        <Entry id="0x95FF3C5E"  name="sceNetAdhocMatchingStop" />
+        <Entry id="0xD3D4F0F8"  name="sceNetAdhocMatchingTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetApctl</Name>
+        <Entry id="0x47AEABBA"  name="sceNetApctlAddHandler" />
+        <Entry id="0x0B50085B"  name="sceNetApctlConnect" />
+        <Entry id="0x1730E4BD"  name="sceNetApctlDelHandler" />
+        <Entry id="0xA40F242E"  name="sceNetApctlDisconnect" />
+        <Entry id="0x19DE0569"  name="sceNetApctlGetBSSDescEntry2" />
+        <Entry id="0xA9A2A8F3"  name="sceNetApctlGetBSSDescIDList2" />
+        <Entry id="0x1BE5360C"  name="sceNetApctlGetInfo" />
+        <Entry id="0xDE350CB8"  name="sceNetApctlGetState" />
+        <Entry id="0xEDE2A227"  name="sceNetApctlInit" />
+        <Entry id="0xE35E50BB"  name="sceNetApctlScanSSID2" />
+        <Entry id="0xC1915573"  name="sceNetApctlTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetApDialogDummy</Name>
+        <Entry id="0x2A92BE16"  name="sceNetApDialogDummyConnect" />
+        <Entry id="0x3D3D8744"  name="sceNetApDialogDummyGetState" />
+        <Entry id="0xEB1D107A"  name="sceNetApDialogDummyInit" />
+        <Entry id="0x0E1FEFD1"  name="sceNetApDialogDummyTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetIfhandle_driver</Name>
+        <Entry id="0x9037D266"  name="sceNetAttachIfhandleEther" />
+        <Entry id="0xAEDD5F93"  name="sceNetCreateIfhandleEther" />
+        <Entry id="0x27CA46F4"  name="sceNetDestroyIfhandleEther" />
+        <Entry id="0x5B03E35B"  name="sceNetDetachIfhandleEther" />
+        <Entry id="0x09A4C719"  name="sceNetFlagIfEvent" />
+        <Entry id="0x307015D7"  name="sceNetGetIfhandleOpt" />
+        <Entry id="0xA8B59291"  name="sceNetIfDequeue" />
+        <Entry id="0xC0CDDEFE"  name="sceNetIfEnqueue" />
+        <Entry id="0xC28B8661"  name="sceNetIfPrepend" />
+        <Entry id="0xFC15C5E6"  name="sceNetIfhandleGetAttachEther" />
+        <Entry id="0xF52C2CC5"  name="sceNetIfhandleGetDetachEther" />
+        <Entry id="0xB699EB6B"  name="sceNetIfhandleIfDequeue" />
+        <Entry id="0x91C67819"  name="sceNetIfhandleIfDown" />
+        <Entry id="0xADF0C73E"  name="sceNetIfhandleIfIoctl" />
+        <Entry id="0x4030F624"  name="sceNetIfhandleIfStart" />
+        <Entry id="0xBB2AB4D3"  name="sceNetIfhandleIfUp" />
+        <Entry id="0x2EDBD989"  name="sceNetIfhandleInit" />
+        <Entry id="0x0B2B527E"  name="sceNetIfhandlePollSema" />
+        <Entry id="0xE89CA23E"  name="sceNetIfhandleSignalSema" />
+        <Entry id="0x9EC84087"  name="sceNetIfhandleTerm" />
+        <Entry id="0x1DA7A7EB"  name="sceNetIfhandleWaitSema" />
+        <Entry id="0x8D6DD94C"  name="sceNetMAdj" />
+        <Entry id="0x9D4CCFFC"  name="sceNetMCat" />
+        <Entry id="0xFD2D563E"  name="sceNetMCopyback" />
+        <Entry id="0x85474437"  name="sceNetMCopydata" />
+        <Entry id="0x30B35653"  name="sceNetMCopym" />
+        <Entry id="0xCD6A241D"  name="sceNetMFree" />
+        <Entry id="0x9CD5496B"  name="sceNetMFreem" />
+        <Entry id="0x69CDA775"  name="sceNetMGet" />
+        <Entry id="0xEB02BCB8"  name="sceNetMGetclr" />
+        <Entry id="0xBAE70D7E"  name="sceNetMGethdr" />
+        <Entry id="0x45975099"  name="sceNetMPrepend" />
+        <Entry id="0x7661CA0F"  name="sceNetMPullup" />
+        <Entry id="0x670B79CB"  name="sceNetSendIfEvent" />
+        <Entry id="0xA0660E0F"  name="sceNetSetIfhandleOpt" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhocVshlib</Name>
+        <Entry id="0x5423924D"  name="sceNetConfig80211CheckDeviceReady" />
+        <Entry id="0xF9601182"  name="sceNetConfig80211GetBssDesc" />
+        <Entry id="0xA5E1648F"  name="sceNetConfigDownInterface" />
+        <Entry id="0xE7AB2800"  name="sceNetConfigUpInterface" />
+    </Group>
+    <Group>
+        <Name>sceNet_driver</Name>
+        <Entry id="0x61074EE3"  name="sceNetConfig80211GetIfInfo" />
+        <Entry id="0x930B3611"  name="sceNetConfig80211JoinRequest" />
+        <Entry id="0xA1564F8B"  name="sceNetConfig80211LeaveRequest" />
+        <Entry id="0xBB022EE1"  name="sceNetConfig80211ScanRequest" />
+        <Entry id="0xD5462404"  name="sceNetConfigGetEtherAddr" />
+        <Entry id="0x0C6BE697"  name="sceNetConfigGetIfEvent" />
+        <Entry id="0x4F425080"  name="sceNetConfigGetIfEventFlag" />
+        <Entry id="0x813061F7"  name="sceNetConfigSetIfEventFlag" />
+        <Entry id="0xBA769CF3"  name="sceNetRand" />
+    </Group>
+    <Group>
+        <Name>sceNet</Name>
+        <Entry id="0x4C7F99D5"  name="sceNetEtherNtostr" />
+        <Entry id="0x4FD84A84"  name="sceNetEtherStrton" />
+        <Entry id="0x5410AFE1"  name="sceNetFreeThreadinfo" />
+        <Entry id="0x8ABEF128"  name="sceNetGetLocalEtherAddr" />
+        <Entry id="0x0A040512"  name="sceNetGetMallocStat" />
+        <Entry id="0x8FB44FDB"  name="sceNetInit" />
+        <Entry id="0x960BA7B1"  name="sceNetTerm" />
+        <Entry id="0xC729E032"  name="sceNetThreadAbort" />
+    </Group>
+    <Group>
+        <Name>sceNetIfhandle</Name>
+        <Entry id="0x4272F0BD"  name="sceNetGetDropRate" />
+        <Entry id="0x2C99AF29"  name="sceNetSetDropRate" />
+    </Group>
+    <Group>
+        <Name>sceNetInet</Name>
+        <Entry id="0x18CB4DD6"  name="sceNetInetAccept" />
+        <Entry id="0x022F4EEA"  name="sceNetInetBind" />
+        <Entry id="0xE56AC751"  name="sceNetInetClose" />
+        <Entry id="0x635C6515"  name="sceNetInetCloseWithRST" />
+        <Entry id="0x4EAE92B0"  name="sceNetInetConnect" />
+        <Entry id="0x407AFE71"  name="sceNetInetGetErrno" />
+        <Entry id="0x3D300CA7"  name="sceNetInetGetPspError" />
+        <Entry id="0xC6233928"  name="sceNetInetGetTcpcbstat" />
+        <Entry id="0xF9E99BDF"  name="sceNetInetGetUdpcbstat" />
+        <Entry id="0x76C5B28E"  name="sceNetInetGetpeername" />
+        <Entry id="0x645083EC"  name="sceNetInetGetsockname" />
+        <Entry id="0xCBB18851"  name="sceNetInetGetsockopt" />
+        <Entry id="0x9B674E40"  name="sceNetInetInetAddr" />
+        <Entry id="0xCCDA5B97"  name="sceNetInetInetAton" />
+        <Entry id="0x6392B6EC"  name="sceNetInetInetNtop" />
+        <Entry id="0xBD6106F1"  name="sceNetInetInetPton" />
+        <Entry id="0x3DB54DD7"  name="sceNetInetInit" />
+        <Entry id="0x70141B37"  name="sceNetInetListen" />
+        <Entry id="0x06164313"  name="sceNetInetPoll" />
+        <Entry id="0x03D9B4AB"  name="sceNetInetRecv" />
+        <Entry id="0x58BE9533"  name="sceNetInetRecvfrom" />
+        <Entry id="0x5B74C1C4"  name="sceNetInetRecvmsg" />
+        <Entry id="0x6B0E6360"  name="sceNetInetSelect" />
+        <Entry id="0x8C85F217"  name="sceNetInetSend" />
+        <Entry id="0xCBFA4295"  name="sceNetInetSendmsg" />
+        <Entry id="0x813E6E06"  name="sceNetInetSendto" />
+        <Entry id="0xCCE9C610"  name="sceNetInetSetsockopt" />
+        <Entry id="0x74E4B34F"  name="sceNetInetShutdown" />
+        <Entry id="0xEC02B120"  name="sceNetInetSocket" />
+        <Entry id="0xF0A189FC"  name="sceNetInetSocketAbort" />
+        <Entry id="0x404EE96A"  name="sceNetInetTerm" />
+    </Group>
+    <Group>
+        <Name>sceNetResolver</Name>
+        <Entry id="0x8149A39E"  name="sceNetResolverCreate" />
+        <Entry id="0x8155A761"  name="sceNetResolverDelete" />
+        <Entry id="0xA14F2F00"  name="sceNetResolverInit" />
+        <Entry id="0x292D26B3"  name="sceNetResolverPollAsync" />
+        <Entry id="0xECC409AB"  name="sceNetResolverStartAtoN" />
+        <Entry id="0x47BFD853"  name="sceNetResolverStartAtoNAsync" />
+        <Entry id="0x4BB4E7CD"  name="sceNetResolverStartNtoA" />
+        <Entry id="0xA6BAF6E2"  name="sceNetResolverStartNtoAAsync" />
+        <Entry id="0x147E20EA"  name="sceNetResolverStop" />
+        <Entry id="0x7F12C192"  name="sceNetResolverTerm" />
+        <Entry id="0x3ECC94ED"  name="sceNetResolverWaitAsync" />
+    </Group>
+    <Group>
+        <Name>sceNpAuth</Name>
+        <Entry id="0xC5EF05AE"  name="sceNpAuthAbortRequest" />
+        <Entry id="0xEB5328B8"  name="sceNpAuthCreateStartRequest" />
+        <Entry id="0x1EDBBBD8"  name="sceNpAuthDestroyRequest" />
+        <Entry id="0x6B898564"  name="sceNpAuthGetMemoryStat" />
+        <Entry id="0xB268A214"  name="sceNpAuthGetTicket" />
+        <Entry id="0x7747BD7F"  name="sceNpAuthInit" />
+        <Entry id="0x4DD8E4B6"  name="sceNpAuthTerm" />
+    </Group>
+    <Group>
+        <Name>sceNpService</Name>
+        <Entry id="0x3A09992F"  name="sceNpServiceGetMemoryStat" />
+        <Entry id="0x27109B02"  name="sceNpServiceInit" />
+        <Entry id="0xBD1A910E"  name="sceNpServiceTerm" />
+    </Group>
+    <Group>
+        <Name>sceP3da</Name>
+        <Entry id="0x8C27E924"  name="sceP3daBridgeCore" />
+        <Entry id="0xDB4A9B68"  name="sceP3daBridgeExit" />
+        <Entry id="0x369FE51A"  name="sceP3daBridgeInit" />
+    </Group>
+    <Group>
+        <Name>sceParseHttp</Name>
+        <Entry id="0xCEEEAAC5"  name="sceParseHttpResponseHeader" />
+        <Entry id="0x09E06AED"  name="sceParseHttpStatusLine" />
+    </Group>
+    <Group>
+        <Name>scePsmf</Name>
+        <Entry id="0xEB9123F2"  name="scePsmfCheckEPmap" />
+        <Entry id="0xAA87CD61"  name="scePsmfCheckPsmfMark" />
+        <Entry id="0x3B3C1649"  name="scePsmfGetAudioInfo" />
+        <Entry id="0x23A4E4E7"  name="scePsmfGetCurrentStreamNumber" />
+        <Entry id="0xDD740A8F"  name="scePsmfGetCurrentStreamType" />
+        <Entry id="0x196ACA49"  name="scePsmfGetEPWithId" />
+        <Entry id="0xB98DAD96"  name="scePsmfGetEPWithTimestamp" />
+        <Entry id="0xB82B5286"  name="scePsmfGetEPidWithTimestamp" />
+        <Entry id="0x04FE0732"  name="scePsmfGetHeaderSize" />
+        <Entry id="0x09F3228D"  name="scePsmfGetNumberOfEPentries" />
+        <Entry id="0x974994A9"  name="scePsmfGetNumberOfPsmfMarks" />
+        <Entry id="0x15E02B91"  name="scePsmfGetNumberOfSpecificStreams" />
+        <Entry id="0x89E77E01"  name="scePsmfGetNumberOfStreams" />
+        <Entry id="0x263884E5"  name="scePsmfGetPresentationEndTime" />
+        <Entry id="0x92CCF4D9"  name="scePsmfGetPresentationStartTime" />
+        <Entry id="0xEDF0E7A8"  name="scePsmfGetPsmfMark" />
+        <Entry id="0x2C940440"  name="scePsmfGetPsmfMarkIdWithTimestamp" />
+        <Entry id="0x378CF750"  name="scePsmfGetPsmfMarkWithTimestamp" />
+        <Entry id="0xE42DE508"  name="scePsmfGetPsmfVersion" />
+        <Entry id="0xB336AA4A"  name="scePsmfGetStreamSize" />
+        <Entry id="0x3D54189C"  name="scePsmfGetVideoInfo" />
+        <Entry id="0x5F6649E3"  name="scePsmfQueryStreamOffset" />
+        <Entry id="0xFA2AF2AD"  name="scePsmfQueryStreamSize" />
+        <Entry id="0xD8757999"  name="scePsmfSetPsmf" />
+        <Entry id="0x70CAE9D8"  name="scePsmfSpecifyStream" />
+        <Entry id="0x1ECDF66B"  name="scePsmfSpecifyStreamWithStreamType" />
+        <Entry id="0xE04260C8"  name="scePsmfSpecifyStreamWithStreamTypeNumber" />
+        <Entry id="0x6D2CFCB9"  name="scePsmfVerifyPsmf" />
+    </Group>
+    <Group>
+        <Name>sceSsl</Name>
+        <Entry id="0xBEEE3C3B"  name="sceSslEnd" />
+        <Entry id="0x3826FD89"  name="sceSslGetIssuerName" />
+        <Entry id="0xF0618E4A"  name="sceSslGetNameEntryCount" />
+        <Entry id="0xCDA3F5A8"  name="sceSslGetNameEntryInfo" />
+        <Entry id="0x42E732D6"  name="sceSslGetNotAfter" />
+        <Entry id="0xEAAFEC29"  name="sceSslGetNotBefore" />
+        <Entry id="0xCA989902"  name="sceSslGetSerialNumber" />
+        <Entry id="0x08352362"  name="sceSslGetSubjectName" />
+        <Entry id="0xC4D321C7"  name="sceSslGetUsedMemoryCurrent" />
+        <Entry id="0x6E917238"  name="sceSslGetUsedMemoryMax" />
+        <Entry id="0x3B543FC4"  name="sceSslInit" />
+    </Group>
+    <Group>
+        <Name>sceUmd9660_driver</Name>
+        <Entry id="0x022AAF67"  name="sceUmd9660Init" />
+        <Entry id="0xCF80B1A3"  name="sceUmd9660ReadPathTable" />
+        <Entry id="0x9398EFBE"  name="sceUmd9660ReadPvd" />
+        <Entry id="0x63189C77"  name="sceUmd9660Term" />
+    </Group>
+    <Group>
+        <Name>sceUmd</Name>
+        <Entry id="0xD2BCF262"  name="sceUmdActivate" />
+        <Entry id="0xC4B831A1"  name="sceUmdCancelWaitDriveStat" />
+        <Entry id="0x2F78871D"  name="sceUmdCheckMedium" />
+        <Entry id="0x36067CBC"  name="sceUmdClearDriveStatus" />
+        <Entry id="0xA9DE7A08"  name="sceUmdDeactivate" />
+        <Entry id="0x59960D96"  name="sceUmdGetAssignedFlag" />
+        <Entry id="0xE7D5B4DC"  name="sceUmdGetDetectUMDCallBackId" />
+        <Entry id="0x63238DB5"  name="sceUmdGetDiscInfo" />
+        <Entry id="0xD7BD7368"  name="sceUmdGetDriveStatus" />
+        <Entry id="0xBDDF4252"  name="sceUmdGetErrorStatus" />
+        <Entry id="0xA36C49E2"  name="sceUmdGetUserEventFlagId" />
+        <Entry id="0xA47104FD"  name="sceUmdRegisterActivateCallBack" />
+        <Entry id="0x2E13BC5D"  name="sceUmdRegisterDeactivateCallBack" />
+        <Entry id="0xAB26AD91"  name="sceUmdRegisterGetUMDInfoCallBack" />
+        <Entry id="0x18AE0503"  name="sceUmdRegisterMediaPresentCallBack" />
+        <Entry id="0x572DDD8C"  name="sceUmdRegisterReplaceCallBack" />
+        <Entry id="0xB49DFA5C"  name="sceUmdRegisterUMDCallBack" />
+        <Entry id="0x500476C8"  name="sceUmdReplacePermit" />
+        <Entry id="0xF7C1AE38"  name="sceUmdReplaceProhibit" />
+        <Entry id="0x7C535E0A"  name="sceUmdSetAssignedFlag" />
+        <Entry id="0x5CC8DCF8"  name="sceUmdSetDetectUMDCallBackId" />
+        <Entry id="0x5A4137F6"  name="sceUmdSetDriveStatus" />
+        <Entry id="0xDD87A560"  name="sceUmdSetErrorStatus" />
+        <Entry id="0xA76818CF"  name="sceUmdUnRegisterActivateCallBack" />
+        <Entry id="0x2E9EFB5D"  name="sceUmdUnRegisterDeactivateCallBack" />
+        <Entry id="0x9810C2F6"  name="sceUmdUnRegisterGetUMDInfoCallBack" />
+        <Entry id="0x2CD68FF2"  name="sceUmdUnRegisterMediaPresentCallBack" />
+        <Entry id="0xE522ED46"  name="sceUmdUnRegisterReplaceCallBack" />
+        <Entry id="0x1B65FE4D"  name="sceUmdUnRegisterUMDCallBack" />
+        <Entry id="0x958FB45A"  name="sceUmdWaitDriveStat" />
+        <Entry id="0x41462034"  name="sceUmdWaitDriveStatCB" />
+        <Entry id="0x2B46331B"  name="sceUmdWaitDriveStatWithTimer" />
+    </Group>
+    <Group>
+        <Name>sceUmdCacheUser</Name>
+        <Entry id="0x3ACE6B97"  name="sceUmdCacheGetCacheParam" />
+    </Group>
+    <Group>
+        <Name>sceUmdUser</Name>
+        <Entry id="0x50A3B30F"  name="sceUmdGetDriveStat" />
+        <Entry id="0x1AF2DDAC"  name="sceUmdGetErrorStat" />
+    </Group>
+    <Group>
+        <Name>sceUmdMan_driver</Name>
+        <Entry id="0x10E68EB3"  name="sceUmdManGetDiscInfo" />
+        <Entry id="0x96869106"  name="sceUmdManGetErrorStatus" />
+        <Entry id="0x933EB704"  name="sceUmdManInit" />
+        <Entry id="0x4EE3D935"  name="sceUmdManMediaPresent" />
+        <Entry id="0xEE3A7222"  name="sceUmdManRegisterInsertEjectUMDCallBack" />
+        <Entry id="0xF33E69D3"  name="sceUmdManTerm" />
+        <Entry id="0xB229DCBC"  name="sceUmdManUnRegisterInsertEjectUMDCallBack" />
+    </Group>
+    <Group>
+        <Name>sceParseUri</Name>
+        <Entry id="0xCB8C8ABB"  name="sceUriBuild" />
+        <Entry id="0xC9D59C95"  name="sceUriEscape" />
+        <Entry id="0x7C6E1336"  name="sceUriMerge" />
+        <Entry id="0x07864A67"  name="sceUriParse" />
+        <Entry id="0x45C6DB6F"  name="sceUriSweepPath" />
+        <Entry id="0x180EB70E"  name="sceUriUnescape" />
+    </Group>
+    <Group>
+        <Name>sceVaudio</Name>
+        <Entry id="0x28C1DC83"  name="sceVaudioChRelease" />
+        <Entry id="0x471D2A39"  name="sceVaudioChReserve" />
+        <Entry id="0xC69D555C"  name="sceVaudioChReserveBuffering" />
+        <Entry id="0x055D73DC"  name="sceVaudioOutputBlocking" />
+        <Entry id="0x465D6389"  name="sceVaudioSetAlcMode" />
+        <Entry id="0xFE71518F"  name="sceVaudioSetEffectType" />
+    </Group>
+    <Group>
+        <Name>sceVideocodec</Name>
+        <Entry id="0x028A06E2"  name="sceVideocodecDecode" />
+        <Entry id="0x22C4E47E"  name="sceVideocodecDelete" />
+        <Entry id="0x297489C4"  name="sceVideocodecGetEDRAM" />
+        <Entry id="0xE8A9AFDE"  name="sceVideocodecGetFrameCrop" />
+        <Entry id="0x51014F5A"  name="sceVideocodecGetSEI" />
+        <Entry id="0xBF68FFA5"  name="sceVideocodecGetVersion" />
+        <Entry id="0xCF492DC7"  name="sceVideocodecInit" />
+        <Entry id="0xFC726A96"  name="sceVideocodecOpen" />
+        <Entry id="0xC381BEA1"  name="sceVideocodecReleaseEDRAM" />
+        <Entry id="0xFF78B196"  name="sceVideocodecScanHeader" />
+        <Entry id="0xEF078D8A"  name="sceVideocodecSetMemory" />
+        <Entry id="0x7D5A3244"  name="sceVideocodecStop" />
+    </Group>
+    <Group>
+        <Name>sceWlanDrv_driver</Name>
+        <Entry id="0xC79740B1"  name="sceWlanDevAttach" />
+        <Entry id="0x7DD1E333"  name="sceWlanDevDetach" />
+        <Entry id="0x58755E61"  name="sceWlanDevEnd" />
+        <Entry id="0xB2878FDE"  name="sceWlanDevGetMacAddr" />
+        <Entry id="0xE2883723"  name="sceWlanDevInit" />
+        <Entry id="0x669D565A"  name="sceWlanGetDropRate" />
+        <Entry id="0xC82E931C"  name="sceWlanSetDropRate" />
+        <Entry id="0xC8B638D6"  name="sceWlanSetHostDiscover" />
+        <Entry id="0xE1A9E638"  name="sceWlanSetWakeUp" />
+    </Group>
+    <Group>
+        <Name>sceWlanDrv</Name>
+        <Entry id="0xF9167DD5"  name="sceWlanDevIsPowerOn" />
+        <Entry id="0x0333257F"  name="sceWlanGetEtherAddr" />
+        <Entry id="0xC9C015E1"  name="sceWlanGetSwitchState" />
     </Group>
 </GroupCollection>
