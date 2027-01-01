@@ -166542,3 +166542,8 @@ WsKkbs+WF44 ztrans_open_70
 9gixM-Zy1-c ztrans_setFrom_70
 Z8NfT7I+QAc ztrans_setTime_70
 zkLn+1fuOv4 ztrans_setTo_70
+1r0tse0IXgU sceVideoOutIsOutputSupportedByMonitorInfo
+IQMqDChUkMM sceVideoOutDebugAdd8kPrivilege
+P5UKZX0gZu0 sceVideoOutDebugAddAspectRatio21_9Privilege
+iPcTl5Mq7a8 sceVideoOutDebugAddAspectRatio32_9Privilege
+c-F4XSW6nTI sceVideoOutSwitchBusFor64bpp
