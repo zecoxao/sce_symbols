@@ -3721,6 +3721,12 @@
         <Entry id="0x44F288A7"  name="cellSysutil_44F288A7" />
         <Entry id="0x987D910E"  name="cellSysutil_987D910E" />
         <Entry id="0xE64582B3"  name="cellOskDialogLoadAsyncExt" />
+        <Entry id="0x651DB50D"  name="_ZN4cxml4FileC1Ev" />
+        <Entry id="0x437656DD"  name="_ZN4cxml4FileD1Ev" />
+        <Entry id="0x1BE05CF2"  name="_ZN4cxml7ElementC1Ev" />
+        <Entry id="0x4459B07D"  name="_ZN4cxml7ElementD1Ev" />
+        <Entry id="0x56440622"  name="_ZN4cxml9AttributeC1Ev" />
+        <Entry id="0x920C0010"  name="_ZN4cxml9AttributeD1Ev" />
     </Group>
     <Group>
         <Name>cellSysutilAp</Name>
@@ -4018,7 +4024,7 @@
     <Group>
         <Name>esecron</Name>
         <Entry id="0x0C8D7A60"  name="esecron_0C8D7A60" />
-        <Entry id="0x179B1B1B"  name="esecron_179B1B1B" />
+        <Entry id="0x179B1B1B"  name="_ZN3ese18EseParamExtraction3getENS_11EseParamKeyEPvj" />
         <Entry id="0x2411334A"  name="esecron_2411334A" />
         <Entry id="0x25F41731"  name="_ZN3ese19EseParamTransaction3setENS_11EseParamKeyEPKvj" />
         <Entry id="0x2A4D7ACD"  name="esecron_2A4D7ACD" />
@@ -4126,6 +4132,7 @@
         <Entry id="0xD25AFE28"  name="ime_D25AFE28" />
         <Entry id="0xE1E3A1D4"  name="ime_E1E3A1D4" />
         <Entry id="0xE9F48EDF"  name="ime_E9F48EDF" />
+        <Entry id="0x373726AB"  name="_ZN3Ime21imeSingleInputContextC1EPNS_17ImeOskCreateParamE" />
     </Group>
     <Group>
         <Name>ime_atok</Name>
@@ -5036,6 +5043,38 @@
         <Entry id="0xFD9EE10C"  name="mms_FD9EE10C" />
         <Entry id="0xFF5023F8"  name="mms_FF5023F8" />
         <Entry id="0xFFD82A4C"  name="_ZN12Mp4Retriever10registMetaEjPh" />
+        <Entry id="0x0BF9DC65"  name="_Z24xcbGetTargetMetadataTypePvPPh" />
+        <Entry id="0x9587CF7C"  name="_ZN11xCBInstance14InsertMetaDataEP10_xCB_TablePvPx" />
+        <Entry id="0xCD75BA15"  name="_ZN11xCBInstance27GetMetadataGenerationConfigEv" />
+        <Entry id="0x46B2F111"  name="_ZN13MmsMdAccessor7GetMridEP11MmsDbRecordPy" />
+        <Entry id="0xEE867D9F"  name="_ZN17xCBResultIterator6CancelEv" />
+        <Entry id="0x08C7D637"  name="_ZN17xCBResultIterator8GetTotalEPi" />
+        <Entry id="0x210ACA5B"  name="_ZN17xCBResultIteratorC2EP16_xCore_InterfaceP4xMMSPvj17_xCB_IteratorType" />
+        <Entry id="0x9BE4BB91"  name="_ZN17xCBResultIteratorD2Ev" />
+        <Entry id="0x080E13B2"  name="_ZN19MmsMdImporterConfig14SetMdImportersEPK25MmsMdImporterConfigItem_tj" />
+        <Entry id="0x0F81D174"  name="_ZN19MmsMdImporterConfigC1Ev" />
+        <Entry id="0x680EDACC"  name="_ZN20MmsMdImporterContextC1EP20MmsMdImporterManagerPK17_xMutex_InterfacePvP44_MmsMdImporterGetMetadataCallbackInformation" />
+        <Entry id="0x05229228"  name="_ZN20MmsMdImporterContextD1Ev" />
+        <Entry id="0x48B164C1"  name="_ZN20MmsMdImporterManager10InitializeEPK21xMMSHelperInterface_t" />
+        <Entry id="0xC2B49A34"  name="_ZN20MmsMdImporterManager15timeToMmsDbDateExPx" />
+        <Entry id="0x61DB56AC"  name="_ZN20MmsMdImporterManager19DumpMdImporterTableE17MmsMdImporterType" />
+        <Entry id="0x127763C5"  name="_ZN20MmsMdImporterManager19GetMetadataFromFileEPKhP44_MmsMdImporterGetMetadataCallbackInformationPvP19MmsMdImporterConfig" />
+        <Entry id="0x832B009D"  name="_ZN20MmsMdImporterManager20GetMetadataFromMediaEP21xMMSGenerateStorageIdP44_MmsMdImporterGetMetadataCallbackInformationPvP19MmsMdImporterConfigj" />
+        <Entry id="0xBB931B2B"  name="_ZN20MmsMdImporterManager24GetMetadataFromDirectoryEPKhP44_MmsMdImporterGetMetadataCallbackInformationPvP19MmsMdImporterConfigj" />
+        <Entry id="0x82481762"  name="_ZN20MmsMdImporterManager8FinalizeEv" />
+        <Entry id="0x045DFE7E"  name="_ZN20MmsMdImporterManagerC1Ev" />
+        <Entry id="0x476B2221"  name="_ZN24xMMSMdGeneratorRequester11GetInstanceEv" />
+        <Entry id="0x05705EF3"  name="_ZN24xMMSMdGeneratorRequester16mImporterManagerE" />
+        <Entry id="0x7155B91C"  name="_ZN4xMMS10InitializeE12xMMSHddExist15xMMSProfileType" />
+        <Entry id="0xADB3E294"  name="_ZN4xMMS14CancelGenerateEP19xMMSGenerateContext" />
+        <Entry id="0x73715D20"  name="_ZN4xMMS14CreateMetadataEPh15MmsMetadataTypePPv" />
+        <Entry id="0xD8C04EAE"  name="_ZN4xMMS17InsertMetadataSetEjPPvPy" />
+        <Entry id="0x354149A6"  name="_ZN4xMMS22GetSearchResultByIndexEPviPyc" />
+        <Entry id="0xB44C7BB5"  name="_ZN4xMMS30DeleteMetadataSetWithThumbnailEjPKy" />
+        <Entry id="0x4217337E"  name="_ZN4xMMS9DoGenesisEv" />
+        <Entry id="0xB741ECE4"  name="_ZN7xCBUtil17mmsResult2xResultE9MmsResult" />
+        <Entry id="0x9B1D3E2E"  name="_ZNK20MmsMdImporterManager13DumpWorkQueueEv" />
+        <Entry id="0x45E82480"  name="_ZNK20MmsMdImporterManager18DumpMdImporterListEv" />
     </Group>
     <Group>
         <Name>mms_db</Name>
@@ -5401,7 +5440,7 @@
         <Entry id="0x7419E0E1"  name="_ZTV11MmsDbString" />
         <Entry id="0x75E89198"  name="mms_db_75E89198" />
         <Entry id="0x76621A87"  name="_ZN10MmsDbTable12fireUpdatingEPK11MmsDbRecordS2_" />
-        <Entry id="0x77369D88"  name="mms_db_77369D88" />
+        <Entry id="0x77369D88"  name="_ZN18MmsDbSchemaManager14GetSchemaIdForEPKcPj" />
         <Entry id="0x7764E38A"  name="mms_db_7764E38A" />
         <Entry id="0x77966614"  name="mms_db_77966614" />
         <Entry id="0x78647C34"  name="mms_db_78647C34" />
@@ -5636,6 +5675,31 @@
         <Entry id="0xFC3B1FA9"  name="_ZN10MmsDbTable17CommitTransactionEv" />
         <Entry id="0xFC738C69"  name="mms_db_FC738C69" />
         <Entry id="0xFEF03153"  name="mms_db_FEF03153" />
+        <Entry id="0x5063E137"  name="_ZN10MmsDbBlock5writeEjPKvj" />
+        <Entry id="0x0EAE037F"  name="_ZN10MmsDbBlock8truncateEj" />
+        <Entry id="0x4B714578"  name="_ZN10MmsMdQuery15AddSearchResultEyPi" />
+        <Entry id="0x348976E9"  name="_ZN10MmsMdQuery18DeleteSearchResultEyPi" />
+        <Entry id="0x386625AE"  name="_ZN10MmsMdQuery22GetIndexBySearchResultEyPi" />
+        <Entry id="0xD1559F3F"  name="_ZN10MmsMdQuery22GetSearchResultByIndexEiPyb" />
+        <Entry id="0xCE7AD215"  name="_ZN11MmsDbExtent10flushBlockEP10MmsDbBlock" />
+        <Entry id="0x2470A97B"  name="_ZN11MmsDbExtent12getBlockSizeEv" />
+        <Entry id="0x33AA2C38"  name="_ZN11MmsDbExtent12releaseBlockEP10MmsDbBlock" />
+        <Entry id="0xF5FE53B1"  name="_ZN11MmsDbExtent13releaseBufferEyPc" />
+        <Entry id="0x6308580D"  name="_ZN11MmsDbExtent14createNewBlockEjPyPP10MmsDbBlock" />
+        <Entry id="0x4F1F17F7"  name="_ZN11MmsDbExtent14notifyModifiedEP10MmsDbBlock" />
+        <Entry id="0x2C91B7E7"  name="_ZN11MmsDbExtent19createOverflowBlockEjPyPP10MmsDbBlock" />
+        <Entry id="0x3500F646"  name="_ZN11MmsDbExtent22decreaseReferenceCountEv" />
+        <Entry id="0x3C7FB320"  name="_ZN11MmsDbExtent6reloadEjyP10MmsDbBlock" />
+        <Entry id="0xBBE4D9E8"  name="_ZN11MmsDbExtent8getBlockEjyPP10MmsDbBlock" />
+        <Entry id="0x3BFB3758"  name="_ZN11MmsDbExtent9getBufferEjyPPc" />
+        <Entry id="0xCB456C68"  name="_ZN11MmsDbExtentD2Ev" />
+        <Entry id="0x5B203DE4"  name="_ZN13MmsValueArray6setNthEjPv" />
+        <Entry id="0xC3A0B1A6"  name="_ZN14MmsMdDbManager10InitializeEv" />
+        <Entry id="0x6CB2E294"  name="_ZN14MmsMdDbManager14GetTableHandleE18MmsDbMediaCategory15MmsMetadataTypePP10MmsDbTable" />
+        <Entry id="0x3686570B"  name="_ZN18MmsDbBlockProvider14notifyModifiedEP10MmsDbBlock" />
+        <Entry id="0x72BC1502"  name="_ZN18MmsSearchParameter15AppendSortChainEj12MmsSortOrder" />
+        <Entry id="0xB8772895"  name="_ZN7MmsList9findValueEPvPj" />
+        <Entry id="0x6A9C56AA"  name="_ZNK18MmsDbSchemaManager14GetSchemaIdForEPKcPj" />
     </Group>
     <Group>
         <Name>mms_db_full</Name>
@@ -7127,6 +7191,41 @@
         <Entry id="0xFED92BA1"  name="paf_FED92BA1" />
         <Entry id="0xFF527836"  name="paf_FF527836" />
         <Entry id="0xFFE0FBC9"  name="paf_FFE0FBC9" />
+        <Entry id="0x1BA7A5C8"  name="_ZN3paf10MessageBox16SetProgressValueEii" />
+        <Entry id="0xF59BEE98"  name="_ZN3paf10MessageBox19ChangeProgressValueEifi" />
+        <Entry id="0x9B7EAF57"  name="_ZN3paf10MessageBox23RequestSetProgressValueEii" />
+        <Entry id="0x21F44F7F"  name="_ZN3paf10MessageBox26RequestChangeProgressValueEifi" />
+        <Entry id="0x497737CE"  name="_ZN3paf10MessageBox4ShowEPNS_7PhSceneERKSbIwSt11char_traitsIwESaIwEENS0_9ButtonSetEiPFviPvEPNS0_13msbLayoutInfoEPFvSA_ESG_fjSA_" />
+        <Entry id="0x3F2266A5"  name="_ZN3paf11SurfacePoolC1EPviPKc" />
+        <Entry id="0x63C53E18"  name="_ZN3paf13PhApplication13curr_surf_fmtE" />
+        <Entry id="0x6B5B9501"  name="_ZN3paf13PhApplication14focused_widgetE" />
+        <Entry id="0xA297165E"  name="_ZN3paf13PhApplication15curr_surf_pitchE" />
+        <Entry id="0xE5282192"  name="_ZN3paf14GraphicsMemory5UnmapEPvj" />
+        <Entry id="0x5048F6D2"  name="_ZN3paf17PhAppearBtnShadowC1EPKNS_8PhWidgetE" />
+        <Entry id="0x7AF375E7"  name="_ZN3paf4View4LoadERKNS0_9InitParamEPFvPS0_E" />
+        <Entry id="0x9D967373"  name="_ZN3paf4View6UnloadEPKcPFvS2_E" />
+        <Entry id="0x660C5436"  name="_ZN3paf4View6UnloadEPS0_PFvPKcE" />
+        <Entry id="0x33D4CD7F"  name="_ZN3paf4View8PageOpenEPKciii" />
+        <Entry id="0x52E71B25"  name="_ZN3paf4View9PlaySoundEPKc" />
+        <Entry id="0x30019A1E"  name="_ZN3paf5PhWeb21ObservePressHoldEnterEf" />
+        <Entry id="0x0CC6B15E"  name="_ZN3paf5Sound6Output12PlayADPCM1chEPvPKcj" />
+        <Entry id="0x07F4D8D8"  name="_ZN3paf5Sound6Output12PlayADPCM2chEPvPKcjS4_j" />
+        <Entry id="0xE4D763AA"  name="_ZN3paf7PhClock9SetFormatEii" />
+        <Entry id="0x09921D15"  name="_ZN3paf7PhSText10base_colorE" />
+        <Entry id="0xAA868562"  name="_ZN3paf7PhSceneC1EPNS_8PhWidgetEPNS_8PhAppearE" />
+        <Entry id="0x729E55D0"  name="_ZN3paf7Surface9TexturizeEffff9ImageMode" />
+        <Entry id="0x728D57FF"  name="_ZN3paf8PhWidgetC2EPS0_PNS_8PhAppearE" />
+        <Entry id="0x6D4D585A"  name="_ZN3paf8PhXmItem20RegisterOnRenderFuncEPNS_18MiconCallBackParamE" />
+        <Entry id="0xA7784668"  name="_ZN3paf8PhXmItem22UnregisterOnRenderFuncEv" />
+        <Entry id="0x184FF3B0"  name="_ZN3paf8PhXmItem33UnRegisterExtendedThumbnailWidgetEv" />
+        <Entry id="0x5D05AF70"  name="_ZN3paf8PhXmList10ScrollDownEfPNS_7PhEventE" />
+        <Entry id="0xB593D44D"  name="_ZN3paf8PhXmList8ScrollUpEfPNS_7PhEventE" />
+        <Entry id="0xC5795038"  name="_ZN3paf8PhXmListC1EPNS_8PhWidgetEPNS_8PhAppearE" />
+        <Entry id="0x27E2BE2C"  name="_ZN3paf9Framework3EndEi" />
+        <Entry id="0x96FB84D8"  name="_ZN3paf9Framework3RunEi" />
+        <Entry id="0x871C7CBA"  name="_ZN3paf9Framework5BeginEi" />
+        <Entry id="0x4082EBAE"  name="_ZN3paf9PhNumSpin8SetValueEi" />
+        <Entry id="0x08B58CB9"  name="_ZNK3paf5PhWeb6GetUrlEv" />
     </Group>
     <Group>
         <Name>paf_ext</Name>
@@ -9694,6 +9793,8 @@
         <Entry id="0x99B38CE7"  name="wmemmove" />
         <Entry id="0xF06EED36"  name="wmemset" />
         <Entry id="0x526A496A"  name="write" />
+        <Entry id="0xA224C233"  name="_ZTVN10__cxxabiv117__class_type_infoE" />
+        <Entry id="0xF36FAA0E"  name="_ZTVN10__cxxabiv120__si_class_type_infoE" />
     </Group>
     <Group>
         <Name>sys_crashdump</Name>
@@ -12630,6 +12731,19 @@
         <Entry id="0xFAEA4EF9"  name="vshcommon_FAEA4EF9" />
         <Entry id="0xFB104BD2"  name="vshcommon_FB104BD2" />
         <Entry id="0xFDA63F52"  name="vshcommon_FDA63F52" />
+        <Entry id="0xC50AAB45"  name="_ZN3vsh10OptionMenu10SetItemNumEiNS0_8ListTypeE" />
+        <Entry id="0xCF24DF17"  name="_ZN3vsh10OptionMenu11UpdateItemsEv" />
+        <Entry id="0xBE5797A8"  name="_ZN3vsh10OptionMenu8SetWidthEf" />
+        <Entry id="0x008B1409"  name="_ZN3vsh10ScrollTextC1EPN3paf8PhWidgetEPNS1_6PhTextE" />
+        <Entry id="0x2FB58883"  name="_ZN3vsh13MessageDialog14ShowWithMarginEPN3paf7PhSceneERKSbIwSt11char_traitsIwESaIwEENS0_9ButtonSetEPFviPvEiiPFvNS1_10MessageBox9SpaceInfoESB_EfSB_" />
+        <Entry id="0xFC511041"  name="_ZN3vsh13MessageDialog16SetProgressValueEii" />
+        <Entry id="0x73E01AD9"  name="_ZN3vsh13MessageDialog16ShowAutoWithTypeEPN3paf7PhSceneERKSbIwSt11char_traitsIwESaIwEENS0_14AutoLayoutTypeEPFviPvESB_" />
+        <Entry id="0x9651431D"  name="_ZN3vsh13MessageDialog19ChangeProgressValueEifi" />
+        <Entry id="0xFF6FA31E"  name="_ZN3vsh13MessageDialog20ShowWithLayoutMarginEPN3paf7PhSceneERKSbIwSt11char_traitsIwESaIwEENS0_9ButtonSetEPFviPvEiiPFvNS1_10MessageBox9SpaceInfoESB_EjSB_" />
+        <Entry id="0x0F0465D4"  name="_ZN3vsh13MessageDialog26RequestChangeProgressValueEifi" />
+        <Entry id="0x5C3A4B4F"  name="_ZN3vsh13MessageDialog4ShowEPN3paf7PhSceneERKSbIwSt11char_traitsIwESaIwEENS0_9ButtonSetEPFviPvEiiSB_" />
+        <Entry id="0xF0CB3654"  name="_ZN3vsh13MessageDialog8ShowAutoEPN3paf7PhSceneERKSbIwSt11char_traitsIwESaIwEEPFviPvESA_" />
+        <Entry id="0x3538972A"  name="_ZN3vsh26ScreenSaver_IncrementTimerEv" />
     </Group>
     <Group>
         <Name>vshmain</Name>
@@ -12830,6 +12944,19 @@
         <Entry id="0xF9ED0497"  name="vshmain_F9ED0497" />
         <Entry id="0xFD980F51"  name="vshmain_FD980F51" />
         <Entry id="0xFE855FD1"  name="vshmain_FE855FD1" />
+        <Entry id="0xEA0C194B"  name="_ZN11PageManager13ReturnTopmenuEi" />
+        <Entry id="0xC9B6FF20"  name="_ZN11PageManager3PopEv" />
+        <Entry id="0xA1DA4C51"  name="_ZN11PageManager4ExitEv" />
+        <Entry id="0xAE0DE745"  name="_ZN11PageManager4InitEPN3paf4ViewE" />
+        <Entry id="0xCA0E6712"  name="_ZN11PageManager5ClearEv" />
+        <Entry id="0xA8326873"  name="_ZN11PageManagerC1Ei" />
+        <Entry id="0x73AC90A5"  name="_ZN11PageManagerC2Ei" />
+        <Entry id="0x0447CF21"  name="_ZN3vsh11ContentInfo5CleanEv" />
+        <Entry id="0xCCA40E60"  name="_ZN3vsh11ContentInfo7SetTypeEiPv" />
+        <Entry id="0x3222A5BE"  name="_ZN3vsh11ContentInfoD1Ev" />
+        <Entry id="0x3E1E94F6"  name="_ZN3vsh12ViewLoad_XMBEv" />
+        <Entry id="0x5E735194"  name="_ZN3vsh4ExitERKNS_9ExitParamE" />
+        <Entry id="0x719DB9F6"  name="_ZTV11PageManager" />
     </Group>
     <Group>
         <Name>vshmain_ext</Name>
@@ -13559,6 +13686,10 @@
         <Entry id="0x992CA5F0"  name="sceNetHttpXmlUbsSendIconData" />
         <Entry id="0x8698EA91"  name="sceNetHttpXmlUbsSendSaveData" />
         <Entry id="0xC3C44417"  name="sceNpUtilGetAccountIdHash" />
+        <Entry id="0xC34C7D33"  name="_ZN3vsh3fim14setCurrentUserEji" />
+        <Entry id="0xAFE01C26"  name="_ZN3vsh3fim18getSelfNpSessionIdEv" />
+        <Entry id="0xC40BC387"  name="_ZN3vsh3fim6createEv" />
+        <Entry id="0xDEC79CBA"  name="_ZN3vsh3fim9resetUserEv" />
     </Group>
     <Group>
         <Name>vshtask</Name>
@@ -16489,5 +16620,82 @@
     <Group>
         <Name>sceVaudio_driver</Name>
         <Entry id="0x2A7CD766"  name="sceVaudioSetEffectTypeInternal" />
+    </Group>
+    <Group>
+        <Name>paf_psjs</Name>
+        <Entry id="0x7221BAFB"  name="_Z13PSJS_ExecFuncRK11PSJSContextRK9PSJSValueRS2_iPS2_S6_" />
+        <Entry id="0xD88051BD"  name="_Z25PSJS_BuildValueImpl_ErrorRK11PSJSContext19PSJS_EXCEPTION_TYPEPKc" />
+        <Entry id="0x8572802A"  name="_Z25PSJS_ClassType_NativeFuncv" />
+        <Entry id="0xB7282DC4"  name="_Z25PSJS_ClassType_ScriptFuncv" />
+        <Entry id="0x929496B3"  name="_Z26PSJS_BuildValueImpl_ObjectRK11PSJSContext" />
+        <Entry id="0x837CAE6A"  name="_Z30PSJS_BuildValueImpl_NativeFuncRK11PSJSContextPFbS1_R9PSJSValue12PSJSCallTypeiPS2_S5_Eh" />
+        <Entry id="0x8B532D16"  name="_Z9PSJS_ExecRK11PSJSContext" />
+        <Entry id="0xA67BA4C5"  name="_Z9PSJS_ExecRK11PSJSContextP9PSJSValue" />
+        <Entry id="0x20B940B3"  name="_Z9PSJS_Exitv" />
+        <Entry id="0x3FDB44BB"  name="_Z9PSJS_Initv" />
+        <Entry id="0xB19AF3D6"  name="_ZN10PSJSObject10method_tblE" />
+        <Entry id="0x90EC7BF6"  name="_ZN10PSJSObject7DelAttrERK8psjsname" />
+        <Entry id="0xC93A60A8"  name="_ZN10PSJSObject7DelAttrEi" />
+        <Entry id="0xF7375854"  name="_ZN10PSJSObject7SetAttrERK8psjsnameRK9PSJSValue" />
+        <Entry id="0x66603923"  name="_ZN10PSJSObject7SetAttrEiRK9PSJSValue" />
+        <Entry id="0x8A6B3741"  name="_ZN10PSJSObjectC2ERK11PSJSContext" />
+        <Entry id="0x05FC94FF"  name="_ZN10PSJSObjectdlEPv" />
+        <Entry id="0x2A384E95"  name="_ZN10PSJSObjectnwEj" />
+        <Entry id="0x6E90F532"  name="_ZN10psjsstring18null_psjs_char_strE" />
+        <Entry id="0x6FC89B7C"  name="_ZN10psjsvector13element_shiftE" />
+        <Entry id="0x0E6B6616"  name="_ZN10psjsvectorC1EjPf" />
+        <Entry id="0x5BB83612"  name="_ZN10psjsvectorC1EjPfPNS_12ELEMENT_TYPEE" />
+        <Entry id="0x8F1E4506"  name="_ZN11PSJSContext11SetUserDataEPv" />
+        <Entry id="0x891CC76B"  name="_ZN11PSJSContext12RegistGlobalEPKcP13PSJSValueImpl" />
+        <Entry id="0x493A2E6D"  name="_ZN11PSJSContext12RegistGlobalEPKci" />
+        <Entry id="0xB340EFC4"  name="_ZN11PSJSContext12SetExceptionERK9PSJSValue" />
+        <Entry id="0xD822049A"  name="_ZN11PSJSContext14RegistStandardEv" />
+        <Entry id="0x7BF509AF"  name="_ZN11PSJSContext17RegistMethodToObjER9PSJSValuePK12PSJSAPIEntry" />
+        <Entry id="0x3D0E1B43"  name="_ZN11PSJSContext17SetStdErrCallbackEPFvPKtiPvES2_" />
+        <Entry id="0x6080E864"  name="_ZN11PSJSContext17SetStdOutCallbackEPFvPKtiPvES2_" />
+        <Entry id="0x3C5C886D"  name="_ZN11PSJSContext22SetExecMonitorCallbackEjPFbbPvES0_" />
+        <Entry id="0x2AE5330D"  name="_ZN11PSJSContext22SetHeapIsEmptyCallbackEPFvPvES0_" />
+        <Entry id="0x636169FF"  name="_ZN11PSJSContext4LoadEPK8PSJSFile" />
+        <Entry id="0x9BC97762"  name="_ZN11PSJSContextC1ERKS_" />
+        <Entry id="0x343E0DAF"  name="_ZN11PSJSContextC1Ev" />
+        <Entry id="0x7C3602B7"  name="_ZN11PSJSContextD1Ev" />
+        <Entry id="0x83531F72"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContext" />
+        <Entry id="0xF6A4706B"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContext13PSJSValueType" />
+        <Entry id="0xEBB6E16F"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContextP10PSJSObject" />
+        <Entry id="0x50808C54"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContextRK10psjsvector" />
+        <Entry id="0x9B8558F4"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContextb" />
+        <Entry id="0x9B3D45E9"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContextf" />
+        <Entry id="0x934BC624"  name="_ZN13PSJSValueImpl11NewFromPoolERK11PSJSContexti" />
+        <Entry id="0xEB66C2F7"  name="_ZN13PSJSValueImpl6DecRefEv" />
+        <Entry id="0x98BB0131"  name="_ZN13psjsname_impl6DecRefEv" />
+        <Entry id="0x50A5A6D3"  name="_ZN15psjsstring_impl6DecRefEv" />
+        <Entry id="0xB1D76416"  name="_ZN8PSJSHeap12get_heapareaEPPcPj" />
+        <Entry id="0x26A34820"  name="_ZN8PSJSHeap12private_freeEPv" />
+        <Entry id="0x5BDF7A0E"  name="_ZN8PSJSHeap7heap_idE" />
+        <Entry id="0x5BA7853B"  name="_ZN8PSJSHeapC1EPvj" />
+        <Entry id="0x41EF8D0F"  name="_ZN8PSJSHeapD1Ev" />
+        <Entry id="0xC15FF9E3"  name="_ZN8psjsname18null_psjs_char_strE" />
+        <Entry id="0x8BF263CE"  name="_ZN8psjsnameC1ERK11PSJSContextPKt" />
+        <Entry id="0x26F90ED8"  name="_ZN8psjsnameC1ERK11PSJSContextPKti" />
+        <Entry id="0x0275C3D5"  name="_ZN9PSJSValue6AssignERK11PSJSContextP13PSJSValueImpl" />
+        <Entry id="0xAA1D51F6"  name="_ZN9PSJSValue7SetAttrERK8psjsnameRKS_" />
+        <Entry id="0x70FEA77E"  name="_ZN9PSJSValueaSEP13PSJSValueImpl" />
+        <Entry id="0xA4AC8FF6"  name="_ZN9PSJSValueaSERKS_" />
+        <Entry id="0xBD069EC5"  name="_ZN9PSJSValuedaEPv" />
+        <Entry id="0xF64B7CD4"  name="_ZN9PSJSValuenaEj" />
+        <Entry id="0x2D7C1B40"  name="_ZNK10PSJSObject10IsSubClassEPKt" />
+        <Entry id="0x31D9894A"  name="_ZNK10PSJSObject11ToPrimitiveE15ToPrimitiveHint" />
+        <Entry id="0x550BA039"  name="_ZNK10PSJSObject12GetClassTypeEv" />
+        <Entry id="0xE42DDD59"  name="_ZNK10PSJSObject7GetAttrERK8psjsnameP9PSJSValue" />
+        <Entry id="0x8462FA93"  name="_ZNK10PSJSObject7GetAttrEiP9PSJSValue" />
+        <Entry id="0x47D8CE7C"  name="_ZNK10PSJSObject7IsClassEPKt" />
+        <Entry id="0xCB7D484E"  name="_ZNK11PSJSContext10FindGlobalEPKc" />
+        <Entry id="0x5F6F3AD3"  name="_ZNK11PSJSContext11GetUserDataEv" />
+        <Entry id="0xA1D49EE6"  name="_ZNK9PSJSValue6ToBoolEv" />
+        <Entry id="0xBF7FBF01"  name="_ZNK9PSJSValue7IsClassEPKt" />
+        <Entry id="0xEB017934"  name="_ZNK9PSJSValue7ToFloatEv" />
+        <Entry id="0x8E3A093F"  name="_ZNK9PSJSValue8ToNumberERK11PSJSContext" />
+        <Entry id="0x42A615C8"  name="_ZNK9PSJSValue8ToStringEv" />
+        <Entry id="0xE193A466"  name="_ZTV10PSJSObject" />
     </Group>
 </GroupCollection>
