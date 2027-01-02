@@ -3402,6 +3402,38 @@
         <Entry id="0x06737B0D"  name="SSLC_get_default_resource_list" />
         <Entry id="0xD1AE2F20"  name="SSL_SESSION_reference_inc" />
         <Entry id="0x699DA6F9"  name="SSL_get_ex_data_SSLCERT_STORE_CTX_idx" />
+        <Entry id="0x3D54EBF5"  name="BIO_get_cb" />
+        <Entry id="0x0B8F84EF"  name="BIO_get_retry_flags" />
+        <Entry id="0x149C5A1D"  name="BIO_set_cb" />
+        <Entry id="0x15DEA511"  name="BIO_set_retry_special" />
+        <Entry id="0x2BCC10AA"  name="BIO_set_retry_write" />
+        <Entry id="0x27AF9DB2"  name="BIO_should_io_special" />
+        <Entry id="0xEACE10FB"  name="BIO_should_read" />
+        <Entry id="0xDC5018A5"  name="SSLCERT_NAME_ENTRY_get_data_info" />
+        <Entry id="0xD23E97F8"  name="SSLCERT_NAME_ENTRY_get_oid_info" />
+        <Entry id="0xA5F06A7B"  name="SSLCERT_NAME_dup" />
+        <Entry id="0x88E2BC4A"  name="SSLCERT_NAME_free" />
+        <Entry id="0xF6562811"  name="SSLCERT_NAME_from_binary" />
+        <Entry id="0x293746A7"  name="SSLCERT_NAME_new" />
+        <Entry id="0xBDE7ECA2"  name="SSLCERT_NAME_to_binary" />
+        <Entry id="0x9AD37E2E"  name="SSLCERT_PEM_read_bio_SSLCERT" />
+        <Entry id="0x8D957968"  name="SSLCERT_PKEY_from_PUBKEY_binary" />
+        <Entry id="0x401E471A"  name="SSLCERT_PKEY_new" />
+        <Entry id="0x73B99908"  name="SSLCERT_get_flag" />
+        <Entry id="0x9D91F79E"  name="SSLCERT_get_serialNumber_info" />
+        <Entry id="0x8B81DA0E"  name="SSLCERT_new" />
+        <Entry id="0x9ED44084"  name="SSLCERT_set_flag" />
+        <Entry id="0xA947B30F"  name="SSLCERT_subject_name_cmp" />
+        <Entry id="0x107D4636"  name="SSLCERT_to_binary" />
+        <Entry id="0x3AE7456C"  name="SSL_get_client_CA_list_count" />
+        <Entry id="0x1B1B1B70"  name="SSL_get_client_CA_list_item" />
+        <Entry id="0xCE354051"  name="SSL_get_info_cb" />
+        <Entry id="0x48170F3E"  name="SSL_library_cleanup" />
+        <Entry id="0x73D68916"  name="SSL_library_init_custom" />
+        <Entry id="0x2562C910"  name="SSL_reuse" />
+        <Entry id="0x7EC6140C"  name="SSL_set_alert_info_cb" />
+        <Entry id="0x64F87FDF"  name="SSL_set_app_data_cb" />
+        <Entry id="0xB5448EF5"  name="SSL_set_info_cb" />
     </Group>
     <Group>
         <Name>cellSubDisplay</Name>
@@ -5846,17 +5878,17 @@
         <Entry id="0x5C0801CA"  name="smf_FSetpos" />
         <Entry id="0x2CEB945C"  name="smf_FTell" />
         <Entry id="0xD6A007B6"  name="smf_FWrite" />
-        <Entry id="0x0271ABCA"  name="msmw1_0271ABCA" />
+        <Entry id="0x0271ABCA"  name="smf_ApPs_GetProtectionInfo" />
         <Entry id="0x027505AD"  name="msmw1_027505AD" />
         <Entry id="0x04A4EA76"  name="msmw1_04A4EA76" />
-        <Entry id="0x08144742"  name="msmw1_08144742" />
+        <Entry id="0x08144742"  name="smf_ApPs_GetMetaDataHndl" />
         <Entry id="0x090E9559"  name="msmw1_090E9559" />
         <Entry id="0x09A9C918"  name="msmw1_09A9C918" />
         <Entry id="0x0A4926D4"  name="msmw1_0A4926D4" />
-        <Entry id="0x0A875C20"  name="msmw1_0A875C20" />
-        <Entry id="0x0AB6A429"  name="msmw1_0AB6A429" />
+        <Entry id="0x0A875C20"  name="smf_ApPl_GetMediaTimeByMovieTime" />
+        <Entry id="0x0AB6A429"  name="smf_ApPs_GetMetaDataArtworkSample" />
         <Entry id="0x0BD4D59A"  name="msmw1_0BD4D59A" />
-        <Entry id="0x103D5618"  name="msmw1_103D5618" />
+        <Entry id="0x103D5618"  name="smf_ApPs_GetMetaDataHndlByIndex" />
         <Entry id="0x11BD7EEE"  name="msmw1_11BD7EEE" />
         <Entry id="0x1231CC28"  name="msmw1_1231CC28" />
         <Entry id="0x13E23844"  name="msmw1_13E23844" />
@@ -5869,7 +5901,7 @@
         <Entry id="0x1D856EE0"  name="msmw1_1D856EE0" />
         <Entry id="0x1E164134"  name="msmw1_1E164134" />
         <Entry id="0x207114D0"  name="msmw1_207114D0" />
-        <Entry id="0x23B8D1C0"  name="msmw1_23B8D1C0" />
+        <Entry id="0x23B8D1C0"  name="smf_ApPs_GetMetaTypeDefinition" />
         <Entry id="0x2503B776"  name="msmw1_2503B776" />
         <Entry id="0x265D4213"  name="msmw1_265D4213" />
         <Entry id="0x26FCABA4"  name="msmw1_26FCABA4" />
@@ -5878,67 +5910,67 @@
         <Entry id="0x305E1ECD"  name="msmw1_305E1ECD" />
         <Entry id="0x309A00EE"  name="msmw1_309A00EE" />
         <Entry id="0x318E2ABD"  name="msmw1_318E2ABD" />
-        <Entry id="0x33070FFE"  name="msmw1_33070FFE" />
+        <Entry id="0x33070FFE"  name="smf_ApPs_GetSampleDesNum" />
         <Entry id="0x36C66ED2"  name="msmw1_36C66ED2" />
         <Entry id="0x383082E4"  name="msmw1_383082E4" />
         <Entry id="0x3D35F294"  name="msmw1_3D35F294" />
-        <Entry id="0x3E04D011"  name="msmw1_3E04D011" />
+        <Entry id="0x3E04D011"  name="smf_ApPs_GetMpeg4ESDes" />
         <Entry id="0x3EF355EF"  name="msmw1_3EF355EF" />
         <Entry id="0x3F87F940"  name="msmw1_3F87F940" />
-        <Entry id="0x416B172A"  name="msmw1_416B172A" />
+        <Entry id="0x416B172A"  name="smf_ApPs_GetMovieCreTime" />
         <Entry id="0x4193E9D0"  name="msmw1_4193E9D0" />
         <Entry id="0x426041A3"  name="msmw1_426041A3" />
-        <Entry id="0x437EBEE0"  name="msmw1_437EBEE0" />
-        <Entry id="0x452E959F"  name="msmw1_452E959F" />
+        <Entry id="0x437EBEE0"  name="smf_ApPs_GetOriginalDataFormat" />
+        <Entry id="0x452E959F"  name="smf_ApPs_GetTrackRefNum" />
         <Entry id="0x45E5607B"  name="msmw1_45E5607B" />
         <Entry id="0x4806DE78"  name="msmw1_4806DE78" />
         <Entry id="0x484F5865"  name="msmw1_484F5865" />
-        <Entry id="0x51D09499"  name="msmw1_51D09499" />
+        <Entry id="0x51D09499"  name="smf_ApPs_GetTrackHndlByTrackID" />
         <Entry id="0x51E2FA5D"  name="msmw1_51E2FA5D" />
         <Entry id="0x5593A1E3"  name="msmw1_5593A1E3" />
         <Entry id="0x57CEDF7A"  name="msmw1_57CEDF7A" />
-        <Entry id="0x59F15384"  name="msmw1_59F15384" />
+        <Entry id="0x59F15384"  name="smf_ApCm_DeleteMetaData" />
         <Entry id="0x5E29B592"  name="msmw1_5E29B592" />
         <Entry id="0x68A3B478"  name="msmw1_68A3B478" />
         <Entry id="0x690216E5"  name="msmw1_690216E5" />
         <Entry id="0x6B86BD8D"  name="msmw1_6B86BD8D" />
         <Entry id="0x6C70A076"  name="msmw1_6C70A076" />
         <Entry id="0x6DC739F3"  name="msmw1_6DC739F3" />
-        <Entry id="0x6E62CE93"  name="msmw1_6E62CE93" />
+        <Entry id="0x6E62CE93"  name="smf_ApPs_GetMoovOffset" />
         <Entry id="0x6F321149"  name="msmw1_6F321149" />
         <Entry id="0x6FC247EE"  name="msmw1_6FC247EE" />
         <Entry id="0x7379BEB2"  name="msmw1_7379BEB2" />
         <Entry id="0x759E4ACB"  name="msmw1_759E4ACB" />
         <Entry id="0x79145AB3"  name="msmw1_79145AB3" />
         <Entry id="0x7E5C8181"  name="msmw1_7E5C8181" />
-        <Entry id="0x7EA3FE86"  name="msmw1_7EA3FE86" />
+        <Entry id="0x7EA3FE86"  name="smf_ApPs_SetReadMovieResOpt" />
         <Entry id="0x7FCCCCB3"  name="msmw1_7FCCCCB3" />
         <Entry id="0x806C25A6"  name="msmw1_806C25A6" />
         <Entry id="0x82779F5B"  name="msmw1_82779F5B" />
         <Entry id="0x87C81054"  name="msmw1_87C81054" />
         <Entry id="0x897FBB6E"  name="msmw1_897FBB6E" />
         <Entry id="0x8C824629"  name="msmw1_8C824629" />
-        <Entry id="0x8CD94A92"  name="msmw1_8CD94A92" />
+        <Entry id="0x8CD94A92"  name="smf_ApPs_GetUserDataItemHndl" />
         <Entry id="0x8EC84244"  name="msmw1_8EC84244" />
-        <Entry id="0x8FA81D69"  name="msmw1_8FA81D69" />
+        <Entry id="0x8FA81D69"  name="smf_ApPs_GetMetaDataSampleOffset" />
         <Entry id="0x9180CFB6"  name="msmw1_9180CFB6" />
         <Entry id="0x963AF95D"  name="msmw1_963AF95D" />
-        <Entry id="0x974AE6C8"  name="msmw1_974AE6C8" />
+        <Entry id="0x974AE6C8"  name="smf_ApPl_GetCachedSampleNum" />
         <Entry id="0x9790B47E"  name="msmw1_9790B47E" />
-        <Entry id="0x9843A186"  name="msmw1_9843A186" />
+        <Entry id="0x9843A186"  name="smf_ApPl_UpdateSampleCache" />
         <Entry id="0x9A0835C5"  name="msmw1_9A0835C5" />
         <Entry id="0x9B00040E"  name="msmw1_9B00040E" />
-        <Entry id="0x9BD633B3"  name="msmw1_9BD633B3" />
+        <Entry id="0x9BD633B3"  name="smf_ApPs_GetDataRefLoc" />
         <Entry id="0x9D6EA518"  name="msmw1_9D6EA518" />
         <Entry id="0x9F1B8788"  name="msmw1_9F1B8788" />
-        <Entry id="0xA0148889"  name="msmw1_A0148889" />
+        <Entry id="0xA0148889"  name="smf_ApPl_UpdateCache" />
         <Entry id="0xA042E8DC"  name="msmw1_A042E8DC" />
         <Entry id="0xA05C3F35"  name="msmw1_A05C3F35" />
         <Entry id="0xA1CCC6E1"  name="msmw1_A1CCC6E1" />
         <Entry id="0xA3D8AB6F"  name="msmw1_A3D8AB6F" />
-        <Entry id="0xA4530C51"  name="msmw1_A4530C51" />
-        <Entry id="0xA4C48F89"  name="msmw1_A4C48F89" />
-        <Entry id="0xA5A7D37C"  name="msmw1_A5A7D37C" />
+        <Entry id="0xA4530C51"  name="smf_ApPs_GetEditListEntryNum" />
+        <Entry id="0xA4C48F89"  name="smf_ApPs_GetMpeg4ESDesSize" />
+        <Entry id="0xA5A7D37C"  name="smf_ApPs_GetMetaDataSampleDesNum" />
         <Entry id="0xA5BCEF5B"  name="msmw1_A5BCEF5B" />
         <Entry id="0xACD17DD8"  name="msmw1_ACD17DD8" />
         <Entry id="0xAE24C113"  name="msmw1_AE24C113" />
@@ -5948,27 +5980,27 @@
         <Entry id="0xB3A1A518"  name="msmw1_B3A1A518" />
         <Entry id="0xB3EDEAE8"  name="msmw1_B3EDEAE8" />
         <Entry id="0xB41738BF"  name="msmw1_B41738BF" />
-        <Entry id="0xB586EDF9"  name="msmw1_B586EDF9" />
+        <Entry id="0xB586EDF9"  name="smf_ApPs_GetInitialObjectDesInfo" />
         <Entry id="0xB5F55034"  name="msmw1_B5F55034" />
         <Entry id="0xB61D0BCB"  name="msmw1_B61D0BCB" />
         <Entry id="0xB648DDBB"  name="msmw1_B648DDBB" />
         <Entry id="0xB840E968"  name="msmw1_B840E968" />
         <Entry id="0xBAA0EFC6"  name="msmw1_BAA0EFC6" />
-        <Entry id="0xBB5B636B"  name="msmw1_BB5B636B" />
+        <Entry id="0xBB5B636B"  name="smf_ApPs_GetAVCPicParamSetSize" />
         <Entry id="0xBBC972A8"  name="msmw1_BBC972A8" />
         <Entry id="0xC1979B15"  name="msmw1_C1979B15" />
         <Entry id="0xC1CDE23F"  name="msmw1_C1CDE23F" />
         <Entry id="0xC27EEA57"  name="msmw1_C27EEA57" />
         <Entry id="0xC3E51134"  name="msmw1_C3E51134" />
-        <Entry id="0xC42E7654"  name="msmw1_C42E7654" />
-        <Entry id="0xC571E85B"  name="msmw1_C571E85B" />
+        <Entry id="0xC42E7654"  name="smf_ApPs_GetTrackRef" />
+        <Entry id="0xC571E85B"  name="smf_ApPs_GetEditListEntry" />
         <Entry id="0xC8846F7C"  name="msmw1_C8846F7C" />
-        <Entry id="0xC8EA430E"  name="msmw1_C8EA430E" />
-        <Entry id="0xC906E9D8"  name="msmw1_C906E9D8" />
+        <Entry id="0xC8EA430E"  name="smf_ApPs_GetMetaDataArtwork" />
+        <Entry id="0xC906E9D8"  name="smf_ApPs_GetAVCPicParamSet" />
         <Entry id="0xCA344D57"  name="msmw1_CA344D57" />
         <Entry id="0xCEA38A27"  name="msmw1_CEA38A27" />
         <Entry id="0xCEF83ACD"  name="msmw1_CEF83ACD" />
-        <Entry id="0xCF5C63B5"  name="msmw1_CF5C63B5" />
+        <Entry id="0xCF5C63B5"  name="smf_ApPs_GetFragmentDuration" />
         <Entry id="0xCFBB11EA"  name="msmw1_CFBB11EA" />
         <Entry id="0xD0003BC2"  name="msmw1_D0003BC2" />
         <Entry id="0xD1A498BA"  name="msmw1_D1A498BA" />
@@ -5978,23 +6010,25 @@
         <Entry id="0xD97B1885"  name="msmw1_D97B1885" />
         <Entry id="0xE1573422"  name="msmw1_E1573422" />
         <Entry id="0xE42B5B85"  name="msmw1_E42B5B85" />
-        <Entry id="0xE5E4C481"  name="msmw1_E5E4C481" />
-        <Entry id="0xE76C5610"  name="msmw1_E76C5610" />
-        <Entry id="0xE954A23B"  name="msmw1_E954A23B" />
+        <Entry id="0xE5E4C481"  name="smf_ApCm_DeleteMetaTypeDefinition" />
+        <Entry id="0xE76C5610"  name="smf_ApPs_GetProtectionData" />
+        <Entry id="0xE954A23B"  name="smf_ApPs_GetMetaTypeDefinitionByIndex" />
         <Entry id="0xEA9714FC"  name="msmw1_EA9714FC" />
         <Entry id="0xEC3DA3BE"  name="msmw1_EC3DA3BE" />
         <Entry id="0xEE3CBED9"  name="msmw1_EE3CBED9" />
         <Entry id="0xEF2C6CBD"  name="msmw1_EF2C6CBD" />
         <Entry id="0xEF2DFA8F"  name="msmw1_EF2DFA8F" />
         <Entry id="0xF2FA984B"  name="msmw1_F2FA984B" />
-        <Entry id="0xF425BF66"  name="msmw1_F425BF66" />
+        <Entry id="0xF425BF66"  name="smf_ApPs_GetMetaDataSampleDes" />
         <Entry id="0xF7208C72"  name="msmw1_F7208C72" />
         <Entry id="0xF9EF7587"  name="msmw1_F9EF7587" />
-        <Entry id="0xFA248D0B"  name="msmw1_FA248D0B" />
-        <Entry id="0xFDB9705D"  name="msmw1_FDB9705D" />
+        <Entry id="0xFA248D0B"  name="smf_ApCm_DeleteFragment" />
+        <Entry id="0xFDB9705D"  name="smf_ApPs_GetUserDataItem" />
         <Entry id="0x5004DF1E"  name="msmw_ReplaceFileIo" />
         <Entry id="0x701F6FC6"  name="smf_ApPs_GetAVCDecoderConfigInfoExt" />
         <Entry id="0xB874CADD"  name="smf_ApPs_GetAVCSeqParamSetExt" />
+        <Entry id="0x23C2B6A2"  name="smf_ApPs_GetAVC3DDes" />
+        <Entry id="0x9F2F7C31"  name="smf_ApPs_GetAVC3DDesSize" />
     </Group>
     <Group>
         <Name>msmw2</Name>
@@ -6042,7 +6076,7 @@
         <Entry id="0x63805AEB"  name="nsnp_Fin" />
         <Entry id="0x68B5B44E"  name="nsnp_SetLicense" />
         <Entry id="0x6BFAB4C2"  name="nsnp_ActionCheck" />
-        <Entry id="0x6F165477"  name="msmw2_6F165477" />
+        <Entry id="0x6F165477"  name="nsnp_InitAccountSession" />
         <Entry id="0x718B3508"  name="msmw2_718B3508" />
         <Entry id="0x74FCEA6E"  name="msmw2_74FCEA6E" />
         <Entry id="0x7649308A"  name="msmw2_7649308A" />
@@ -6073,12 +6107,12 @@
         <Entry id="0xB70665CB"  name="msmw2_B70665CB" />
         <Entry id="0xB87FCA76"  name="msmw2_B87FCA76" />
         <Entry id="0xBC6C7885"  name="msmw2_BC6C7885" />
-        <Entry id="0xC121CFF2"  name="msmw2_C121CFF2" />
+        <Entry id="0xC121CFF2"  name="nsnp_CheckCRL" />
         <Entry id="0xC27C2B33"  name="msmw2_C27C2B33" />
         <Entry id="0xC33FC872"  name="msmw2_C33FC872" />
         <Entry id="0xC540300C"  name="msmw2_C540300C" />
         <Entry id="0xC9F91A4B"  name="msmw2_C9F91A4B" />
-        <Entry id="0xCA7A0C95"  name="msmw2_CA7A0C95" />
+        <Entry id="0xCA7A0C95"  name="nsnp_ClearRegistrationStatus" />
         <Entry id="0xCE8DE9DD"  name="msmw2_CE8DE9DD" />
         <Entry id="0xCF2B7B26"  name="msmw2_CF2B7B26" />
         <Entry id="0xD0374639"  name="msmw2_D0374639" />
@@ -6088,7 +6122,7 @@
         <Entry id="0xD6C1F5CD"  name="msmw2_D6C1F5CD" />
         <Entry id="0xD9618FC9"  name="msmw2_D9618FC9" />
         <Entry id="0xDB15AD81"  name="msmw2_DB15AD81" />
-        <Entry id="0xE25FA4B7"  name="msmw2_E25FA4B7" />
+        <Entry id="0xE25FA4B7"  name="nsnp_FinAccountSession" />
         <Entry id="0xE4F03541"  name="msmw2_E4F03541" />
         <Entry id="0xE6B9D7DB"  name="msmw2_E6B9D7DB" />
         <Entry id="0xE8AE1133"  name="msmw2_E8AE1133" />
@@ -6102,6 +6136,22 @@
         <Entry id="0xFBCD196F"  name="msmw2_FBCD196F" />
         <Entry id="0xFEFAED55"  name="msmw2_FEFAED55" />
         <Entry id="0x0B6CCC14"  name="cellMgVideoEncryptSample" />
+        <Entry id="0xC2B795AA"  name="nsnp_ActionDescribe" />
+        <Entry id="0xDB6BB904"  name="nsnp_ActionPerform" />
+        <Entry id="0x844246A4"  name="nsnp_Callback" />
+        <Entry id="0xD6DE7DCC"  name="nsnp_FinTrack" />
+        <Entry id="0x7FE209FB"  name="nsnp_GenerateDomainID" />
+        <Entry id="0xF0FB402D"  name="nsnp_InitTrack" />
+        <Entry id="0x3F88E51F"  name="rsa_Fin" />
+        <Entry id="0xF4928504"  name="rsa_Init" />
+        <Entry id="0x837E3BF8"  name="rsa_RsaesOaepDecrypt" />
+        <Entry id="0x1BB6D438"  name="rsa_RsaesOaepEncrypt" />
+        <Entry id="0xC3760E24"  name="rsa_RsaesPkcs1V1_5Decrypt" />
+        <Entry id="0xF0A9ACB6"  name="rsa_RsaesPkcs1V1_5Encrypt" />
+        <Entry id="0xAFC7EDE5"  name="rsa_RsassaPkcs1V1_5Sign" />
+        <Entry id="0xA0509E3F"  name="rsa_RsassaPkcs1V1_5Verify" />
+        <Entry id="0x73A45C7D"  name="sha1_MakeDigest" />
+        <Entry id="0x4723B272"  name="sha256_MakeDigest" />
     </Group>
     <Group>
         <Name>netctl_main</Name>
@@ -7036,7 +7086,7 @@
         <Entry id="0x6458160F"  name="paf_6458160F" />
         <Entry id="0x65BE85B3"  name="paf_65BE85B3" />
         <Entry id="0x6840C10B"  name="paf_6840C10B" />
-        <Entry id="0x685F1C8B"  name="paf_685F1C8B" />
+        <Entry id="0x685F1C8B"  name="_ZN3paf8PhIPAddr8SetRangeEPcS1_" />
         <Entry id="0x69177412"  name="_ZN3paf7PhTimer6t_diffE" />
         <Entry id="0x6C0930C4"  name="paf_6C0930C4" />
         <Entry id="0x6C6E3134"  name="_ZN3paf13AVMuteControl13s_master_muteE" />
@@ -7055,7 +7105,7 @@
         <Entry id="0x76CF943F"  name="_ZN3paf13AVMuteControl10SyncDeviceEv" />
         <Entry id="0x77A08742"  name="paf_77A08742" />
         <Entry id="0x77A54856"  name="paf_77A54856" />
-        <Entry id="0x786FBB2D"  name="paf_786FBB2D" />
+        <Entry id="0x786FBB2D"  name="_ZN3paf10MessageBox28SetQueryScrollBarInfoHandlerEPFvPNS0_13ScrollBarInfoEE" />
         <Entry id="0x7B2124FE"  name="paf_7B2124FE" />
         <Entry id="0x7B2E7FBA"  name="paf_7B2E7FBA" />
         <Entry id="0x7C87DCA4"  name="paf_7C87DCA4" />
@@ -7131,7 +7181,7 @@
         <Entry id="0xB3B6EFA4"  name="paf_B3B6EFA4" />
         <Entry id="0xB50187AF"  name="paf_B50187AF" />
         <Entry id="0xB7DDF1AD"  name="paf_B7DDF1AD" />
-        <Entry id="0xB821B0A5"  name="paf_B821B0A5" />
+        <Entry id="0xB821B0A5"  name="_ZN3paf7PhClock9SetFormatEiii" />
         <Entry id="0xB8281A3D"  name="paf_B8281A3D" />
         <Entry id="0xB90FF595"  name="paf_B90FF595" />
         <Entry id="0xB93AFE7E"  name="paf_B93AFE7E"  ctype="void paf_B93AFE7E(uint32_t plugin, const char* sound, float, int)" />
@@ -7171,7 +7221,7 @@
         <Entry id="0xD15AE1C4"  name="paf_D15AE1C4" />
         <Entry id="0xD16FB2D5"  name="paf_D16FB2D5" />
         <Entry id="0xD1748BF8"  name="paf_D1748BF8" />
-        <Entry id="0xD28C76AB"  name="paf_D28C76AB" />
+        <Entry id="0xD28C76AB"  name="_ZN3paf9PhNumSpin8SetRangeEii" />
         <Entry id="0xD2CBEDF8"  name="paf_D2CBEDF8" />
         <Entry id="0xD31D0770"  name="paf_D31D0770" />
         <Entry id="0xD390D3E7"  name="paf_D390D3E7" />
@@ -7183,7 +7233,7 @@
         <Entry id="0xDB8A114F"  name="paf_DB8A114F" />
         <Entry id="0xDE113DC2"  name="paf_DE113DC2" />
         <Entry id="0xDE35D405"  name="paf_DE35D405" />
-        <Entry id="0xDF038193"  name="paf_DF038193" />
+        <Entry id="0xDF038193"  name="_ZN3paf7Surface9TexturizeEffff" />
         <Entry id="0xDF712D5B"  name="paf_DF712D5B" />
         <Entry id="0xE06D639B"  name="paf_E06D639B" />
         <Entry id="0xE0A86325"  name="paf_E0A86325" />
@@ -7198,7 +7248,7 @@
         <Entry id="0xE7C62F48"  name="_ZN3paf9PhNumSpin19HandleFocusOutEventEPNS_7PhEventE" />
         <Entry id="0xE8149213"  name="paf_E8149213" />
         <Entry id="0xE9DA6705"  name="paf_E9DA6705" />
-        <Entry id="0xEA36F30F"  name="paf_EA36F30F" />
+        <Entry id="0xEA36F30F"  name="_ZN3paf7PhClock12SetYearRangeEii" />
         <Entry id="0xEA43988A"  name="paf_EA43988A" />
         <Entry id="0xEACF4E4B"  name="paf_EACF4E4B" />
         <Entry id="0xEBE6BBC1"  name="paf_EBE6BBC1" />
@@ -12425,7 +12475,7 @@
         <Entry id="0x70CA2ABA"  name="vmclib_70CA2ABA" />
         <Entry id="0x771E8D61"  name="vmclib_771E8D61" />
         <Entry id="0x7C976114"  name="vmclib_7C976114" />
-        <Entry id="0x7D7A5664"  name="vmclib_7D7A5664" />
+        <Entry id="0x7D7A5664"  name="pspvmcMemCheckHeader" />
         <Entry id="0x85D81402"  name="vmclib_85D81402" />
         <Entry id="0x861E0C1C"  name="vmclib_861E0C1C" />
         <Entry id="0x8DBA7FC6"  name="vmclib_8DBA7FC6" />
@@ -12442,7 +12492,7 @@
         <Entry id="0xBC64A790"  name="vmclib_BC64A790" />
         <Entry id="0xC0F0EF42"  name="vmclib_C0F0EF42" />
         <Entry id="0xC8975058"  name="vmclib_C8975058" />
-        <Entry id="0xD14AE7AE"  name="vmclib_D14AE7AE" />
+        <Entry id="0xD14AE7AE"  name="pspvmcMemCreateHeader" />
         <Entry id="0xD93B4B05"  name="vmclib_D93B4B05" />
         <Entry id="0xDA1974F5"  name="vmclib_DA1974F5" />
         <Entry id="0xDAEDEC77"  name="vmclib_DAEDEC77" />
@@ -13461,7 +13511,7 @@
         <Entry id="0x31A82930"  name="vshnet_31A82930" />
         <Entry id="0x31E7FB8A"  name="vshnet_31E7FB8A" />
         <Entry id="0x339312C5"  name="vshnet_339312C5" />
-        <Entry id="0x339A7368"  name="vshnet_339A7368" />
+        <Entry id="0x339A7368"  name="sceUpdateDownloadSetUpdateMode" />
         <Entry id="0x35FC0BA1"  name="vshnet_35FC0BA1" />
         <Entry id="0x37A88C8B"  name="vshnet_37A88C8B" />
         <Entry id="0x3946BBB9"  name="vshnet_3946BBB9" />
@@ -13478,7 +13528,7 @@
         <Entry id="0x40F9732C"  name="vshnet_40F9732C" />
         <Entry id="0x41AE7704"  name="vshnet_41AE7704" />
         <Entry id="0x421E7F24"  name="vshnet_421E7F24" />
-        <Entry id="0x42B7A484"  name="vshnet_42B7A484" />
+        <Entry id="0x42B7A484"  name="sceNetUpnpGetState" />
         <Entry id="0x42DD31CA"  name="vshnet_42DD31CA" />
         <Entry id="0x42FA659B"  name="vshnet_42FA659B" />
         <Entry id="0x4479B254"  name="vshnet_4479B254" />
@@ -15161,6 +15211,35 @@
         <Entry id="0x52874DDD"  name="__sceSasConcatenateATRAC3" />
         <Entry id="0x0C32E3CA"  name="__sceSasCore" />
         <Entry id="0xBDC5AAB7"  name="__sceSasCoreWithMix" />
+        <Entry id="0x3920FDB7"  name="__sceSasGetAllEnvelopeHeights" />
+        <Entry id="0xC883607B"  name="__sceSasGetEndFlag" />
+        <Entry id="0x04CAECB6"  name="__sceSasGetEnvelopeHeight" />
+        <Entry id="0xB4F9E2F4"  name="__sceSasGetGrain" />
+        <Entry id="0x16B96CDB"  name="__sceSasGetOutputmode" />
+        <Entry id="0xFFBD21AE"  name="__sceSasGetPauseFlag" />
+        <Entry id="0xA1B11A24"  name="__sceSasInit" />
+        <Entry id="0xF01D0295"  name="__sceSasRevEVOL" />
+        <Entry id="0xEBAE6419"  name="__sceSasRevParam" />
+        <Entry id="0x04EE4B5C"  name="__sceSasRevType" />
+        <Entry id="0x4C42DFAA"  name="__sceSasRevVON" />
+        <Entry id="0x6512DA03"  name="__sceSasSetADSR" />
+        <Entry id="0xDF3097FD"  name="__sceSasSetADSRmode" />
+        <Entry id="0x23C04661"  name="__sceSasSetGrain" />
+        <Entry id="0xCC4814E2"  name="__sceSasSetKeyOff" />
+        <Entry id="0x1BCBFE3E"  name="__sceSasSetKeyOn" />
+        <Entry id="0x03B6F0FA"  name="__sceSasSetNoise" />
+        <Entry id="0x47DEF443"  name="__sceSasSetOutputmode" />
+        <Entry id="0xE97CB40A"  name="__sceSasSetPause" />
+        <Entry id="0x760BA01F"  name="__sceSasSetPitch" />
+        <Entry id="0xE882A2DA"  name="__sceSasSetSL" />
+        <Entry id="0xF89D1E36"  name="__sceSasSetSimpleADSR" />
+        <Entry id="0x72E5B725"  name="__sceSasSetSteepWave" />
+        <Entry id="0xCF0FDAC4"  name="__sceSasSetTrianglarWave" />
+        <Entry id="0x72D7BE0D"  name="__sceSasSetVoice" />
+        <Entry id="0x80111157"  name="__sceSasSetVoiceATRAC3" />
+        <Entry id="0x22C651E7"  name="__sceSasSetVoicePCM" />
+        <Entry id="0xF8695416"  name="__sceSasSetVolume" />
+        <Entry id="0x3CD76D15"  name="__sceSasUnsetATRAC3" />
     </Group>
     <Group>
         <Name>_cellAudio</Name>
@@ -15602,6 +15681,8 @@
         <Entry id="0x49E27B31"  name="sceAacSetLoopNum" />
         <Entry id="0x745C4C24"  name="sceAacStartEntry" />
         <Entry id="0xD344DB9B"  name="sceAacTermResource" />
+        <Entry id="0xE1ABEC59"  name="sceAacLowLevelDecode" />
+        <Entry id="0x8B1D3D08"  name="sceAacLowLevelInit" />
     </Group>
     <Group>
         <Name>sceAudio</Name>
@@ -15644,6 +15725,8 @@
         <Entry id="0xBC072ECE"  name="sceAudiocodecInit" />
         <Entry id="0x3AC0D5B3"  name="sceAudiocodecReleaseEDRAM" />
         <Entry id="0xACF0386D"  name="PEmuAudioCodecInit" />
+        <Entry id="0x66A734E1"  name="sceAudiocodecGetMaxOutputByte" />
+        <Entry id="0x5B350837"  name="sceAudiocodecInitMonoOut" />
     </Group>
     <Group>
         <Name>sceAudioRouting</Name>
@@ -15827,6 +15910,7 @@
         <Entry id="0x4DDCBA01"  name="sceJpegGetOutputInfo" />
         <Entry id="0x9510A833"  name="sceJpegInitMJpeg" />
         <Entry id="0x2C7D75D6"  name="sceJpegMJpegCsc" />
+        <Entry id="0x31741875"  name="sceJpegDecompressOneRow" />
     </Group>
     <Group>
         <Name>SysMemUserForUser</Name>
@@ -15959,11 +16043,25 @@
         <Entry id="0xBD9263BF"  name="sceMpegBasePESpacketCopy" />
         <Entry id="0x3263D793"  name="sceMpegBaseYCrCbCopy" />
         <Entry id="0xF83A3DF8"  name="sceMpegBaseYCrCbCopyVme" />
+        <Entry id="0x9994880E"  name="sceMpegBaseCscChangePixelFormat" />
+        <Entry id="0xB05963D9"  name="sceMpegBaseCscInitWithCoefficient" />
     </Group>
     <Group>
         <Name>sceNetAdhocAuth_driver</Name>
         <Entry id="0xE2BFAB8A"  name="sceNetAdhocAuthInit" />
         <Entry id="0x3F2CD2D8"  name="sceNetAdhocAuthTerm" />
+        <Entry id="0xCDDD6BA3"  name="_sce_pspnet_adhoc_gmcrypt_create_session_key" />
+        <Entry id="0x555F2BB5"  name="_sce_pspnet_adhoc_gmcrypt_decrypt" />
+        <Entry id="0x41BCDCC0"  name="_sce_pspnet_adhoc_gmcrypt_encrypt" />
+        <Entry id="0xE569FD86"  name="_sce_pspnet_adhoc_gmcrypt_set_session_key" />
+        <Entry id="0x1F8F9685"  name="_sce_pspnet_adhoc_prp_get_addr_by_name" />
+        <Entry id="0x0B3A71BF"  name="_sce_pspnet_adhoc_prp_get_name_by_addr" />
+        <Entry id="0xE9E8F97F"  name="_sce_pspnet_adhoc_prp_get_peer_info" />
+        <Entry id="0x1EF1E227"  name="_sce_pspnet_adhoc_prp_get_peer_list" />
+        <Entry id="0x612F07A9"  name="_sce_pspnet_adhoc_prp_resume" />
+        <Entry id="0x7EEF66D9"  name="_sce_pspnet_adhoc_prp_start" />
+        <Entry id="0x0D231ED7"  name="_sce_pspnet_adhoc_prp_stop" />
+        <Entry id="0xA5CF38C0"  name="_sce_pspnet_adhoc_prp_suspend" />
     </Group>
     <Group>
         <Name>sceNetAdhocctl</Name>
@@ -15989,6 +16087,14 @@
         <Entry id="0x583E2492"  name="sceNetAdhocctlJoinEnterGameMode" />
         <Entry id="0xA1341489"  name="sceNetAdhocctlScan" />
         <Entry id="0xD91757E5"  name="sceNetAdhocctlTerm" />
+        <Entry id="0x932B5AF9"  name="sceNetAdhocctlAddInternalHandler" />
+        <Entry id="0x33CF7307"  name="sceNetAdhocctlCreateEnterGameModeWithDesc" />
+        <Entry id="0x75D60D58"  name="sceNetAdhocctlDelInternalHandler" />
+        <Entry id="0x6B3EA617"  name="sceNetAdhocctlGetGameModeDesc" />
+        <Entry id="0xCDE4C94E"  name="sceNetAdhocctlHostDiscoverStart" />
+        <Entry id="0xF6E0D93E"  name="sceNetAdhocctlJoinEnterGameModeWithDesc" />
+        <Entry id="0x451E873D"  name="sceNetAdhocctlRequestSuspend" />
+        <Entry id="0xB4A89A7A"  name="sceNetAdhocctlWoLSuspendStart" />
     </Group>
     <Group>
         <Name>sceNetAdhocDiscover</Name>
@@ -16105,6 +16211,13 @@
         <Entry id="0x7661CA0F"  name="sceNetMPullup" />
         <Entry id="0x670B79CB"  name="sceNetSendIfEvent" />
         <Entry id="0xA0660E0F"  name="sceNetSetIfhandleOpt" />
+        <Entry id="0xAC6D99CF"  name="_sce_pspnet_ifhandle_by_name" />
+        <Entry id="0x9A789BB3"  name="_sce_pspnet_ifhandle_mac_addr" />
+        <Entry id="0x701A16C2"  name="_sce_pspnet_ifhandle_start_of_adhoc_auth_module_in_ifhandle" />
+        <Entry id="0xF47ED980"  name="_sce_pspnet_ifhandle_stop_of_adhoc_auth_module_in_ifhandle" />
+        <Entry id="0xF8DCA476"  name="sceNetConsistentGetValue" />
+        <Entry id="0xD09BD958"  name="sceNetConsistentInit" />
+        <Entry id="0x7A172005"  name="sceNetConsistentTerm" />
     </Group>
     <Group>
         <Name>sceNetAdhocVshlib</Name>
@@ -16136,6 +16249,77 @@
         <Entry id="0x4F425080"  name="sceNetConfigGetIfEventFlag" />
         <Entry id="0x813061F7"  name="sceNetConfigSetIfEventFlag" />
         <Entry id="0xBA769CF3"  name="sceNetRand" />
+        <Entry id="0x81F1544C"  name="_sce_pspnet_adhoc_sabort" />
+        <Entry id="0xF637BDFF"  name="_sce_pspnet_callout_cleanup" />
+        <Entry id="0x54130FBA"  name="_sce_pspnet_callout_init" />
+        <Entry id="0x86D658F1"  name="_sce_pspnet_callout_reset" />
+        <Entry id="0x55151CE7"  name="_sce_pspnet_callout_reset_usec" />
+        <Entry id="0xAB98D918"  name="_sce_pspnet_callout_stop" />
+        <Entry id="0x7F4C5BE9"  name="_sce_pspnet_get_if_core_variables" />
+        <Entry id="0x987B90DB"  name="_sce_pspnet_get_ifindex" />
+        <Entry id="0xAFA77EC5"  name="_sce_pspnet_get_selwait_addr" />
+        <Entry id="0x64A6A549"  name="_sce_pspnet_get_thread_errno" />
+        <Entry id="0x4FC73A33"  name="_sce_pspnet_get_threadinfo" />
+        <Entry id="0x95B3F29B"  name="_sce_pspnet_hashdone" />
+        <Entry id="0x84C5FF29"  name="_sce_pspnet_hashinit" />
+        <Entry id="0x80908211"  name="_sce_pspnet_if_attach" />
+        <Entry id="0xC6C03B0C"  name="_sce_pspnet_if_detach" />
+        <Entry id="0x14CFEB65"  name="_sce_pspnet_if_down" />
+        <Entry id="0xC1F63063"  name="_sce_pspnet_if_exist" />
+        <Entry id="0x8FA49563"  name="_sce_pspnet_if_nulloutput" />
+        <Entry id="0x9535425A"  name="_sce_pspnet_if_up" />
+        <Entry id="0xEF17B46C"  name="_sce_pspnet_ifafree" />
+        <Entry id="0x27562DEB"  name="_sce_pspnet_ifioctl" />
+        <Entry id="0x7EC07C35"  name="_sce_pspnet_ifioctl_sync" />
+        <Entry id="0x7E382EE8"  name="_sce_pspnet_ifplookup_index" />
+        <Entry id="0xC05E2021"  name="_sce_pspnet_ifplookup_lladdr" />
+        <Entry id="0xDC874CFD"  name="_sce_pspnet_inet_sabort" />
+        <Entry id="0x723EFEDE"  name="_sce_pspnet_link_rtrequest" />
+        <Entry id="0x30F020B7"  name="_sce_pspnet_lock_threadinfo" />
+        <Entry id="0x77E53D7E"  name="_sce_pspnet_schednetintr_with_evf" />
+        <Entry id="0x2014ABBA"  name="_sce_pspnet_selrecord" />
+        <Entry id="0x95FCB502"  name="_sce_pspnet_selwakeup" />
+        <Entry id="0x5F9E2D91"  name="_sce_pspnet_set_thread_errno" />
+        <Entry id="0x797BD5A2"  name="_sce_pspnet_spllock" />
+        <Entry id="0x283991CA"  name="_sce_pspnet_spllock_owner" />
+        <Entry id="0x59EACDEC"  name="_sce_pspnet_splunlock" />
+        <Entry id="0xFA00FB01"  name="_sce_pspnet_start_of_adhoc_module_in_if_ethersubr_core" />
+        <Entry id="0xE607DF99"  name="_sce_pspnet_start_of_adhoc_module_in_netintr" />
+        <Entry id="0x6ED70D6A"  name="_sce_pspnet_start_of_adhoc_module_in_sched" />
+        <Entry id="0xD3E1ED13"  name="_sce_pspnet_start_of_inet_module_in_if_core" />
+        <Entry id="0x86D26E05"  name="_sce_pspnet_start_of_inet_module_in_if_ethersubr_core" />
+        <Entry id="0xC3E137AC"  name="_sce_pspnet_start_of_inet_module_in_netintr" />
+        <Entry id="0x57D28C79"  name="_sce_pspnet_start_of_inet_module_in_sched" />
+        <Entry id="0x28F1E08F"  name="_sce_pspnet_start_of_ipv6_module_in_netintr" />
+        <Entry id="0x8B74DE97"  name="_sce_pspnet_start_of_pppoe_module_in_netintr" />
+        <Entry id="0x2BEEE95A"  name="_sce_pspnet_stop_of_adhoc_module_in_if_ethersubr_core" />
+        <Entry id="0x4D0B79F8"  name="_sce_pspnet_stop_of_adhoc_module_in_netintr" />
+        <Entry id="0xF5163B20"  name="_sce_pspnet_stop_of_adhoc_module_in_sched" />
+        <Entry id="0xC71AEB52"  name="_sce_pspnet_stop_of_inet_module_in_if_core" />
+        <Entry id="0x24074B86"  name="_sce_pspnet_stop_of_inet_module_in_if_ethersubr_core" />
+        <Entry id="0x8A36E160"  name="_sce_pspnet_stop_of_inet_module_in_netintr" />
+        <Entry id="0x723F148F"  name="_sce_pspnet_stop_of_inet_module_in_sched" />
+        <Entry id="0xC15BD1F4"  name="_sce_pspnet_stop_of_ipv6_module_in_netintr" />
+        <Entry id="0xEF5C0BC4"  name="_sce_pspnet_stop_of_pppoe_module_in_netintr" />
+        <Entry id="0x83A1529F"  name="_sce_pspnet_tabort" />
+        <Entry id="0x0385A3CF"  name="_sce_pspnet_thread_busycount" />
+        <Entry id="0x2FF31A1F"  name="_sce_pspnet_thread_enter" />
+        <Entry id="0x236790BD"  name="_sce_pspnet_thread_leave" />
+        <Entry id="0x8CF71A57"  name="_sce_pspnet_tiwakeup" />
+        <Entry id="0x19E9DA3B"  name="_sce_pspnet_tsleep" />
+        <Entry id="0xAB4A0A34"  name="_sce_pspnet_tsleep_usec" />
+        <Entry id="0xCEA402ED"  name="_sce_pspnet_uiomove" />
+        <Entry id="0x3991E324"  name="_sce_pspnet_unlock_threadinfo" />
+        <Entry id="0x046B3419"  name="_sce_pspnet_wakeup" />
+        <Entry id="0x127EF822"  name="sceNetConfig80211CreateRequest" />
+        <Entry id="0xA52A0729"  name="sceNetConfig80211GetAuth" />
+        <Entry id="0xC83E1FD3"  name="sceNetConfig80211GetConf" />
+        <Entry id="0x1EABA807"  name="sceNetConfig80211GetPowerSave" />
+        <Entry id="0xB7214BBE"  name="sceNetConfig80211ScanCreateRequest" />
+        <Entry id="0xE9FA3751"  name="sceNetConfig80211ScanJoinRequest" />
+        <Entry id="0xFFAA4980"  name="sceNetConfig80211SetAuth" />
+        <Entry id="0xBF8B3CF0"  name="sceNetConfig80211SetConf" />
+        <Entry id="0x88537FAB"  name="sceNetConfig80211SetPowerSave" />
     </Group>
     <Group>
         <Name>sceNet</Name>
@@ -16337,6 +16521,7 @@
         <Entry id="0x41462034"  name="sceUmdWaitDriveStatCB" />
         <Entry id="0x2B46331B"  name="sceUmdWaitDriveStatWithTimer" />
         <Entry id="0x26DF4623"  name="sceUmdSTOP" />
+        <Entry id="0x156615F5"  name="sceUmdConvErrno" />
     </Group>
     <Group>
         <Name>sceUmdCacheUser</Name>
@@ -16376,6 +16561,8 @@
         <Entry id="0x055D73DC"  name="sceVaudioOutputBlocking" />
         <Entry id="0x465D6389"  name="sceVaudioSetAlcMode" />
         <Entry id="0xFE71518F"  name="sceVaudioSetEffectType" />
+        <Entry id="0xF88E083B"  name="sceVaudioChReserveWithDpc" />
+        <Entry id="0xB2CEE0BD"  name="sceVaudioSetDpcSpeed" />
     </Group>
     <Group>
         <Name>sceVideocodec</Name>
@@ -16391,6 +16578,7 @@
         <Entry id="0xFF78B196"  name="sceVideocodecScanHeader" />
         <Entry id="0xEF078D8A"  name="sceVideocodecSetMemory" />
         <Entry id="0x7D5A3244"  name="sceVideocodecStop" />
+        <Entry id="0x7ECF15B8"  name="sceVideocodecSetMultiSeiMode" />
     </Group>
     <Group>
         <Name>sceWlanDrv_driver</Name>
@@ -16403,6 +16591,8 @@
         <Entry id="0xC82E931C"  name="sceWlanSetDropRate" />
         <Entry id="0xC8B638D6"  name="sceWlanSetHostDiscover" />
         <Entry id="0xE1A9E638"  name="sceWlanSetWakeUp" />
+        <Entry id="0x7D43E44D"  name="sceWlanIsWOLActive" />
+        <Entry id="0xCC21D497"  name="sceWlanSetNetStackVer" />
     </Group>
     <Group>
         <Name>sceWlanDrv</Name>
@@ -16597,6 +16787,11 @@
         <Entry id="0xAAB982EA"  name="sceDrmBBMacFinal2" />
         <Entry id="0xA06F0C04"  name="sceDrmBBMacInit" />
         <Entry id="0x54A50034"  name="sceDrmBBMacUpdate" />
+        <Entry id="0x745972EA"  name="sceAdhocBBBroadCastDecrypt" />
+        <Entry id="0xC5DFBBF3"  name="sceAdhocBBBroadCastEncrypt" />
+        <Entry id="0x1A9B597A"  name="sceAdhocBBGMCreateSessionKey" />
+        <Entry id="0x03A5DB26"  name="sceAdhocBBUniCastDecrypt" />
+        <Entry id="0xDE0BC5E5"  name="sceAdhocBBUniCastEncrypt" />
     </Group>
     <Group>
         <Name>sceHash</Name>
@@ -16652,6 +16847,7 @@
     <Group>
         <Name>sceVaudio_driver</Name>
         <Entry id="0x2A7CD766"  name="sceVaudioSetEffectTypeInternal" />
+        <Entry id="0xBBF4770D"  name="sceVaudioGetNumberOfEffect" />
     </Group>
     <Group>
         <Name>paf_psjs</Name>
@@ -16729,5 +16925,9 @@
         <Entry id="0x8E3A093F"  name="_ZNK9PSJSValue8ToNumberERK11PSJSContext" />
         <Entry id="0x42A615C8"  name="_ZNK9PSJSValue8ToStringEv" />
         <Entry id="0xE193A466"  name="_ZTV10PSJSObject" />
+    </Group>
+    <Group>
+        <Name>sceNetAdhoc_driver</Name>
+        <Entry id="0xF8D4726E"  name="sceNetAdhocPdpRecvWithRfInfo" />
     </Group>
 </GroupCollection>
