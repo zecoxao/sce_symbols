@@ -3372,6 +3372,36 @@
         <Entry id="0x688B1C0D"  name="TLSv1_server_method" />
         <Entry id="0x45EB32A1"  name="X509_verify_cert_error_string" />
         <Entry id="0xCCD98BC1"  name="d2i_PrivateKey" />
+        <Entry id="0x5282B97E"  name="BIO_clear_retry_flags" />
+        <Entry id="0xFDCB5831"  name="BIO_set_retry_read" />
+        <Entry id="0x0C0218A4"  name="BIO_should_write" />
+        <Entry id="0xE26B7349"  name="EVP_PKEY_reference_inc" />
+        <Entry id="0x1695940E"  name="R_free" />
+        <Entry id="0xE737F4EE"  name="R_lock_ctrl" />
+        <Entry id="0xE05FB40A"  name="R_locked_add" />
+        <Entry id="0x9A0BD977"  name="R_malloc" />
+        <Entry id="0x0BD414B2"  name="R_rand_add_entropy" />
+        <Entry id="0xD9EDED36"  name="R_rand_bytes" />
+        <Entry id="0x80CCC154"  name="R_rand_entropy_add" />
+        <Entry id="0x2CFE0D45"  name="R_rand_get_default" />
+        <Entry id="0xF11007E4"  name="R_rand_seed" />
+        <Entry id="0x34618489"  name="R_realloc" />
+        <Entry id="0x4010C077"  name="R_set_mem_functions" />
+        <Entry id="0xA656EB05"  name="R_time_set_cmp_func" />
+        <Entry id="0x40C4A50E"  name="R_time_set_export_func" />
+        <Entry id="0x3979D927"  name="R_time_set_func" />
+        <Entry id="0xC71CCAAD"  name="R_time_set_import_func" />
+        <Entry id="0x321E2C21"  name="R_time_set_offset_func" />
+        <Entry id="0xAA1B5A2D"  name="R_time_to_int" />
+        <Entry id="0x16475A23"  name="SSLCERT_PKEY_free" />
+        <Entry id="0x8456F58B"  name="SSLCERT_PKEY_reference_inc" />
+        <Entry id="0xA28C8BD4"  name="SSLCERT_fingerprint" />
+        <Entry id="0x8412D62C"  name="SSLCERT_get_info" />
+        <Entry id="0xF33CA6F1"  name="SSLCERT_get_signature_type" />
+        <Entry id="0x3E684C4E"  name="SSLCERT_reference_inc" />
+        <Entry id="0x06737B0D"  name="SSLC_get_default_resource_list" />
+        <Entry id="0xD1AE2F20"  name="SSL_SESSION_reference_inc" />
+        <Entry id="0x699DA6F9"  name="SSL_get_ex_data_SSLCERT_STORE_CTX_idx" />
     </Group>
     <Group>
         <Name>cellSubDisplay</Name>
@@ -9795,6 +9825,7 @@
         <Entry id="0x526A496A"  name="write" />
         <Entry id="0xA224C233"  name="_ZTVN10__cxxabiv117__class_type_infoE" />
         <Entry id="0xF36FAA0E"  name="_ZTVN10__cxxabiv120__si_class_type_infoE" />
+        <Entry id="0xD59C193C"  name="_Nan" />
     </Group>
     <Group>
         <Name>sys_crashdump</Name>
@@ -13690,6 +13721,7 @@
         <Entry id="0xAFE01C26"  name="_ZN3vsh3fim18getSelfNpSessionIdEv" />
         <Entry id="0xC40BC387"  name="_ZN3vsh3fim6createEv" />
         <Entry id="0xDEC79CBA"  name="_ZN3vsh3fim9resetUserEv" />
+        <Entry id="0xB3D402A0"  name="sceNetHttpXmlUbsGetSaveDataInfoList" />
     </Group>
     <Group>
         <Name>vshtask</Name>
