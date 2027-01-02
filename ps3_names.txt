@@ -10150,3 +10150,5 @@ _ZTV10PSJSObject
 _ZTV11PageManager
 _ZTVN10__cxxabiv117__class_type_infoE
 _ZTVN10__cxxabiv120__si_class_type_infoE
+sceNetHttpXmlPostGriefReport
+sceNpGetNpDebugFlag

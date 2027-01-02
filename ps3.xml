@@ -13519,7 +13519,7 @@
         <Entry id="0x750F7837"  name="vshnet_750F7837" />
         <Entry id="0x76F0E6DC"  name="vshnet_76F0E6DC" />
         <Entry id="0x770A32A5"  name="vshnet_770A32A5" />
-        <Entry id="0x7744F6D3"  name="vshnet_7744F6D3" />
+        <Entry id="0x7744F6D3"  name="sceNetHttpXmlPostGriefReport" />
         <Entry id="0x77653F9D"  name="vshnet_77653F9D" />
         <Entry id="0x77F99D41"  name="vshnet_77F99D41" />
         <Entry id="0x78A824E4"  name="vshnet_78A824E4" />
@@ -13559,7 +13559,7 @@
         <Entry id="0x90384A90"  name="vshnet_90384A90" />
         <Entry id="0x911CBC9C"  name="vshnet_911CBC9C" />
         <Entry id="0x915A22A1"  name="vshnet_915A22A1" />
-        <Entry id="0x91FC9948"  name="vshnet_91FC9948" />
+        <Entry id="0x91FC9948"  name="sceNpGetNpDebugFlag" />
         <Entry id="0x924CA6E2"  name="vshnet_924CA6E2" />
         <Entry id="0x93DB2FC3"  name="vshnet_93DB2FC3" />
         <Entry id="0x965A7E9D"  name="sceNetHttpXmlNotifyPluginEnd" />
